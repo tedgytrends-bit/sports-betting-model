@@ -172,7 +172,7 @@
 // Read-only display of archived, committed GitHub data. Never run/retrain models in the browser.
 const REPO='https://raw.githubusercontent.com/tedgytrends-bit/sports-betting-model/main/';
 const ARCHIVE='https://github.com/tedgytrends-bit/sports-betting-model/blob/main/';
-const SOURCES={chiDetInactives:'data/public_snapshots/nfl_week12_chi_det_official_inactives_2026-11-26.csv',thanksgivingInjuries:'data/public_snapshots/nfl_week12_final_injury_designations_2026-11-26.csv',week11Sunday:'data/public_snapshots/nfl_week11_sunday_pregame_2026-11-22.csv',injuryWeek11:'data/public_snapshots/nfl_week11_final_injury_designations_2026-11-22.csv',resultsKickoffs:'data/public_results/nfl_2026_game_kickoffs.csv',week11:'data/public_snapshots/nfl_week11_initial_projections_2026-11-19.csv',resultsGames:'data/public_results/nfl_2026_graded_games.csv',resultsSummary:'data/public_results/nfl_2026_results_summary.csv',directionalGames:'data/public_results/nfl_2026_full_directional_games.csv',directionalSummary:'data/public_results/nfl_2026_full_directional_summary.csv',miaMcCord:'data/public_snapshots/nfl_week10_mia_ind_mccord_corrected_2026-11-15.csv',qbAudit:'data/public_snapshots/nfl_week10_qb_identity_crosscheck_2026-11-15.csv',neDetFinal:'data/public_snapshots/nfl_week10_ne_det_inactives_adjusted_2026-11-15.csv',inactivesNE:'data/public_snapshots/nfl_week10_ne_det_official_inactives_2026-11-15.csv',sunday:'data/public_snapshots/nfl_week10_sunday_pregame_2026-11-15.csv',injurySun:'data/public_snapshots/nfl_week10_sunday_official_injury_designations_2026-11-15.csv',injuryReport:'data/public_snapshots/nfl_week10_final_injury_designations_2026-11-12.csv',week9grades:'data/public_snapshots/nfl_week09_results_summary_2026-11-10.csv',week10:'data/public_snapshots/nfl_week10_initial_projections_2026-11-12.csv',qbUpdate:'data/public_snapshots/nfl_week10_qb_corrected_2026-11-12.csv',week9:'data/public_snapshots/nfl_week_09_six_model_research_2026-11-04.csv',injuryV2:'data/public_snapshots/nfl_week09_injury_qb_epa_margin_2026-11-05.csv',finalInjury:'data/public_snapshots/nfl_week09_final_injury_2026-11-08.csv',kickoffs:'data/public_snapshots/nfl_week09_kickoffs_2026.csv',market:'data/bovada_lines.csv',week8:'data/four_model_week08/week08_four_model_comparison.csv'};
+const SOURCES={sunday12Injuries:'data/public_snapshots/nfl_week12_sunday_final_injury_designations_2026-11-29.csv',chiDetInactives:'data/public_snapshots/nfl_week12_chi_det_official_inactives_2026-11-26.csv',thanksgivingInjuries:'data/public_snapshots/nfl_week12_final_injury_designations_2026-11-26.csv',week11Sunday:'data/public_snapshots/nfl_week11_sunday_pregame_2026-11-22.csv',injuryWeek11:'data/public_snapshots/nfl_week11_final_injury_designations_2026-11-22.csv',resultsKickoffs:'data/public_results/nfl_2026_game_kickoffs.csv',week11:'data/public_snapshots/nfl_week11_initial_projections_2026-11-19.csv',resultsGames:'data/public_results/nfl_2026_graded_games.csv',resultsSummary:'data/public_results/nfl_2026_results_summary.csv',directionalGames:'data/public_results/nfl_2026_full_directional_games.csv',directionalSummary:'data/public_results/nfl_2026_full_directional_summary.csv',miaMcCord:'data/public_snapshots/nfl_week10_mia_ind_mccord_corrected_2026-11-15.csv',qbAudit:'data/public_snapshots/nfl_week10_qb_identity_crosscheck_2026-11-15.csv',neDetFinal:'data/public_snapshots/nfl_week10_ne_det_inactives_adjusted_2026-11-15.csv',inactivesNE:'data/public_snapshots/nfl_week10_ne_det_official_inactives_2026-11-15.csv',sunday:'data/public_snapshots/nfl_week10_sunday_pregame_2026-11-15.csv',injurySun:'data/public_snapshots/nfl_week10_sunday_official_injury_designations_2026-11-15.csv',injuryReport:'data/public_snapshots/nfl_week10_final_injury_designations_2026-11-12.csv',week9grades:'data/public_snapshots/nfl_week09_results_summary_2026-11-10.csv',week10:'data/public_snapshots/nfl_week10_initial_projections_2026-11-12.csv',qbUpdate:'data/public_snapshots/nfl_week10_qb_corrected_2026-11-12.csv',week9:'data/public_snapshots/nfl_week_09_six_model_research_2026-11-04.csv',injuryV2:'data/public_snapshots/nfl_week09_injury_qb_epa_margin_2026-11-05.csv',finalInjury:'data/public_snapshots/nfl_week09_final_injury_2026-11-08.csv',kickoffs:'data/public_snapshots/nfl_week09_kickoffs_2026.csv',market:'data/bovada_lines.csv',week8:'data/four_model_week08/week08_four_model_comparison.csv'};
 const MODEL_NAMES={baseline:'Baseline',injury:'Injury (QB EPA)',efficiency:'Efficiency (research)',combined:'Combined (research)'};
 const COLORS={JAX:'#006778',BAL:'#35245d',CIN:'#ee6026',ATL:'#a6192e',DAL:'#184a80',IND:'#154880',LA:'#144886',LAR:'#144886',WAS:'#652f39',CLE:'#b94e16',NO:'#88774a',NYJ:'#195441',KC:'#b81930',DET:'#1561a3',MIA:'#007f86',DEN:'#ec651c',CAR:'#0079aa',NYG:'#0a3060',PHI:'#005b55',HOU:'#173858',LAC:'#f0b531',LV:'#5a6069',SF:'#ae2437',GB:'#15553c',NE:'#163c70',ARI:'#9e1436',SEA:'#1c567b',TB:'#b82834',CHI:'#c2561b',BUF:'#184c92',MIN:'#5c3383',TEN:'#385a82',PIT:'#eab634'};
 const TEAM_NAMES={JAX:'Jacksonville Jaguars',BAL:'Baltimore Ravens',CIN:'Cincinnati Bengals',ATL:'Atlanta Falcons',DAL:'Dallas Cowboys',IND:'Indianapolis Colts',LA:'Los Angeles Rams',LAR:'Los Angeles Rams',WAS:'Washington Commanders',CLE:'Cleveland Browns',NO:'New Orleans Saints',NYJ:'New York Jets',KC:'Kansas City Chiefs',DET:'Detroit Lions',MIA:'Miami Dolphins',DEN:'Denver Broncos',CAR:'Carolina Panthers',NYG:'New York Giants',PHI:'Philadelphia Eagles',HOU:'Houston Texans',LAC:'Los Angeles Chargers',LV:'Las Vegas Raiders',SF:'San Francisco 49ers',GB:'Green Bay Packers',NE:'New England Patriots',ARI:'Arizona Cardinals',SEA:'Seattle Seahawks',TB:'Tampa Bay Buccaneers',CHI:'Chicago Bears',BUF:'Buffalo Bills',MIN:'Minnesota Vikings',TEN:'Tennessee Titans',PIT:'Pittsburgh Steelers'};
@@ -258,7 +258,7 @@ function injuryStatusHTML(g){
        return names.length?'<div><b>'+esc(team+' · '+status)+'</b> '+names.join(', ')+'</div>':'';
      }).join('')).join('')+'<a href="'+esc(report[0].source_url)+'">NFL game-day list</a></div>';
  }
- const all=(Array.isArray(data.injuryReport)?data.injuryReport:[]).concat(Array.isArray(data.injurySun)?data.injurySun:[],Array.isArray(data.injuryWeek11)?data.injuryWeek11:[],data.thanksgivingInjuries||[]);
+ const all=(Array.isArray(data.injuryReport)?data.injuryReport:[]).concat(Array.isArray(data.injurySun)?data.injurySun:[],Array.isArray(data.injuryWeek11)?data.injuryWeek11:[],data.thanksgivingInjuries||[],data.sunday12Injuries||[]);
  const rows=all.filter(r=>r.game_id===g.id);
  if(!rows.length)return '';
  const finalized=(Array.isArray(data.inactivesNE)?data.inactivesNE:[]).filter(r=>r.game_id===g.id);
@@ -267,7 +267,7 @@ function injuryStatusHTML(g){
  const byStatus=status=>rows.filter(r=>clean(r.final_game_status)===status&&!resolved.has(key(r)));
  const labels=items=>items.map(r=>esc(r.team+' '+r.position+' '+r.player_name+(r.injury?' ('+r.injury+')':''))).join('; ');
  const out=byStatus('OUT'),q=byStatus('QUESTIONABLE'),doubt=byStatus('DOUBTFUL'),cleared=byStatus('NO_GAME_DESIGNATION');
- return confirmedGameDayStatusHTML(g)+'<div class="injury-summary"><div class="injury-tag">OFFICIAL FINAL INJURY DESIGNATIONS · '+(g.id.startsWith('2026_12_')?'NOV 25':g.sundayWeek11?'NOV 20–21':g.id==='2026_10_WAS_NYG'?'NOV 11':'NOV 14')+'</div>'
+ return confirmedGameDayStatusHTML(g)+'<div class="injury-summary"><div class="injury-tag">OFFICIAL FINAL INJURY DESIGNATIONS · '+(g.sunday12?'NOV 27–28':g.id.startsWith('2026_12_')?'NOV 25':g.sundayWeek11?'NOV 20–21':g.id==='2026_10_WAS_NYG'?'NOV 11':'NOV 14')+'</div>'
     +(out.length?'<div><span class="injury-out">OUT:</span> '+labels(out)+'</div>':'')
     +(doubt.length?'<div><span class="injury-questionable">DOUBTFUL:</span> '+labels(doubt)+'</div>':'')+(q.length?'<div><span class="injury-questionable">QUESTIONABLE:</span> '+labels(q)+'</div>':'')
     +(cleared.length?'<div class="injury-cleared"><b>No game designation:</b> '+cleared.map(r=>esc(r.player_name)).join(', ')+'</div>':'')
@@ -277,7 +277,7 @@ function gameHTML(g){const c=calc(g),rookw=g.qbRookieUncalibrated&&state.model==
  if(!c)return '';
  const atsLean=rookw?'PASS — uncalibrated rookie QB':Number.isFinite(c.edge)?(c.atsTeam==='No edge'?'No ATS edge':`${c.atsTeam} ${sign(c.atsSpread)}`):'Waiting for Bovada';
  const totalLean=rookw?'Research-only total':Number.isFinite(c.tEdge)?`${c.totalSide} ${f(g.market.total_line)}`:'Waiting for Bovada';
- const injuryRows=(Array.isArray(data.injuryReport)?data.injuryReport:[]).concat(Array.isArray(data.injurySun)?data.injurySun:[],Array.isArray(data.injuryWeek11)?data.injuryWeek11:[],data.thanksgivingInjuries||[]).filter(r=>r.game_id===g.id);
+ const injuryRows=(Array.isArray(data.injuryReport)?data.injuryReport:[]).concat(Array.isArray(data.injurySun)?data.injurySun:[],Array.isArray(data.injuryWeek11)?data.injuryWeek11:[],data.thanksgivingInjuries||[],data.sunday12Injuries||[]).filter(r=>r.game_id===g.id);
  const statusCounts={out:injuryRows.filter(r=>r.final_game_status==='OUT').length,questionable:injuryRows.filter(r=>r.final_game_status==='QUESTIONABLE').length};
  const injuryMarkup=injuryStatusHTML(g);
  const condensedInjury=injuryMarkup?'<details class="game-injuries"><summary>'+((g.inactivesScoreUpdated||(g.id==='2026_12_CHI_DET'&&data.chiDetInactives?.length))?'Game-day inactives confirmed':`Official injuries · ${statusCounts.out} out · ${statusCounts.questionable} questionable`)+'</summary>'+injuryMarkup+'</details>':'';
@@ -320,8 +320,9 @@ function openDrawer(id){
      +'<div class="detail-panel"><h4>Total</h4><div class="detail-row"><span>Bovada</span><strong>'+f(selected.market.total_line)+'</strong></div><div class="detail-row"><span>Projected</span><strong>'+f(primary.total)+'</strong></div><div class="detail-row"><span>Difference</span><strong>'+f(primary.totalEdge)+' pts</strong></div></div></div>'
      +'<div class="detail-panel"><h4>Both published models</h4><div class="detail-row"><span>Injury</span><strong>'+f(injury.a)+' – '+f(injury.h)+' · '+f(injury.total)+' total</strong></div><div class="detail-row"><span>Baseline</span><strong>'+f(base.a)+' – '+f(base.h)+' · '+f(base.total)+' total</strong></div></div>'
       +'<div class="detail-panel"><h4>Quarterbacks</h4><div class="detail-row"><span>'+esc(selected.away)+'</span><strong>'+esc(selected.qbInfo.away)+'</strong></div><div class="detail-row"><span>'+esc(selected.home)+'</span><strong>'+esc(selected.qbInfo.home)+'</strong></div></div>'
+     +(selected.sunday12?'<p class="data-note">Morning injury designations. Official game-day inactives pending. <a href="https://www.nfl.com/news/nfl-week-12-injury-report-2026-season">League injury report</a></p>':'')
      +((selected.sundayWeek11||selected.id.startsWith('2026_12_'))?injuryStatusHTML(selected):'')
-     +'<p class="data-note">'+(selected.qbVerifiedSource?'<a href="'+esc(selected.qbVerifiedSource)+'">QB verified · starter evidence</a>':selected.sundayWeek11?'Sunday morning projections use the final injury reports and updated Bovada lines. '+esc(selected.qbNotes)+(selected.thinQbSample?' Limited QB history makes the replacement adjustment uncertain.':''):selected.initialWeek11?(selected.id==='2026_11_IND_HOU'?'Final injury designations included. Inactives released near kickoff.':'Initial Thursday projection. Sunday injury and market update pending.')+' Starting quarterbacks remain provisional.'+(selected.thinQbSample?' Limited QB history makes the replacement adjustment uncertain.':''):'Starting quarterbacks await game-day confirmation.')+'</p>'
+     +'<p class="data-note">'+(selected.qbVerifiedSource?'<a href="'+esc(selected.qbVerifiedSource)+'">QB verified · '+(selected.qbHomeVerifiedSource?esc(selected.away):'starter evidence')+'</a>'+(selected.qbHomeVerifiedSource?' · <a href="'+esc(selected.qbHomeVerifiedSource)+'">'+esc(selected.home)+' starter evidence</a>':''):selected.sundayWeek11?'Sunday morning projections use the final injury reports and updated Bovada lines. '+esc(selected.qbNotes)+(selected.thinQbSample?' Limited QB history makes the replacement adjustment uncertain.':''):selected.initialWeek11?(selected.id==='2026_11_IND_HOU'?'Final injury designations included. Inactives released near kickoff.':'Initial Thursday projection. Sunday injury and market update pending.')+' Starting quarterbacks remain provisional.'+(selected.thinQbSample?' Limited QB history makes the replacement adjustment uncertain.':''):'Starting quarterbacks await game-day confirmation.')+'</p>'
      +'<p class="sourceline"><a href="'+esc(ARCHIVE+selected.modelArchive)+'" target="_blank" rel="noopener noreferrer">Original forecast file ↗</a> · <a href="'+esc(ARCHIVE+SOURCES.market)+'" target="_blank" rel="noopener noreferrer">Bovada price archive ↗</a></p>';
    $('overlay').classList.add('open');document.body.style.overflow='hidden';return;
  }
@@ -548,11 +549,14 @@ function publishedWeekNumbers(){
 }
 // Add a matchup after checking both displayed starters against official evidence.
 const verifiedQuarterbackPairs = {
+  '2026_12_SEA_SF': ['Sam Darnold', 'Mac Jones', 'https://www.seahawks.com/news/sam-darnold-set-to-return-for-seahawks-week-12-road-game-vs-49ers-it-s-great-to-be-back', 'https://amp.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start'],
+  '2026_12_NE_LAC': ['Tommy DeVito', 'DJ Uiagalelei', 'https://www.patriots.com/news/patriots-gameplan-how-will-the-offense-adjust-for-qb-tommy-devito-in-sunday-s-week-12-matchup-vs-the-chargers', 'https://www.chargers.com/news/dj-uiagalelei-justin-herbert-starter-patriots-2026'],
+
   '2026_12_CHI_DET': ['Caleb Williams', 'Jared Goff', 'https://www.chicagobears.com/news/bears-lions-thanksgiving-day-game-preview-2026-week-12'],
   '2026_12_GB_LA': ['Jordan Love', 'Matthew Stafford', 'https://www.packers.com/news/in-game-updates-week-12-rams-2026']
 };
 const week12Quarterbacks = {
-  "ARI": "Josh Johnson · if Carson Beck cannot play",
+  "ARI": "Josh Johnson",
   "ATL": "Michael Penix Jr.",
   "BAL": "Jacoby Brissett",
   "BUF": "Josh Allen",
@@ -569,18 +573,18 @@ const week12Quarterbacks = {
   "JAX": "Trevor Lawrence",
   "KC": "Patrick Mahomes",
   "LA": "Matthew Stafford",
-  "LAC": "Justin Herbert · concussion protocol",
+  "LAC": "DJ Uiagalelei",
   "LV": "Fernando Mendoza",
   "MIA": "Kyle McCord",
   "MIN": "Kirk Cousins",
-  "NE": "Tommy DeVito · expected",
+  "NE": "Tommy DeVito",
   "NO": "Tyler Shough",
   "NYG": "J.J. McCarthy",
   "NYJ": "Geno Smith",
   "PHI": "Joe Milton III",
   "PIT": "Mason Rudolph · team announced",
-  "SEA": "Sam Darnold · pending practice",
-  "SF": "Brock Purdy · ankle, availability pending",
+  "SEA": "Sam Darnold",
+  "SF": "Mac Jones",
   "TB": "Baker Mayfield",
   "TEN": "Cam Ward",
   "WAS": "Jayden Daniels"
@@ -617,8 +621,11 @@ function buildPublishedWeek(week){
      if(week===12){
        g.qbInfo.away=week12Quarterbacks[away];
        g.qbInfo.home=week12Quarterbacks[home];
+       g.sunday12=r.forecast_file.includes('week12_sunday_pregame');
+       g.sundayUpdated=g.sunday12;
+       if(g.sunday12 && g.id==='2026_12_NE_LAC') g.thinQbSample=true;
        const pair=verifiedQuarterbackPairs[g.id];
-       if(pair && pair[0]===g.qbInfo.away && pair[1]===g.qbInfo.home) g.qbVerifiedSource=pair[2];
+       if(pair && pair[0]===g.qbInfo.away && pair[1]===g.qbInfo.home) {g.qbVerifiedSource=pair[2]; g.qbHomeVerifiedSource=pair[3];}
      }
      byGame.set(r.game_id,g);
    }
@@ -664,8 +671,8 @@ function showPublishedWeek(week){
  sourceState((archived?'ARCHIVED':'PUBLISHED')+' · '+data.games.length+' GAMES');
  if(week===12){
    desc.textContent='Packers–Rams was posted after kickoff. Baseline was frozen before kickoff. Injury was reconstructed with prior-game data. Both are graded at Rams −2.5 and 43.5.';
-   $('model-stamp').textContent='Week 12 · Packers–Rams posted after kickoff';
-   $('market-stamp').textContent='Bovada · Nov 25';
+   $('model-stamp').textContent='Sunday morning · Nov 29 · pregame injury update';
+   $('market-stamp').textContent='Bovada · latest saved quote for each game';
  }
  if(week===11&&Array.isArray(data.week11Sunday)&&data.week11Sunday.length){
    $('model-stamp').textContent='Sunday morning · Nov 22 · final injury reports';
