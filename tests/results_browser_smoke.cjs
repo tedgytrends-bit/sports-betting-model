@@ -106,7 +106,7 @@ async function main(){
           await page.locator(nav+' [data-view="board"]').click();
           await page.locator('.game-card').first().waitFor({timeout:15000});
           const currentWeek=routeName?10:source.latest;
-          const currentGames=routeName?14:source.current;
+          const currentGames=routeName||currentWeek===13?14:source.current;
           assert.equal(await page.locator('.game-card').count(),currentGames,'Published slate not loaded');
           assert.equal(Number(await page.locator('#kpi-games').innerText()),currentGames);
           assert.match(await page.locator('.hero h1').first().innerText(),new RegExp('Week '+currentWeek+' projections'));
@@ -116,6 +116,15 @@ async function main(){
           assert.ok(await page.locator('.game-injuries').count()>=10,'Official injury information unexpectedly missing');
           assert.equal(await page.locator('.game-injuries[open]').count(),0,
             'Detailed injury lists should be collapsed by default');
+          }else if(currentWeek===13){
+            const opener=page.locator('.game-card').first();
+            assert.equal(await opener.locator('[data-game]').getAttribute('data-game'),'2026_13_KC_LA');
+            assert.match(await opener.innerText(),/POSTED AFTER KICKOFF/);
+            assert.match(await opener.innerText(),/LA \+1.5/);
+            assert.match(await opener.innerText(),/Over 43.5/i);
+            await opener.locator('[data-game]').click();
+            assert.match(await page.locator('#drawer-content').innerText(),/reconstructed after kickoff/);
+            await page.locator('#close-drawer').click();
           }else if(currentWeek===12){
             assert.match(await page.locator('#view-board .hero p').innerText(),/posted after kickoff/);
             assert.equal(await page.locator('.game-card [data-game]').first().getAttribute('data-game'),'2026_12_GB_LA');
