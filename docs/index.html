@@ -172,12 +172,12 @@
 // Read-only display of archived, committed GitHub data. Never run/retrain models in the browser.
 const REPO='https://raw.githubusercontent.com/tedgytrends-bit/sports-betting-model/main/';
 const ARCHIVE='https://github.com/tedgytrends-bit/sports-betting-model/blob/main/';
-const SOURCES={week13Initial:'data/public_snapshots/nfl_week13_initial_2026-12-03.csv',sunday12Injuries:'data/public_snapshots/nfl_week12_sunday_final_injury_designations_2026-11-29.csv',chiDetInactives:'data/public_snapshots/nfl_week12_chi_det_official_inactives_2026-11-26.csv',thanksgivingInjuries:'data/public_snapshots/nfl_week12_final_injury_designations_2026-11-26.csv',week11Sunday:'data/public_snapshots/nfl_week11_sunday_pregame_2026-11-22.csv',injuryWeek11:'data/public_snapshots/nfl_week11_final_injury_designations_2026-11-22.csv',resultsKickoffs:'data/public_results/nfl_2026_game_kickoffs.csv',week11:'data/public_snapshots/nfl_week11_initial_projections_2026-11-19.csv',resultsGames:'data/public_results/nfl_2026_graded_games.csv',resultsSummary:'data/public_results/nfl_2026_results_summary.csv',directionalGames:'data/public_results/nfl_2026_full_directional_games.csv',directionalSummary:'data/public_results/nfl_2026_full_directional_summary.csv',miaMcCord:'data/public_snapshots/nfl_week10_mia_ind_mccord_corrected_2026-11-15.csv',qbAudit:'data/public_snapshots/nfl_week10_qb_identity_crosscheck_2026-11-15.csv',neDetFinal:'data/public_snapshots/nfl_week10_ne_det_inactives_adjusted_2026-11-15.csv',inactivesNE:'data/public_snapshots/nfl_week10_ne_det_official_inactives_2026-11-15.csv',sunday:'data/public_snapshots/nfl_week10_sunday_pregame_2026-11-15.csv',injurySun:'data/public_snapshots/nfl_week10_sunday_official_injury_designations_2026-11-15.csv',injuryReport:'data/public_snapshots/nfl_week10_final_injury_designations_2026-11-12.csv',week9grades:'data/public_snapshots/nfl_week09_results_summary_2026-11-10.csv',week10:'data/public_snapshots/nfl_week10_initial_projections_2026-11-12.csv',qbUpdate:'data/public_snapshots/nfl_week10_qb_corrected_2026-11-12.csv',week9:'data/public_snapshots/nfl_week_09_six_model_research_2026-11-04.csv',injuryV2:'data/public_snapshots/nfl_week09_injury_qb_epa_margin_2026-11-05.csv',finalInjury:'data/public_snapshots/nfl_week09_final_injury_2026-11-08.csv',kickoffs:'data/public_snapshots/nfl_week09_kickoffs_2026.csv',market:'data/bovada_lines.csv',week8:'data/four_model_week08/week08_four_model_comparison.csv'};
+const SOURCES={week13Gameday:'data/public_snapshots/nfl_week13_sunday_gameday_inactives_2026-12-06.csv',week13SundayFinal:'data/public_snapshots/nfl_week13_sunday_final_injury_2026-12-06.csv',week13Initial:'data/public_snapshots/nfl_week13_initial_2026-12-03.csv',sunday12Injuries:'data/public_snapshots/nfl_week12_sunday_final_injury_designations_2026-11-29.csv',chiDetInactives:'data/public_snapshots/nfl_week12_chi_det_official_inactives_2026-11-26.csv',thanksgivingInjuries:'data/public_snapshots/nfl_week12_final_injury_designations_2026-11-26.csv',week11Sunday:'data/public_snapshots/nfl_week11_sunday_pregame_2026-11-22.csv',injuryWeek11:'data/public_snapshots/nfl_week11_final_injury_designations_2026-11-22.csv',resultsKickoffs:'data/public_results/nfl_2026_game_kickoffs.csv',week11:'data/public_snapshots/nfl_week11_initial_projections_2026-11-19.csv',resultsGames:'data/public_results/nfl_2026_graded_games.csv',resultsSummary:'data/public_results/nfl_2026_results_summary.csv',directionalGames:'data/public_results/nfl_2026_full_directional_games.csv',directionalSummary:'data/public_results/nfl_2026_full_directional_summary.csv',miaMcCord:'data/public_snapshots/nfl_week10_mia_ind_mccord_corrected_2026-11-15.csv',qbAudit:'data/public_snapshots/nfl_week10_qb_identity_crosscheck_2026-11-15.csv',neDetFinal:'data/public_snapshots/nfl_week10_ne_det_inactives_adjusted_2026-11-15.csv',inactivesNE:'data/public_snapshots/nfl_week10_ne_det_official_inactives_2026-11-15.csv',sunday:'data/public_snapshots/nfl_week10_sunday_pregame_2026-11-15.csv',injurySun:'data/public_snapshots/nfl_week10_sunday_official_injury_designations_2026-11-15.csv',injuryReport:'data/public_snapshots/nfl_week10_final_injury_designations_2026-11-12.csv',week9grades:'data/public_snapshots/nfl_week09_results_summary_2026-11-10.csv',week10:'data/public_snapshots/nfl_week10_initial_projections_2026-11-12.csv',qbUpdate:'data/public_snapshots/nfl_week10_qb_corrected_2026-11-12.csv',week9:'data/public_snapshots/nfl_week_09_six_model_research_2026-11-04.csv',injuryV2:'data/public_snapshots/nfl_week09_injury_qb_epa_margin_2026-11-05.csv',finalInjury:'data/public_snapshots/nfl_week09_final_injury_2026-11-08.csv',kickoffs:'data/public_snapshots/nfl_week09_kickoffs_2026.csv',market:'data/bovada_lines.csv',week8:'data/four_model_week08/week08_four_model_comparison.csv'};
 const MODEL_NAMES={baseline:'Baseline',injury:'Injury (QB EPA)',efficiency:'Efficiency (research)',combined:'Combined (research)'};
 const COLORS={JAX:'#006778',BAL:'#35245d',CIN:'#ee6026',ATL:'#a6192e',DAL:'#184a80',IND:'#154880',LA:'#144886',LAR:'#144886',WAS:'#652f39',CLE:'#b94e16',NO:'#88774a',NYJ:'#195441',KC:'#b81930',DET:'#1561a3',MIA:'#007f86',DEN:'#ec651c',CAR:'#0079aa',NYG:'#0a3060',PHI:'#005b55',HOU:'#173858',LAC:'#f0b531',LV:'#5a6069',SF:'#ae2437',GB:'#15553c',NE:'#163c70',ARI:'#9e1436',SEA:'#1c567b',TB:'#b82834',CHI:'#c2561b',BUF:'#184c92',MIN:'#5c3383',TEN:'#385a82',PIT:'#eab634'};
 const TEAM_NAMES={JAX:'Jacksonville Jaguars',BAL:'Baltimore Ravens',CIN:'Cincinnati Bengals',ATL:'Atlanta Falcons',DAL:'Dallas Cowboys',IND:'Indianapolis Colts',LA:'Los Angeles Rams',LAR:'Los Angeles Rams',WAS:'Washington Commanders',CLE:'Cleveland Browns',NO:'New Orleans Saints',NYJ:'New York Jets',KC:'Kansas City Chiefs',DET:'Detroit Lions',MIA:'Miami Dolphins',DEN:'Denver Broncos',CAR:'Carolina Panthers',NYG:'New York Giants',PHI:'Philadelphia Eagles',HOU:'Houston Texans',LAC:'Los Angeles Chargers',LV:'Las Vegas Raiders',SF:'San Francisco 49ers',GB:'Green Bay Packers',NE:'New England Patriots',ARI:'Arizona Cardinals',SEA:'Seattle Seahawks',TB:'Tampa Bay Buccaneers',CHI:'Chicago Bears',BUF:'Buffalo Bills',MIN:'Minnesota Vikings',TEN:'Tennessee Titans',PIT:'Pittsburgh Steelers'};
 const state={model:'injury',query:'',filter:'all',sort:'time',current:null,view:'board'};
-const data={games:[],week8:[],market:[],archivedAt:'',frozenAt:'',injuryPublishedAt:'',finalPublishedAt:'',researchOnly:false,errors:[]};
+const data={week13Gameday:[],week13SundayFinal:[],games:[],week8:[],market:[],archivedAt:'',frozenAt:'',injuryPublishedAt:'',finalPublishedAt:'',researchOnly:false,errors:[]};
 const $=id=>document.getElementById(id);
 const clean=x=>String(x??'').trim();
 const norm=x=>clean(x).toUpperCase()==='LAR'?'LA':clean(x).toUpperCase();
@@ -575,6 +575,10 @@ function publishedWeekNumbers(){
 }
 // Add a matchup after checking both displayed starters against official evidence.
 const verifiedQuarterbackPairs = {
+  '2026_13_PHI_ARI': ['Joe Milton III', 'Kedon Slovis', 'https://www.philadelphiaeagles.com/news/game-preview-eagles-at-cardinals-six-storylines-to-follow-2026-nfl-week-13-joe-milton-devonta-smith-zach-ertz-trey-mcbride', 'https://www.azcardinals.com/news/injury-report-week-13-vs-eagles'],
+  '2026_13_MIA_DEN': ['Kyle McCord', 'Bo Nix', 'https://www.miamidolphins.com/news/transcript-qb-kyle-mccord-press-conference-december-2', 'https://www.denverbroncos.com/news/game-preview-broncos-set-for-week-13-matchup-vs-dolphins'],
+  '2026_13_BUF_NE': ['Josh Allen', 'Tommy DeVito', 'https://www.patriots.com/news/inactives-analysis-patriots-lb-christian-elliss-wr-romeo-doubs-active-for-sunday-s-week-13-matchup-vs-the-bills', 'https://www.patriots.com/news/inactives-analysis-patriots-lb-christian-elliss-wr-romeo-doubs-active-for-sunday-s-week-13-matchup-vs-the-bills'],
+  '2026_13_CAR_MIN': ['Bryce Young', 'Kirk Cousins', 'https://www.panthers.com/news/5-things-to-watch-as-the-panthers-finish-their-nfc-north-slate-with-the-vikings', 'https://www.vikings.com/news/carolina-panthers-game-preview-nfl-week-13-2026'],
   '2026_12_SEA_SF': ['Sam Darnold', 'Mac Jones', 'https://www.seahawks.com/news/sam-darnold-set-to-return-for-seahawks-week-12-road-game-vs-49ers-it-s-great-to-be-back', 'https://amp.nfl.com/news/brock-purdy-ankle-out-49ers-seahawks-mac-jones-start'],
   '2026_12_NE_LAC': ['Tommy DeVito', 'DJ Uiagalelei', 'https://www.patriots.com/news/patriots-gameplan-how-will-the-offense-adjust-for-qb-tommy-devito-in-sunday-s-week-12-matchup-vs-the-chargers', 'https://www.chargers.com/news/dj-uiagalelei-justin-herbert-starter-patriots-2026'],
 
@@ -621,6 +625,24 @@ function buildPublishedWeek(week){
    ['injury','baseline'].includes(r.model));
  if(!cohort.length)throw Error('No published model games for Week '+week);
  const byGame=new Map();
+ if(week===13 && Array.isArray(data.week13SundayFinal)){
+   const latest=new Map(data.week13SundayFinal.map(r=>[r.game_id,r]));
+   for(const row of cohort){if(row.model==='injury'&&latest.has(row.game_id)){
+     const fresh=latest.get(row.game_id);
+     row.projected_away=fresh.projected_away;row.projected_home=fresh.projected_home;
+     row.projected_total=fresh.projected_total;row.published_at_utc=fresh.published_at_utc;
+     row.forecast_file=SOURCES.week13SundayFinal;
+   }}
+ }
+ if(week===13 && Array.isArray(data.week13Gameday)){
+   const latest=new Map(data.week13Gameday.map(r=>[r.game_id,r]));
+   for(const row of cohort){if(row.model==='injury'&&latest.has(row.game_id)){
+     const fresh=latest.get(row.game_id);
+     row.projected_away=fresh.projected_away;row.projected_home=fresh.projected_home;
+     row.projected_total=fresh.projected_total;row.published_at_utc=fresh.published_at_utc;
+     row.forecast_file=SOURCES.week13Gameday;
+   }}
+ }
  // This comparison lives only on the board. Keep the prospective ledger separate.
  if(week===13 && !cohort.some(r=>r.game_id==='2026_13_KC_LA')){
    const id='2026_13_KC_LA';

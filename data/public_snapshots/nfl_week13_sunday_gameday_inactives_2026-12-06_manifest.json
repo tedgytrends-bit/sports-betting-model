@@ -1,0 +1,16 @@
+{
+  "status": "SUNDAY_GAMEDAY_INACTIVES_2026_WEEK13",
+  "published_at_utc": "2026-12-06T20:13:11+00:00",
+  "games": 4,
+  "model": "injury",
+  "previous_snapshot": "data/public_snapshots/nfl_week13_sunday_final_injury_2026-12-06.csv",
+  "new_snapshot": "data/public_snapshots/nfl_week13_sunday_gameday_inactives_2026-12-06.csv",
+  "injury_input_snapshot": "data/injury_snapshots/injuries_2026_week_13_20261206T201311Z.csv",
+  "availability_audit": "data/public_snapshots/nfl_week13_sunday_gameday_availability_audit_2026-12-06T201311Z.json",
+  "source_policy": "Official NFL and team game-day lists; exact existing player matches only. Unmatched names remain documented and are not fabricated into the injury input.",
+  "paid_api_requests": 0,
+  "sha256": {
+    "previous_snapshot": "873861cd5d7497f1890769e9b13123222cce7d90d47a46674ae7aea45c7d5bfb",
+    "new_snapshot": "dece5d10b30290d9aa1af03f87ac9b0b14abb559c9923c94d5db0f3c6247995f"
+  }
+}
