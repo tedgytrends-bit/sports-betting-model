@@ -1,0 +1,32 @@
+{
+  "generated_at_utc": "2026-12-06T18:14:35.848625+00:00",
+  "status": "RESEARCH_ONLY_ACTUAL_QB_REPLACEMENT_VALIDATION",
+  "impact_source": "qb_point_impact_audit_20261206T181338Z.csv",
+  "paired_prediction_source": "player_injury_paired_predictions_20261206T181339Z.csv",
+  "candidate_out_qb1_rows": 108,
+  "eligible_actual_qb_team_games": 70,
+  "development_2021_2023": {
+    "n": 21,
+    "pearson_r": 0.1977842838399632,
+    "spearman_r": 0.3,
+    "slope": 0.5859829961019832
+  },
+  "untouched_holdout_2024_2026": {
+    "n": 49,
+    "pearson_r": -0.10856519278425016,
+    "spearman_r": -0.1860204081632653,
+    "slope": -0.3513753024282816
+  },
+  "actual_primary_qb_matches_listed_replacement_rate": 0.8857142857142857,
+  "actual_primary_qb_median_prior_games": 20.5,
+  "holdout_mean_score_residual": -3.6877132716737266,
+  "holdout_mean_absolute_score_residual": 8.495619199940418,
+  "limitations": [
+    "Actual primary QB is identified by target-game passer dropback counts; this is retrospective participation evidence, not a pregame depth-chart input.",
+    "All QB valuation statistics are strictly prior to the target season/week; target-game outcomes are not used in player ratings.",
+    "Only QB1 OUT cases with same-team prior history for the listed replacement are candidates; actual primary passer must have at least three prior games.",
+    "Passer IDs may not capture every QB snap, and the most frequent passer is not necessarily the only QB who played.",
+    "Small, nonrandom injury samples and correlation do not establish causal point value.",
+    "Research only; no production projections or prospective records are modified."
+  ]
+}

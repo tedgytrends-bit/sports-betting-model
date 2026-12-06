@@ -1,0 +1,79 @@
+{
+  "generated_at_utc": "2026-12-06T18:14:27.076000+00:00",
+  "status": "RESEARCH_ONLY_EMPIRICAL_VALIDATION_NOT_PRODUCTION",
+  "impact_source": "qb_point_impact_audit_20261206T181338Z.csv",
+  "paired_prediction_source": "player_injury_paired_predictions_20261206T181339Z.csv",
+  "filters": {
+    "injury_status": "OUT",
+    "injured_qb_depth_rank": 1,
+    "replacement_must_have_same_team_prior_history": true,
+    "play_by_play_participation_check": "injured QB absent from passer/rusher IDs; listed replacement present",
+    "minimum_replacement_prior_games": 3,
+    "minimum_prior_opportunities": "Not available in current point-impact output; prior-game threshold used instead.",
+    "actual_participation_verification": "Require injured QB absent from passer/rusher IDs and listed replacement present in same-team game passer/rusher IDs; conservative proxy, not full snap verification.",
+    "duplicate_qb1_out_rows": "After PBP verification, collapse multiple eligible player rows to one team-game using median impact; row counts and IDs retained."
+  },
+  "candidate_player_rows_before_pbp_verification": 110,
+  "pbp_verified_player_rows": 93,
+  "candidate_team_games_before_pbp_verification": 108,
+  "eligible_cases": 71,
+  "eligible_player_rows_before_team_game_aggregation": 93,
+  "team_games_with_multiple_eligible_qb_rows": 2,
+  "unique_games": 71,
+  "control_team_games": 2089,
+  "correlation_results": {
+    "all_eligible_qb1_out_cases": {
+      "n": 71,
+      "pearson_r": -0.060288544252221674,
+      "spearman_r": -0.08319919517102614,
+      "ols_slope_points_per_impact_point": -0.17464764536507185
+    },
+    "development_2021_2023": {
+      "n": 21,
+      "pearson_r": 0.12663918959910103,
+      "spearman_r": 0.21428571428571425,
+      "ols_slope_points_per_impact_point": 0.4909337493929528
+    },
+    "holdout_2024_2026": {
+      "n": 50,
+      "pearson_r": -0.0827282319072005,
+      "spearman_r": -0.1363265306122449,
+      "ols_slope_points_per_impact_point": -0.23168779725487987,
+      "pearson_bootstrap_95_ci": {
+        "lower_95": -0.34502019102725606,
+        "upper_95": 0.19151382374256815,
+        "valid_draws": 2000
+      }
+    }
+  },
+  "score_residuals": {
+    "eligible_qb1_out": {
+      "n": 71,
+      "mean_actual_minus_baseline_points": -2.8303202706522943,
+      "median_actual_minus_baseline_points": -2.571113511553822,
+      "mae_of_baseline_team_score": 8.053231620202325
+    },
+    "control_team_games": {
+      "n": 2089,
+      "mean_actual_minus_baseline_points": 0.42752495157958637,
+      "median_actual_minus_baseline_points": -0.03814562221251805,
+      "mae_of_baseline_team_score": 7.608241507974545
+    }
+  },
+  "impact_distribution": {
+    "median": 1.8015864016201022,
+    "p25": -0.06003346417865492,
+    "p75": 4.427165791281574
+  },
+  "interpretation": {
+    "expected_relationship": "If the estimated absence impact is meaningful, larger positive impact should generally associate with more negative actual-minus-baseline team score residuals.",
+    "limitations": [
+      "PBP verification uses passer/rusher participation, not every offensive snap; QBs with no recorded pass/rush event may be misclassified or excluded.",
+      "The listed replacement must record a passer/rusher action, but this does not establish that they played every QB snap or were the only replacement.",
+      "OUT report status and historical depth chart still do not prove public report timing or full-game absence.",
+      "Small eligible samples and nonrandom QB absences limit statistical power.",
+      "Controls are descriptive and not matched or randomized.",
+      "Correlation is association, not causal calibration; no point adjustment is approved."
+    ]
+  }
+}
