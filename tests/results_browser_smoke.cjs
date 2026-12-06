@@ -63,7 +63,7 @@ async function main(){
           await page.goto(target,{waitUntil:'domcontentloaded'});
           await page.locator('.result-game-card').first().waitFor({timeout:30000});
           assert.equal(await page.locator('.result-overview-card').count(),2,'Must show two overall record cards');
-          assert.equal(await page.locator('.result-game-card').count(),source.current,'Initial filter should show latest published week');
+          assert.equal(await page.locator('.result-game-card').count(),source.current+Number(!routeName&&source.latest===13),'Initial filter should show latest published week');
           assert.ok((await page.locator('#results-cards').innerText()).includes(source.totals),'Directional Injury total record missing');
           assert.ok((await page.locator('#results-cards').innerText()).includes(source.ats),'Injury ATS record missing');
           assert.equal(await page.locator('#results-error').isVisible(),false,'Error notice shown despite complete data');
@@ -93,7 +93,7 @@ async function main(){
           assert.match(await page.locator('.result-game-card').first().innerText(),/JAX @ BAL/);
           assert.match(await page.locator('.result-game-card').last().innerText(),/BUF @ MIN/);
           await page.selectOption('#results-week-filter','all');
-          assert.equal(await page.locator('.result-game-card').count(),source.all);
+          assert.equal(await page.locator('.result-game-card').count(),source.all+Number(!routeName));
           await page.selectOption('#results-day-filter','Monday');
           assert.ok(await page.locator('.result-game-card').count()>=1,'Monday games filter empty');
           assert.deepEqual(errors,[],'JavaScript page exceptions: '+errors.join('; '));
@@ -120,6 +120,10 @@ async function main(){
             const opener=page.locator('.game-card').first();
             assert.equal(await opener.locator('[data-game]').getAttribute('data-game'),'2026_13_KC_LA');
             assert.match(await opener.innerText(),/POSTED AFTER KICKOFF/);
+            assert.match(await opener.innerText(),/FINAL: KC 17.*LA 10/);
+            await opener.locator('summary').click();
+            assert.match(await opener.innerText(),/Harrison Butker/);
+            assert.match(await opener.innerText(),/Coleman Shelton/);
             assert.match(await opener.innerText(),/LA \+1.5/);
             assert.match(await opener.innerText(),/Over 43.5/i);
             await opener.locator('[data-game]').click();

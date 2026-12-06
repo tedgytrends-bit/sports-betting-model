@@ -140,6 +140,7 @@
       +'<div><div class="result-pick-title">ATS</div><div class="result-pick-line"><b>'+escape(atsPick)+'</b>'+grade(item.ats_result)+'</div></div>'
       +'<div><div class="result-pick-title">TOTAL</div><div class="result-pick-line"><b>'+escape(totalPick)+'</b>'+grade(item.total_result)+'</div></div>'
       +'</div>'
+      +(item.record_class==='POST_KICKOFF_RESEARCH_ONLY'?'<div class="result-game-note">Posted after kickoff · excluded from official records</div>':'')
       +(fallback?'<div class="result-game-note">† Retrospective direction from the archived Baseline forecast; not an original Injury pick.</div>':'')
       +(rookie?'<div class="result-game-note">QB value uncalibrated · research-only prediction</div>':'')
       +'</article>';
@@ -178,7 +179,8 @@
       if(Number.isFinite(aTime)&&Number.isFinite(bTime))return aTime-bTime||a.game_id.localeCompare(b.game_id);
       return (dayOrder[a.day]??7)-(dayOrder[b.day]??7)||a.game_id.localeCompare(b.game_id);
     }
-    const filtered=games.filter(g=>(state.week==='all'||String(g.week)===state.week)
+    const extra=(data.lateResults||[]).filter(r=>r.record_class==='POST_KICKOFF_RESEARCH_ONLY'&&!games.some(g=>g.game_id===r.game_id));
+    const filtered=games.concat(extra).filter(g=>(state.week==='all'||String(g.week)===state.week)
       &&(state.day==='all'||g.day===state.day))
       .sort((a,b)=>Number(b.week)-Number(a.week)
         ||chronological(a,b));
