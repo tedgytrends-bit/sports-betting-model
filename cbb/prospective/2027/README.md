@@ -1,43 +1,43 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 06, 2026, 03:18 PM Central Time**
+**As of December 06, 2026, 09:23 PM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
-**Tracked completed games:** 1266 · **Completed without valid frozen record:** 465 · **Invalid frozen records:** 0
+**Tracked completed games:** 1281 · **Completed without valid frozen record:** 468 · **Invalid frozen records:** 0
 
 ## Season-to-date — all directional leans (no edge threshold)
 
 | Model | ATS W–L–P | ATS ROI | ATS point error | Totals W–L–P | Totals ROI | Total point error |
 |---|---:|---:|---:|---:|---:|---:|
-| Team baseline | 620-631-8 | -5.35% | 11.98 | 648-611-6 | -1.73% | 14.01 |
-| Player v2 | 658-593-8 | +0.41% | 10.57 | 637-622-6 | -3.39% | 13.79 |
-| Player + opponent v3 | 630-579-7 | -0.52% | 10.42 | 614-602-6 | -3.59% | 13.69 |
-| Player + rotation v4 | 637-572-7 | +0.58% | 10.44 | 641-575-6 | +0.63% | 14.13 |
-| Player + opponent + rotation v4 | 647-562-7 | +2.15% | 10.26 | 645-571-6 | +1.26% | 14.11 |
+| Team baseline | 625-641-8 | -5.72% | 12.04 | 654-620-6 | -1.99% | 13.99 |
+| Player v2 | 661-605-8 | -0.32% | 10.63 | 646-628-6 | -3.18% | 13.76 |
+| Player + opponent v3 | 634-590-7 | -1.11% | 10.47 | 622-609-6 | -3.52% | 13.65 |
+| Player + rotation v4 | 640-584-7 | -0.18% | 10.51 | 649-582-6 | +0.65% | 14.08 |
+| Player + opponent + rotation v4 | 651-573-7 | +1.53% | 10.32 | 653-578-6 | +1.26% | 14.06 |
 
 ## ATS results when projected edge is at least 3.5 points
 
 | Model | ATS record | Hypothetical ROI | Number of selected games |
 |---|---:|---:|---:|
-| Team baseline | 455-441-5 | -3.04% | 901 |
-| Player v2 | 377-349-3 | -0.86% | 729 |
-| Player + opponent v3 | 348-317-3 | -0.10% | 668 |
-| Player + rotation v4 | 366-312-3 | +3.04% | 681 |
-| Player + opponent + rotation v4 | 346-302-1 | +1.93% | 649 |
+| Team baseline | 457-450-5 | -3.79% | 912 |
+| Player v2 | 379-357-3 | -1.69% | 739 |
+| Player + opponent v3 | 349-323-3 | -0.85% | 675 |
+| Player + rotation v4 | 368-321-3 | +1.96% | 692 |
+| Player + opponent + rotation v4 | 347-308-1 | +1.14% | 656 |
 
 ## Recent tracking windows
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 149 | 75-74 | -3.90% | 62-86 | -20.02% |
-| Past 7 days | 305 | 152-152 | -4.55% | 137-167 | -13.97% |
+| Past 48 hours | 146 | 68-78 | -11.08% | 62-83 | -18.37% |
+| Past 7 days | 313 | 150-162 | -8.22% | 142-170 | -13.11% |
 
 ## By game date (Central Time)
 
 | Date | Tracked games | Player v2 ATS | Player v2 totals |
 |---|---:|---:|---:|
-| 2026-12-06 | 19 | 6-13 | 5-14 |
+| 2026-12-06 | 34 | 9-25 | 14-20 |
 | 2026-12-05 | 112 | 59-53 | 48-63 |
 | 2026-12-04 | 18 | 10-8 | 9-9 |
 | 2026-12-03 | 24 | 13-11 | 17-7 |
@@ -58,35 +58,35 @@ Positive = the additional model reduced average point error **on identical froze
 
 | Model | Matched games | ATS error reduction | Totals error reduction |
 |---|---:|---:|---:|
-| Player v2 | 1266 | +1.408 | +0.220 |
-| Player + opponent v3 | 1223 | +1.533 | +0.279 |
-| Player + rotation v4 | 1223 | +1.513 | -0.155 |
-| Player + opponent + rotation v4 | 1223 | +1.695 | -0.140 |
+| Player v2 | 1281 | +1.414 | +0.231 |
+| Player + opponent v3 | 1238 | +1.549 | +0.291 |
+| Player + rotation v4 | 1238 | +1.512 | -0.138 |
+| Player + opponent + rotation v4 | 1238 | +1.702 | -0.120 |
 
 ## Most recently completed tracked games
 
 | Date (Central) | Matchup | Final (away–home) | Frozen home spread | Frozen total | Player v2 ATS | Player v2 total |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-06 | Vanderbilt @ California | 87.0-70.0 | 9.5 | 151.5 | L | W |
+| 2026-12-06 | Tulsa @ Missouri State | 75.0-50.0 | 9.5 | 141.5 | L | L |
+| 2026-12-06 | NC State @ Tennessee | 79.0-78.0 | -4.5 | 146.5 | W | W |
+| 2026-12-06 | Kansas @ Missouri | 97.0-64.0 | 6.5 | 153.5 | L | W |
+| 2026-12-06 | North Dakota State @ Washington State | 95.0-86.0 | -10.5 | 148.5 | W | W |
+| 2026-12-06 | Mississippi Valley State @ North Texas | 60.0-67.0 | -26.5 | 143.5 | L | L |
+| 2026-12-06 | Eastern Kentucky @ Auburn | 60.0-95.0 | -30.5 | 152.5 | L | W |
+| 2026-12-06 | Pacific @ Stanford | 49.0-62.0 | -10.5 | 133.5 | L | L |
+| 2026-12-06 | Louisiana Tech @ Jacksonville State | 74.0-55.0 | -2.5 | 134.5 | L | L |
+| 2026-12-06 | Longwood @ James Madison | 81.0-79.0 | -9.5 | 158.5 | L | L |
+| 2026-12-06 | Murray State @ Georgia Tech | 88.0-77.0 | 7.5 | 167.5 | L | W |
+| 2026-12-06 | Arkansas-Pine Bluff @ Texas A&M | 42.0-120.0 | -49.5 | 167.5 | L | L |
+| 2026-12-06 | Brown @ Central Connecticut | 65.0-76.0 | 5.5 | 130.5 | W | W |
+| 2026-12-06 | Little Rock @ Arkansas State | 77.0-88.0 | -10.5 | 170.5 | L | W |
+| 2026-12-06 | Butler @ North Carolina | 80.0-84.0 | -6.5 | 157.5 | L | W |
 | 2026-12-06 | North Alabama @ Charlotte | 78.0-89.0 | -16.5 | 145.5 | W | L |
 | 2026-12-06 | Southeast Missouri State @ Saint Louis | 73.0-98.0 | -24.5 | 160.5 | L | W |
 | 2026-12-06 | Davidson @ Charleston | 98.0-79.0 | 1.5 | 149.5 | L | L |
 | 2026-12-06 | Louisiana @ Tulane | 78.0-73.0 | -4.5 | 134.5 | L | W |
 | 2026-12-06 | Rider @ Niagara | 75.0-80.0 | -5.5 | 140.5 | W | L |
-| 2026-12-06 | Siena @ Quinnipiac | 99.0-78.0 | 3.5 | 162.5 | L | L |
-| 2026-12-06 | Sacred Heart @ Saint Peter's | 64.0-79.0 | 1.5 | 133.5 | W | L |
-| 2026-12-06 | Navy @ Air Force | 74.0-88.0 | -6.5 | 148.5 | L | L |
-| 2026-12-06 | Princeton @ Northeastern | 72.0-77.0 | 1.5 | 147.5 | L | L |
-| 2026-12-06 | American University @ UCF | 58.0-86.0 | -15.5 | 151.5 | L | L |
-| 2026-12-06 | Wake Forest @ Massachusetts | 88.0-59.0 | 11.5 | 145.5 | L | L |
-| 2026-12-06 | Mount St. Mary's @ Canisius | 68.0-65.0 | 3.5 | 141.5 | W | L |
-| 2026-12-06 | Marist @ Iona | 55.0-57.0 | -4.5 | 126.5 | L | L |
-| 2026-12-06 | Southern Indiana @ Indiana State | 65.0-64.0 | -10.5 | 142.5 | L | L |
-| 2026-12-06 | Fairfield @ Merrimack | 60.0-67.0 | -6.5 | 128.5 | L | W |
-| 2026-12-06 | Le Moyne @ Clemson | 40.0-64.0 | -26.5 | 146.5 | W | W |
-| 2026-12-06 | UT Martin @ South Carolina | 57.0-64.0 | -13.5 | 138.5 | L | L |
-| 2026-12-06 | Maryland @ Ohio State | 66.0-65.0 | -7.5 | 155.5 | W | W |
-| 2026-12-06 | Vermont @ Florida | 47.0-87.0 | -33.5 | 139.5 | L | L |
-| 2026-12-05 | Gonzaga @ UCLA | 81.0-89.0 | -1.5 | 151.5 | W | W |
 
 ## Interpretation
 
