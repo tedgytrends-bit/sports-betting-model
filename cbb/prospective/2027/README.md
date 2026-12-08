@@ -1,26 +1,26 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 07, 2026, 08:58 PM Central Time**
+**As of December 08, 2026, 02:49 PM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
-**Tracked completed games:** 1293 · **Completed without valid frozen record:** 473 · **Invalid frozen records:** 0
+**Tracked completed games:** 1295 · **Completed without valid frozen record:** 474 · **Invalid frozen records:** 0
 
 ## Season-to-date — all directional leans (no edge threshold)
 
 | Model | ATS W–L–P | ATS ROI | ATS point error | Totals W–L–P | Totals ROI | Total point error |
 |---|---:|---:|---:|---:|---:|---:|
-| Team baseline | 629-649-8 | -6.00% | 12.05 | 663-623-6 | -1.57% | 14.02 |
-| Player v2 | 665-613-8 | -0.66% | 10.62 | 653-633-6 | -3.05% | 13.80 |
-| Player + opponent v3 | 641-595-7 | -0.99% | 10.45 | 629-614-6 | -3.38% | 13.70 |
-| Player + rotation v4 | 645-591-7 | -0.37% | 10.51 | 657-586-6 | +0.90% | 14.12 |
-| Player + opponent + rotation v4 | 659-577-7 | +1.78% | 10.30 | 661-582-6 | +1.51% | 14.11 |
+| Team baseline | 630-650-8 | -6.00% | 12.05 | 663-625-6 | -1.72% | 14.01 |
+| Player v2 | 667-613-8 | -0.52% | 10.62 | 653-635-6 | -3.20% | 13.80 |
+| Player + opponent v3 | 642-596-7 | -0.99% | 10.45 | 629-616-6 | -3.53% | 13.71 |
+| Player + rotation v4 | 647-591-7 | -0.23% | 10.51 | 657-588-6 | +0.74% | 14.12 |
+| Player + opponent + rotation v4 | 661-577-7 | +1.92% | 10.29 | 661-584-6 | +1.35% | 14.10 |
 
 ## ATS results when projected edge is at least 3.5 points
 
 | Model | ATS record | Hypothetical ROI | Number of selected games |
 |---|---:|---:|---:|
-| Team baseline | 460-454-5 | -3.90% | 919 |
+| Team baseline | 461-454-5 | -3.79% | 920 |
 | Player v2 | 380-361-3 | -2.09% | 744 |
 | Player + opponent v3 | 350-324-3 | -0.86% | 677 |
 | Player + rotation v4 | 370-323-3 | +1.92% | 696 |
@@ -30,14 +30,14 @@ Research-only performance from projections **actually frozen before tipoff**. No
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 49 | 15-34 | -41.56% | 22-27 | -14.29% |
-| Past 7 days | 315 | 150-164 | -8.80% | 143-171 | -13.06% |
+| Past 48 hours | 26 | 8-18 | -41.26% | 13-13 | -4.55% |
+| Past 7 days | 316 | 151-164 | -8.48% | 143-172 | -13.33% |
 
 ## By game date (Central Time)
 
 | Date | Tracked games | Player v2 ATS | Player v2 totals |
 |---|---:|---:|---:|
-| 2026-12-07 | 12 | 4-8 | 7-5 |
+| 2026-12-07 | 14 | 6-8 | 7-7 |
 | 2026-12-06 | 34 | 9-25 | 14-20 |
 | 2026-12-05 | 112 | 59-53 | 48-63 |
 | 2026-12-04 | 18 | 10-8 | 9-9 |
@@ -58,15 +58,17 @@ Positive = the additional model reduced average point error **on identical froze
 
 | Model | Matched games | ATS error reduction | Totals error reduction |
 |---|---:|---:|---:|
-| Player v2 | 1293 | +1.427 | +0.213 |
-| Player + opponent v3 | 1250 | +1.578 | +0.270 |
-| Player + rotation v4 | 1250 | +1.520 | -0.148 |
-| Player + opponent + rotation v4 | 1250 | +1.730 | -0.133 |
+| Player v2 | 1295 | +1.435 | +0.208 |
+| Player + opponent v3 | 1252 | +1.585 | +0.265 |
+| Player + rotation v4 | 1252 | +1.525 | -0.151 |
+| Player + opponent + rotation v4 | 1252 | +1.736 | -0.135 |
 
 ## Most recently completed tracked games
 
 | Date (Central) | Matchup | Final (away–home) | Frozen home spread | Frozen total | Player v2 ATS | Player v2 total |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-07 | Alabama State @ Oklahoma | 45.0-86.0 | -25.5 | 140.5 | W | L |
+| 2026-12-07 | William & Mary @ Ole Miss | 72.0-93.0 | -21.5 | 157.5 | W | L |
 | 2026-12-07 | Texas A&M-Corpus Christi @ LSU New Orleans | 86.0-77.0 | 3.5 | 146.5 | L | W |
 | 2026-12-07 | Incarnate Word @ McNeese | 64.0-70.0 | -18.5 | 141.5 | L | L |
 | 2026-12-07 | Florida Gulf Coast @ Loyola Marymount | 69.0-73.0 | -8.5 | 145.5 | L | L |
@@ -85,8 +87,6 @@ Positive = the additional model reduced average point error **on identical froze
 | 2026-12-06 | Kansas @ Missouri | 97.0-64.0 | 6.5 | 153.5 | L | W |
 | 2026-12-06 | North Dakota State @ Washington State | 95.0-86.0 | -10.5 | 148.5 | W | W |
 | 2026-12-06 | Mississippi Valley State @ North Texas | 60.0-67.0 | -26.5 | 143.5 | L | L |
-| 2026-12-06 | Eastern Kentucky @ Auburn | 60.0-95.0 | -30.5 | 152.5 | L | W |
-| 2026-12-06 | Pacific @ Stanford | 49.0-62.0 | -10.5 | 133.5 | L | L |
 
 ## Interpretation
 
