@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '35 8,12,14,16 * 11,12,1,2,3,4 *'
+    - cron: '11 15 * 11,12,1,2,3,4 *'
   workflow_run:
     workflows: ['CBB 2026-27 Pregame Shadow Snapshots']
     types: [completed]
@@ -21,7 +22,6 @@ concurrency:
   cancel-in-progress: false
 jobs:
   audit:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
