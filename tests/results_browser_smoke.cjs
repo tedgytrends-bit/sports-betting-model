@@ -22,6 +22,8 @@ latest=max(int(r["week"]) for r in games)
 print(json.dumps(dict(latest=latest,current=sum(int(r["week"])==latest for r in games),
                      all=len(games),ats=record("ats"),totals=record("totals"))))
 `],{cwd:ROOT,encoding:'utf8'}));
+const late=require('../docs/late-results.json');
+const currentLate=late.filter(r=>Number(r.week)===source.latest).length;
 const PORT=8765;
 const BASE_URL='http://127.0.0.1:'+PORT;
 
@@ -63,7 +65,7 @@ async function main(){
           await page.goto(target,{waitUntil:'domcontentloaded'});
           await page.locator('.result-game-card').first().waitFor({timeout:30000});
           assert.equal(await page.locator('.result-overview-card').count(),2,'Must show two overall record cards');
-          assert.equal(await page.locator('.result-game-card').count(),source.current+Number(!routeName&&source.latest===13),'Initial filter should show latest published week');
+          assert.equal(await page.locator('.result-game-card').count(),source.current+(routeName?0:currentLate),'Initial filter should show latest published week');
           assert.ok((await page.locator('#results-cards').innerText()).includes(source.totals),'Directional Injury total record missing');
           assert.ok((await page.locator('#results-cards').innerText()).includes(source.ats),'Injury ATS record missing');
           assert.equal(await page.locator('#results-error').isVisible(),false,'Error notice shown despite complete data');
@@ -93,7 +95,7 @@ async function main(){
           assert.match(await page.locator('.result-game-card').first().innerText(),/JAX @ BAL/);
           assert.match(await page.locator('.result-game-card').last().innerText(),/BUF @ MIN/);
           await page.selectOption('#results-week-filter','all');
-          assert.equal(await page.locator('.result-game-card').count(),source.all+Number(!routeName));
+          assert.equal(await page.locator('.result-game-card').count(),source.all+(routeName?0:late.length));
           await page.selectOption('#results-day-filter','Monday');
           assert.ok(await page.locator('.result-game-card').count()>=1,'Monday games filter empty');
           assert.deepEqual(errors,[],'JavaScript page exceptions: '+errors.join('; '));
@@ -106,7 +108,7 @@ async function main(){
           await page.locator(nav+' [data-view="board"]').click();
           await page.locator('.game-card').first().waitFor({timeout:15000});
           const currentWeek=routeName?10:source.latest;
-          const currentGames=routeName||currentWeek===13?14:source.current;
+          const currentGames=routeName?14:source.current+currentLate;
           assert.equal(await page.locator('.game-card').count(),currentGames,'Published slate not loaded');
           assert.equal(Number(await page.locator('#kpi-games').innerText()),currentGames);
           assert.match(await page.locator('.hero h1').first().innerText(),new RegExp('Week '+currentWeek+' projections'));
@@ -116,6 +118,11 @@ async function main(){
           assert.ok(await page.locator('.game-injuries').count()>=10,'Official injury information unexpectedly missing');
           assert.equal(await page.locator('.game-injuries[open]').count(),0,
             'Detailed injury lists should be collapsed by default');
+          }else if(currentWeek===14){
+            const opener=page.locator('.game-card').first();
+            assert.match(await opener.innerText(),/POSTED AFTER KICKOFF/);
+            assert.equal(await opener.locator('[data-game]').getAttribute('data-game'),'2026_14_MIN_NE');
+            assert.equal(await page.locator('.game-card [data-game]').last().getAttribute('data-game'),'2026_14_PIT_JAX');
           }else if(currentWeek===13){
             const opener=page.locator('.game-card').first();
             assert.equal(await opener.locator('[data-game]').getAttribute('data-game'),'2026_13_KC_LA');
