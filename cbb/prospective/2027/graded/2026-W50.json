@@ -4536,6 +4536,62 @@
         }
       },
       "source": "Frozen Draft Kings odds; hypothetical -110 stakes"
+    },
+    "375790": {
+      "id": "375790",
+      "date": "2026-12-11",
+      "away": "Denver",
+      "home": "UTSA",
+      "tip_utc": "2026-12-11T17:00:00Z",
+      "captured_utc": "2026-12-11T06:34:31.894800Z",
+      "home_points": 73.0,
+      "away_points": 81.0,
+      "home_spread": -2.5,
+      "market_total": 146.5,
+      "market_provider": "DraftKings",
+      "models": {
+        "baseline": {
+          "ats_edge": 0.659,
+          "total_edge": -2.024,
+          "ats": "L",
+          "total": "L",
+          "margin_mae": 11.159,
+          "total_mae": 9.524
+        },
+        "player_v2": {
+          "ats_edge": -2.064,
+          "total_edge": -2.175,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 8.436,
+          "total_mae": 9.675
+        },
+        "player_opp_v3": {
+          "ats_edge": -3.301,
+          "total_edge": -3.215,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 7.199,
+          "total_mae": 10.715
+        },
+        "player_rot_v4": {
+          "ats_edge": -2.3,
+          "total_edge": -2.851,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 8.2,
+          "total_mae": 10.351
+        },
+        "player_all_v4": {
+          "ats_edge": -3.569,
+          "total_edge": -3.545,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 6.931,
+          "total_mae": 11.045
+        }
+      },
+      "source": "Frozen DraftKings odds; hypothetical -110 stakes"
     }
   },
   "untracked": {
@@ -4609,7 +4665,9 @@
     "espn-401926205": "No pre-tip frozen observation",
     "espn-401921110": "No pre-tip frozen observation",
     "espn-401927868": "No pre-tip frozen observation",
-    "espn-401925944": "No pre-tip frozen observation"
+    "espn-401925944": "No pre-tip frozen observation",
+    "espn-401926798": "No pre-tip frozen observation",
+    "espn-401927372": "No pre-tip frozen observation"
   },
   "invalid": {}
 }
