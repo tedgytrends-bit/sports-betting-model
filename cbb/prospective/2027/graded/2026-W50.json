@@ -10248,6 +10248,62 @@
         }
       },
       "source": "Frozen DraftKings odds; hypothetical -110 stakes"
+    },
+    "373139": {
+      "id": "373139",
+      "date": "2026-12-13",
+      "away": "Gonzaga",
+      "home": "Creighton",
+      "tip_utc": "2026-12-13T03:00:00Z",
+      "captured_utc": "2026-12-12T06:32:02.532745Z",
+      "home_points": 73.0,
+      "away_points": 69.0,
+      "home_spread": 1.5,
+      "market_total": 159.5,
+      "market_provider": "DraftKings",
+      "models": {
+        "baseline": {
+          "ats_edge": 3.352,
+          "total_edge": -0.215,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 2.148,
+          "total_mae": 17.285
+        },
+        "player_v2": {
+          "ats_edge": 4.421,
+          "total_edge": 5.437,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 1.079,
+          "total_mae": 22.937
+        },
+        "player_opp_v3": {
+          "ats_edge": 4.412,
+          "total_edge": 5.482,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 1.088,
+          "total_mae": 22.982
+        },
+        "player_rot_v4": {
+          "ats_edge": 4.612,
+          "total_edge": 6.331,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 0.888,
+          "total_mae": 23.831
+        },
+        "player_all_v4": {
+          "ats_edge": 4.539,
+          "total_edge": 6.62,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 0.961,
+          "total_mae": 24.12
+        }
+      },
+      "source": "Frozen DraftKings odds; hypothetical -110 stakes"
     }
   },
   "untracked": {
