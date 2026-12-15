@@ -1,42 +1,43 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 13, 2026, 11:39 PM Central Time**
+**As of December 14, 2026, 11:35 PM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
-**Tracked completed games:** 1492 · **Completed without valid frozen record:** 561 · **Invalid frozen records:** 0
+**Tracked completed games:** 1503 · **Completed without valid frozen record:** 566 · **Invalid frozen records:** 0
 
 ## Season-to-date — all directional leans (no edge threshold)
 
 | Model | ATS W–L–P | ATS ROI | ATS point error | Totals W–L–P | Totals ROI | Total point error |
 |---|---:|---:|---:|---:|---:|---:|
-| Team baseline | 724-752-8 | -6.32% | 12.07 | 761-724-6 | -2.16% | 14.04 |
-| Player v2 | 764-712-8 | -1.18% | 10.63 | 753-732-6 | -3.18% | 13.87 |
-| Player + opponent v3 | 737-697-7 | -1.87% | 10.40 | 728-714-6 | -3.60% | 13.76 |
-| Player + rotation v4 | 747-687-7 | -0.55% | 10.54 | 754-688-6 | -0.18% | 14.12 |
-| Player + opponent + rotation v4 | 747-687-7 | -0.55% | 10.26 | 760-682-6 | +0.62% | 14.10 |
+| Team baseline | 733-754-8 | -5.86% | 12.06 | 767-729-6 | -2.11% | 14.03 |
+| Player v2 | 772-715-8 | -0.88% | 10.63 | 759-737-6 | -3.13% | 13.86 |
+| Player + opponent v3 | 744-701-7 | -1.70% | 10.40 | 735-718-6 | -3.41% | 13.75 |
+| Player + rotation v4 | 755-690-7 | -0.25% | 10.54 | 760-693-6 | -0.14% | 14.10 |
+| Player + opponent + rotation v4 | 754-691-7 | -0.38% | 10.26 | 766-687-6 | +0.64% | 14.09 |
 
 ## ATS results when projected edge is at least 3.5 points
 
 | Model | ATS record | Hypothetical ROI | Number of selected games |
 |---|---:|---:|---:|
-| Team baseline | 525-532-5 | -5.15% | 1062 |
-| Player v2 | 432-415-3 | -2.62% | 850 |
-| Player + opponent v3 | 391-374-3 | -2.41% | 768 |
-| Player + rotation v4 | 422-378-3 | +0.70% | 803 |
-| Player + opponent + rotation v4 | 384-356-1 | -0.93% | 741 |
+| Team baseline | 533-534-5 | -4.61% | 1072 |
+| Player v2 | 438-417-3 | -2.19% | 858 |
+| Player + opponent v3 | 393-375-3 | -2.30% | 771 |
+| Player + rotation v4 | 427-380-3 | +1.01% | 810 |
+| Player + opponent + rotation v4 | 387-357-1 | -0.70% | 745 |
 
 ## Recent tracking windows
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 119 | 63-56 | +1.07% | 57-62 | -8.56% |
-| Past 7 days | 211 | 103-107 | -6.36% | 107-104 | -3.19% |
+| Past 48 hours | 39 | 20-19 | -2.10% | 19-20 | -6.99% |
+| Past 7 days | 208 | 105-102 | -3.16% | 106-102 | -2.71% |
 
 ## By game date (Central Time)
 
 | Date | Tracked games | Player v2 ATS | Player v2 totals |
 |---|---:|---:|---:|
+| 2026-12-14 | 11 | 8-3 | 6-5 |
 | 2026-12-13 | 28 | 12-16 | 13-15 |
 | 2026-12-12 | 91 | 51-40 | 44-47 |
 | 2026-12-11 | 14 | 5-9 | 10-4 |
@@ -50,7 +51,6 @@ Research-only performance from projections **actually frozen before tipoff**. No
 | 2026-12-03 | 24 | 13-11 | 17-7 |
 | 2026-12-02 | 63 | 30-33 | 25-38 |
 | 2026-12-01 | 52 | 25-26 | 23-29 |
-| 2026-11-30 | 10 | 4-6 | 6-4 |
 
 ## Matched-game spread error relative to team baseline
 
@@ -58,15 +58,26 @@ Positive = the additional model reduced average point error **on identical froze
 
 | Model | Matched games | ATS error reduction | Totals error reduction |
 |---|---:|---:|---:|
-| Player v2 | 1492 | +1.435 | +0.170 |
-| Player + opponent v3 | 1449 | +1.649 | +0.241 |
-| Player + rotation v4 | 1449 | +1.507 | -0.113 |
-| Player + opponent + rotation v4 | 1449 | +1.786 | -0.098 |
+| Player v2 | 1503 | +1.428 | +0.173 |
+| Player + opponent v3 | 1460 | +1.640 | +0.244 |
+| Player + rotation v4 | 1460 | +1.496 | -0.109 |
+| Player + opponent + rotation v4 | 1460 | +1.776 | -0.093 |
 
 ## Most recently completed tracked games
 
 | Date (Central) | Matchup | Final (away–home) | Frozen home spread | Frozen total | Player v2 ATS | Player v2 total |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-14 | Arizona State @ Oregon State | 81.0-83.0 | -1.5 | 154.5 | W | W |
+| 2026-12-14 | Northern Colorado @ Stanford | 80.0-92.0 | -22.5 | 140.5 | W | W |
+| 2026-12-14 | California Baptist @ UC Davis | 53.0-71.0 | -3.5 | 142.5 | W | L |
+| 2026-12-14 | Santa Clara @ McNeese | 84.0-86.0 | 4.5 | 153.5 | W | W |
+| 2026-12-14 | Denver @ Utah Tech | 78.0-89.0 | -1.5 | 146.5 | W | L |
+| 2026-12-14 | Winthrop @ Wyoming | 79.0-88.0 | -21.5 | 160.5 | W | W |
+| 2026-12-14 | Charleston @ Belmont | 74.0-81.0 | 1.5 | 154.5 | L | L |
+| 2026-12-14 | Towson @ Howard | 78.0-49.0 | 1.5 | 137.5 | L | L |
+| 2026-12-14 | Stetson @ Cincinnati | 64.0-89.0 | -30.5 | 147.5 | W | W |
+| 2026-12-14 | Northwestern State @ UT Martin | 72.0-65.0 | -9.5 | 129.5 | L | W |
+| 2026-12-14 | Queens University @ Sacred Heart | 89.0-85.0 | 5.5 | 167.5 | W | L |
 | 2026-12-13 | UCLA @ Washington | 91.0-78.0 | 9.5 | 145.5 | L | W |
 | 2026-12-13 | Loyola Marymount @ McNeese | 56.0-75.0 | -2.5 | 144.5 | W | L |
 | 2026-12-13 | Western Illinois @ Iowa | 49.0-76.0 | -33.5 | 132.5 | W | L |
@@ -76,17 +87,6 @@ Positive = the additional model reduced average point error **on identical froze
 | 2026-12-13 | Le Moyne @ Fairfield | 63.0-75.0 | -6.5 | 141.5 | W | W |
 | 2026-12-13 | Pepperdine @ Sacramento State | 76.0-63.0 | 4.5 | 153.5 | L | L |
 | 2026-12-13 | Central Connecticut @ Loyola Maryland | 53.0-69.0 | 1.5 | 132.5 | W | L |
-| 2026-12-13 | Texas State @ North Texas | 83.0-73.0 | 3.5 | 133.5 | W | W |
-| 2026-12-13 | Drexel @ NJIT | 62.0-50.0 | 3.5 | 133.5 | L | L |
-| 2026-12-13 | Alabama State @ Auburn | 44.0-88.0 | -36.5 | 143.5 | L | L |
-| 2026-12-13 | Eastern Washington @ Portland | 89.0-72.0 | -3.5 | 155.5 | L | W |
-| 2026-12-13 | Northeastern @ Vermont | 76.0-69.0 | -3.5 | 149.5 | L | W |
-| 2026-12-13 | Lipscomb @ Eastern Kentucky | 103.0-105.0 | -1.5 | 156.5 | W | L |
-| 2026-12-13 | LSU @ Houston | 76.0-63.0 | -11.5 | 144.5 | L | L |
-| 2026-12-13 | LSU New Orleans @ Grambling | 80.0-81.0 | -4.5 | 146.5 | L | W |
-| 2026-12-13 | Abilene Christian @ Utah | 96.0-100.0 | -12.5 | 140.5 | W | W |
-| 2026-12-13 | Coppin State @ West Virginia | 47.0-89.0 | -40.5 | 136.5 | L | L |
-| 2026-12-13 | Alabama A&M @ Georgia | 56.0-92.0 | -27.5 | 151.5 | L | L |
 
 ## Interpretation
 
