@@ -1,0 +1,124 @@
+{
+  "capture_version": 1,
+  "capture_type": "research_shadow",
+  "capture_utc": "2026-12-16T06:30:27.386691Z",
+  "model_commit": "8aac934c232a215cd790de963fb83e4b775f331a",
+  "source": "ESPN scoreboards, pretip markets, rosters and completed boxes; archived training, recruitment, transfers and prior-season talent. ESPN player boxes omit advanced usage and efficiency when unavailable.",
+  "source_sha256": {
+    "boxes.json": "9e756caf8f2ed0eadc423691687af0f11189e4d262a36087473d683fb36abe05",
+    "games.json": "395470ee93e3314fae508bde81f9a0ca210f45d38a1c2475a2bcfe8bfbbbc7b5",
+    "historical_game_players_2022_gzip": "3fc80e7d3b0963611757d7554e2ab25f8fa9b452db6b1c93ae4c8c911ec66d8d",
+    "historical_game_players_2023_gzip": "28ec46bff415aea0e871ec2c59c7d97326cbb1b72396e66fb3db3d5a91c73fa3",
+    "historical_game_players_2024_gzip": "da66322378204140f5bbd9a0500f20914cfa11d2ea789261bfb12840f9a68ff3",
+    "historical_game_players_2025_gzip": "c650c07c0ceeb6b25ff1877a04490eec5b5dfa2a73d4456157cdd618e17d0b2b",
+    "historical_game_players_2026_gzip": "f1d1f95b023e4e340a95f9eb9ee15546863fbbeed218ac01119ae8d20f345414",
+    "lines.json": "bc2cfb16b3bef6127f9626edd895a7595fbf6d4f699285e6d3e3c5755e662903",
+    "live_game_players_gzip": "f39bf9174f2b69903bb270645964bd6cf8ce641c7c9265960b93dc6b38870fc1",
+    "portal.json": "1120680b643a03192b5f9361ae57e37e6a535c5a40b4622761ab597962101951",
+    "prior_players.json": "b0ef0a21b4e64a811eb29fd569f711257f4088ebd2abbfad89921542d577638e",
+    "recruits.json": "e6d4bbefdadeb90fa70b094eca3aa2cbd19b76397daaab1b1e9c847059ec2bff",
+    "rosters.json": "4839ea54287793c6e968eaf5202c9a81a1b884ca9b6e63c680f2d365467cfbd5"
+  },
+  "game": {
+    "away": "Alabama State",
+    "away_team_id": "6",
+    "baseline": {
+      "ats_edge": 19.189,
+      "ats_lean": "home",
+      "projected_away_points": 63.4,
+      "projected_home_points": 87.09,
+      "projected_margin_home": 23.689,
+      "projected_total": 150.485,
+      "total_edge": 9.985,
+      "total_lean": "over",
+      "training_games": 31259
+    },
+    "coverage": {
+      "away_elite_recruits": 0,
+      "away_games_played": 11,
+      "away_prior_matched": 5,
+      "away_roster_eligible": 15,
+      "away_verified_portal": 1,
+      "home_elite_recruits": 0,
+      "home_games_played": 12,
+      "home_prior_matched": 2,
+      "home_roster_eligible": 15,
+      "home_verified_portal": 0
+    },
+    "espn_id": "401922256",
+    "freeze_candidate": true,
+    "home": "West Florida",
+    "home_team_id": "1073",
+    "id": "espn-401922256",
+    "market": {
+      "as_of_utc": "2026-12-16T06:29:08.593922+00:00",
+      "home_spread": -4.5,
+      "provider": "DraftKings",
+      "total": 140.5
+    },
+    "neutral_site": false,
+    "player_all_v4": {
+      "ats_edge": 9.021,
+      "ats_lean": "home",
+      "projected_away_points": 66.8,
+      "projected_home_points": 80.32,
+      "projected_margin_home": 13.521,
+      "projected_total": 147.126,
+      "total_edge": 6.626,
+      "total_lean": "over",
+      "training_games": 31259
+    },
+    "player_opp_v3": {
+      "ats_edge": 9.604,
+      "ats_lean": "home",
+      "projected_away_points": 67.3,
+      "projected_home_points": 81.41,
+      "projected_margin_home": 14.104,
+      "projected_total": 148.706,
+      "total_edge": 8.206,
+      "total_lean": "over",
+      "training_games": 31259
+    },
+    "player_rot_v4": {
+      "ats_edge": 9.625,
+      "ats_lean": "home",
+      "projected_away_points": 66.62,
+      "projected_home_points": 80.74,
+      "projected_margin_home": 14.125,
+      "projected_total": 147.362,
+      "total_edge": 6.862,
+      "total_lean": "over",
+      "training_games": 31259
+    },
+    "player_v2": {
+      "ats_edge": 10.254,
+      "ats_lean": "home",
+      "projected_away_points": 67.21,
+      "projected_home_points": 81.97,
+      "projected_margin_home": 14.754,
+      "projected_total": 149.176,
+      "total_edge": 8.676,
+      "total_lean": "over",
+      "training_games": 31259
+    },
+    "research_quality": "adequate",
+    "rotation_coverage": {
+      "away": {
+        "box_coverage": 1.0,
+        "last_box_present": true,
+        "past_game_boxes": 5,
+        "prior_key_minutes_missing": 0.0
+      },
+      "home": {
+        "box_coverage": 1.0,
+        "last_box_present": true,
+        "past_game_boxes": 5,
+        "prior_key_minutes_missing": 0.0
+      }
+    },
+    "season": 2027,
+    "tip_utc": "2026-12-16T23:00:00Z"
+  },
+  "frozen_rule": "First snapshot within 24 hours before tip with at least one market line",
+  "snapshot_path": "cbb/prospective/2027/snapshots/20261216T063027386691_49735110070.json"
+}
