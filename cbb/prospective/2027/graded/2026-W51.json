@@ -5992,6 +5992,62 @@
         }
       },
       "source": "Frozen DraftKings odds; hypothetical -110 stakes"
+    },
+    "373194": {
+      "id": "373194",
+      "date": "2026-12-18",
+      "away": "Florida Atlantic",
+      "home": "Loyola Chicago",
+      "tip_utc": "2026-12-18T19:00:00Z",
+      "captured_utc": "2026-12-17T22:46:14.334738Z",
+      "home_points": 72.0,
+      "away_points": 50.0,
+      "home_spread": -2.5,
+      "market_total": 148.5,
+      "market_provider": "DraftKings",
+      "models": {
+        "baseline": {
+          "ats_edge": 4.204,
+          "total_edge": -0.12,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 15.296,
+          "total_mae": 26.38
+        },
+        "player_v2": {
+          "ats_edge": -0.068,
+          "total_edge": -0.987,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 19.568,
+          "total_mae": 25.513
+        },
+        "player_opp_v3": {
+          "ats_edge": -0.257,
+          "total_edge": -2.4,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 19.757,
+          "total_mae": 24.1
+        },
+        "player_rot_v4": {
+          "ats_edge": -0.234,
+          "total_edge": -0.731,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 19.734,
+          "total_mae": 25.769
+        },
+        "player_all_v4": {
+          "ats_edge": -0.321,
+          "total_edge": -1.978,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 19.821,
+          "total_mae": 24.522
+        }
+      },
+      "source": "Frozen DraftKings odds; hypothetical -110 stakes"
     }
   },
   "untracked": {
@@ -6024,7 +6080,8 @@
     "espn-401917944": "No pre-tip frozen observation",
     "espn-401920724": "No pre-tip frozen observation",
     "espn-401920755": "No pre-tip frozen observation",
-    "espn-401928401": "No pre-tip frozen observation"
+    "espn-401928401": "No pre-tip frozen observation",
+    "espn-401911386": "No pre-tip frozen observation"
   },
   "invalid": {}
 }

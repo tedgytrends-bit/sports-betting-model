@@ -1,26 +1,26 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 18, 2026, 02:46 PM Central Time**
+**As of December 18, 2026, 03:56 PM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
-**Tracked completed games:** 1597 · **Completed without valid frozen record:** 591 · **Invalid frozen records:** 0
+**Tracked completed games:** 1598 · **Completed without valid frozen record:** 592 · **Invalid frozen records:** 0
 
 ## Season-to-date — all directional leans (no edge threshold)
 
 | Model | ATS W–L–P | ATS ROI | ATS point error | Totals W–L–P | Totals ROI | Total point error |
 |---|---:|---:|---:|---:|---:|---:|
-| Team baseline | 775-806-8 | -6.38% | 12.03 | 816-774-6 | -2.02% | 14.02 |
-| Player v2 | 821-760-8 | -0.86% | 10.58 | 801-789-6 | -3.81% | 13.85 |
-| Player + opponent v3 | 794-745-7 | -1.50% | 10.34 | 781-766-6 | -3.61% | 13.74 |
-| Player + rotation v4 | 801-738-7 | -0.64% | 10.51 | 809-738-6 | -0.16% | 14.06 |
-| Player + opponent + rotation v4 | 798-741-7 | -1.01% | 10.23 | 817-730-6 | +0.82% | 14.04 |
+| Team baseline | 776-806-8 | -6.32% | 12.03 | 817-774-6 | -1.96% | 14.02 |
+| Player v2 | 821-761-8 | -0.92% | 10.58 | 802-789-6 | -3.75% | 13.86 |
+| Player + opponent v3 | 794-746-7 | -1.56% | 10.35 | 782-766-6 | -3.55% | 13.74 |
+| Player + rotation v4 | 801-739-7 | -0.70% | 10.52 | 810-738-6 | -0.11% | 14.07 |
+| Player + opponent + rotation v4 | 798-742-7 | -1.07% | 10.24 | 818-730-6 | +0.88% | 14.04 |
 
 ## ATS results when projected edge is at least 3.5 points
 
 | Model | ATS record | Hypothetical ROI | Number of selected games |
 |---|---:|---:|---:|
-| Team baseline | 562-572-5 | -5.36% | 1139 |
+| Team baseline | 563-572-5 | -5.28% | 1140 |
 | Player v2 | 465-445-3 | -2.44% | 913 |
 | Player + opponent v3 | 411-394-3 | -2.52% | 808 |
 | Player + rotation v4 | 453-412-3 | -0.02% | 868 |
@@ -30,14 +30,14 @@ Research-only performance from projections **actually frozen before tipoff**. No
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 59 | 32-27 | +3.54% | 24-35 | -22.34% |
-| Past 7 days | 237 | 124-113 | -0.12% | 115-122 | -7.36% |
+| Past 48 hours | 60 | 32-28 | +1.82% | 25-35 | -20.45% |
+| Past 7 days | 238 | 124-114 | -0.53% | 116-122 | -6.95% |
 
 ## By game date (Central Time)
 
 | Date | Tracked games | Player v2 ATS | Player v2 totals |
 |---|---:|---:|---:|
-| 2026-12-18 | 1 | 0-1 | 0-1 |
+| 2026-12-18 | 2 | 0-2 | 1-1 |
 | 2026-12-17 | 14 | 9-5 | 9-5 |
 | 2026-12-16 | 44 | 23-21 | 15-29 |
 | 2026-12-15 | 35 | 17-18 | 18-17 |
@@ -58,15 +58,16 @@ Positive = the additional model reduced average point error **on identical froze
 
 | Model | Matched games | ATS error reduction | Totals error reduction |
 |---|---:|---:|---:|
-| Player v2 | 1597 | +1.446 | +0.164 |
-| Player + opponent v3 | 1554 | +1.663 | +0.244 |
-| Player + rotation v4 | 1554 | +1.491 | -0.082 |
-| Player + opponent + rotation v4 | 1554 | +1.775 | -0.054 |
+| Player v2 | 1598 | +1.443 | +0.164 |
+| Player + opponent v3 | 1555 | +1.659 | +0.245 |
+| Player + rotation v4 | 1555 | +1.487 | -0.081 |
+| Player + opponent + rotation v4 | 1555 | +1.771 | -0.053 |
 
 ## Most recently completed tracked games
 
 | Date (Central) | Matchup | Final (away–home) | Frozen home spread | Frozen total | Player v2 ATS | Player v2 total |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-18 | Florida Atlantic @ Loyola Chicago | 50.0-72.0 | -2.5 | 148.5 | L | W |
 | 2026-12-18 | Charlotte @ UIC | 67.0-63.0 | -1.5 | 141.5 | L | L |
 | 2026-12-17 | Cleveland State @ Oregon State | 76.0-107.0 | -22.5 | 158.5 | L | W |
 | 2026-12-17 | Idaho State @ UC Davis | 58.0-83.0 | -4.5 | 146.5 | W | L |
@@ -86,7 +87,6 @@ Positive = the additional model reduced average point error **on identical froze
 | 2026-12-16 | Memphis @ Texas | 76.0-88.0 | -15.5 | 161.5 | L | W |
 | 2026-12-16 | Utah Valley @ Boise State | 53.0-87.0 | -16.5 | 161.5 | L | L |
 | 2026-12-16 | Portland @ Utah | 68.0-75.0 | -11.5 | 149.5 | W | L |
-| 2026-12-16 | Louisiana Tech @ Troy | 73.0-70.0 | 2.5 | 135.5 | L | W |
 
 ## Interpretation
 
