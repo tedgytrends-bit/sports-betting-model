@@ -7728,6 +7728,62 @@
         }
       },
       "source": "Frozen DraftKings odds; hypothetical -110 stakes"
+    },
+    "espn-401911268": {
+      "id": "espn-401911268",
+      "date": "2026-12-19",
+      "away": "Mercyhurst",
+      "home": "St. Bonaventure",
+      "tip_utc": "2026-12-19T17:00:00Z",
+      "captured_utc": "2026-12-19T01:13:54.837918Z",
+      "home_points": 64.0,
+      "away_points": 67.0,
+      "home_spread": -15.5,
+      "market_total": 134.5,
+      "market_provider": "Draft Kings",
+      "models": {
+        "baseline": {
+          "ats_edge": -3.873,
+          "total_edge": 7.486,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 14.627,
+          "total_mae": 10.986
+        },
+        "player_v2": {
+          "ats_edge": -5.241,
+          "total_edge": 6.454,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 13.259,
+          "total_mae": 9.954
+        },
+        "player_opp_v3": {
+          "ats_edge": -2.002,
+          "total_edge": 6.48,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 16.498,
+          "total_mae": 9.98
+        },
+        "player_rot_v4": {
+          "ats_edge": -4.836,
+          "total_edge": 7.115,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 13.664,
+          "total_mae": 10.615
+        },
+        "player_all_v4": {
+          "ats_edge": -1.579,
+          "total_edge": 7.21,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 16.921,
+          "total_mae": 10.71
+        }
+      },
+      "source": "Frozen Draft Kings odds; hypothetical -110 stakes"
     }
   },
   "untracked": {
@@ -7767,7 +7823,8 @@
     "espn-401925902": "No pre-tip frozen observation",
     "espn-401925817": "No pre-tip frozen observation",
     "espn-401924942": "No pre-tip frozen observation",
-    "espn-401922267": "No pre-tip frozen observation"
+    "espn-401922267": "No pre-tip frozen observation",
+    "espn-401919741": "No pre-tip frozen observation"
   },
   "invalid": {}
 }
