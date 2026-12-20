@@ -1,6 +1,6 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 20, 2026, 08:47 AM Central Time**
+**As of December 20, 2026, 11:45 AM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
@@ -30,8 +30,8 @@ Research-only performance from projections **actually frozen before tipoff**. No
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 114 | 65-49 | +8.85% | 57-57 | -4.55% |
-| Past 7 days | 246 | 134-112 | +3.99% | 118-128 | -8.43% |
+| Past 48 hours | 113 | 65-48 | +9.81% | 57-56 | -3.70% |
+| Past 7 days | 244 | 134-110 | +4.84% | 117-127 | -8.46% |
 
 ## By game date (Central Time)
 
