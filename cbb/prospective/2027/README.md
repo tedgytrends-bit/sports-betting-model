@@ -1,43 +1,43 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 21, 2026, 03:41 PM Central Time**
+**As of December 21, 2026, 04:34 PM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
-**Tracked completed games:** 1749 · **Completed without valid frozen record:** 617 · **Invalid frozen records:** 0
+**Tracked completed games:** 1753 · **Completed without valid frozen record:** 618 · **Invalid frozen records:** 0
 
 ## Season-to-date — all directional leans (no edge threshold)
 
 | Model | ATS W–L–P | ATS ROI | ATS point error | Totals W–L–P | Totals ROI | Total point error |
 |---|---:|---:|---:|---:|---:|---:|
-| Team baseline | 858-875-8 | -5.46% | 12.03 | 900-842-6 | -1.36% | 14.03 |
-| Player v2 | 906-827-8 | -0.19% | 10.65 | 879-863-6 | -3.66% | 13.89 |
-| Player + opponent v3 | 881-810-7 | -0.54% | 10.42 | 858-841-6 | -3.58% | 13.78 |
-| Player + rotation v4 | 883-808-7 | -0.31% | 10.58 | 891-808-6 | +0.12% | 14.07 |
-| Player + opponent + rotation v4 | 882-809-7 | -0.42% | 10.30 | 904-795-6 | +1.57% | 14.04 |
+| Team baseline | 860-877-8 | -5.45% | 12.02 | 901-845-6 | -1.48% | 14.06 |
+| Player v2 | 909-828-8 | -0.09% | 10.64 | 879-867-6 | -3.88% | 13.92 |
+| Player + opponent v3 | 883-812-7 | -0.54% | 10.42 | 858-845-6 | -3.80% | 13.81 |
+| Player + rotation v4 | 885-810-7 | -0.32% | 10.57 | 891-812-6 | -0.12% | 14.11 |
+| Player + opponent + rotation v4 | 884-811-7 | -0.43% | 10.30 | 904-799-6 | +1.34% | 14.07 |
 
 ## ATS results when projected edge is at least 3.5 points
 
 | Model | ATS record | Hypothetical ROI | Number of selected games |
 |---|---:|---:|---:|
-| Team baseline | 615-612-5 | -4.29% | 1232 |
-| Player v2 | 514-480-3 | -1.28% | 997 |
-| Player + opponent v3 | 450-430-3 | -2.37% | 883 |
-| Player + rotation v4 | 502-443-3 | +1.41% | 948 |
-| Player + opponent + rotation v4 | 442-407-1 | -0.61% | 850 |
+| Team baseline | 616-612-5 | -4.22% | 1233 |
+| Player v2 | 515-480-3 | -1.18% | 998 |
+| Player + opponent v3 | 451-431-3 | -2.37% | 885 |
+| Player + rotation v4 | 503-443-3 | +1.50% | 949 |
+| Player + opponent + rotation v4 | 443-409-1 | -0.74% | 853 |
 
 ## Recent tracking windows
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 65 | 34-31 | -0.14% | 35-30 | +2.80% |
-| Past 7 days | 256 | 141-115 | +5.15% | 126-130 | -6.04% |
+| Past 48 hours | 61 | 34-27 | +6.41% | 29-32 | -9.24% |
+| Past 7 days | 260 | 144-116 | +5.73% | 126-134 | -7.48% |
 
 ## By game date (Central Time)
 
 | Date | Tracked games | Player v2 ATS | Player v2 totals |
 |---|---:|---:|---:|
-| 2026-12-21 | 6 | 4-2 | 4-2 |
+| 2026-12-21 | 10 | 7-3 | 4-6 |
 | 2026-12-20 | 33 | 16-17 | 17-16 |
 | 2026-12-19 | 82 | 47-35 | 43-39 |
 | 2026-12-18 | 32 | 18-14 | 14-18 |
@@ -58,15 +58,19 @@ Positive = the additional model reduced average point error **on identical froze
 
 | Model | Matched games | ATS error reduction | Totals error reduction |
 |---|---:|---:|---:|
-| Player v2 | 1749 | +1.378 | +0.136 |
-| Player + opponent v3 | 1706 | +1.588 | +0.217 |
-| Player + rotation v4 | 1706 | +1.435 | -0.075 |
-| Player + opponent + rotation v4 | 1706 | +1.709 | -0.038 |
+| Player v2 | 1753 | +1.377 | +0.139 |
+| Player + opponent v3 | 1710 | +1.584 | +0.222 |
+| Player + rotation v4 | 1710 | +1.434 | -0.072 |
+| Player + opponent + rotation v4 | 1710 | +1.704 | -0.034 |
 
 ## Most recently completed tracked games
 
 | Date (Central) | Matchup | Final (away–home) | Frozen home spread | Frozen total | Player v2 ATS | Player v2 total |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-21 | UIC @ Missouri State | 71.0-49.0 | 8.5 | 133.5 | W | L |
+| 2026-12-21 | SIU Edwardsville @ Kansas City | 60.0-64.0 | -2.5 | 138.5 | W | L |
+| 2026-12-21 | UNC Asheville @ UAB | 55.0-65.0 | -13.5 | 150.5 | W | L |
+| 2026-12-21 | Eastern Kentucky @ Air Force | 95.0-111.0 | -7.5 | 166.5 | L | L |
 | 2026-12-21 | App State @ Grambling | 62.0-68.0 | 3.5 | 136.5 | W | L |
 | 2026-12-21 | North Florida @ Texas A&M | 73.0-95.0 | -31.5 | 179.5 | W | W |
 | 2026-12-21 | Le Moyne @ Notre Dame | 66.0-81.0 | -27.5 | 147.5 | W | W |
@@ -83,10 +87,6 @@ Positive = the additional model reduced average point error **on identical froze
 | 2026-12-20 | Colorado State @ Florida Atlantic | 96.0-74.0 | 5.5 | 156.5 | L | L |
 | 2026-12-20 | Utah Tech @ Cal State Fullerton | 74.0-96.0 | -7.5 | 168.5 | L | L |
 | 2026-12-20 | Portland State @ Oregon | 76.0-86.0 | -14.5 | 156.5 | W | W |
-| 2026-12-20 | Bethune-Cookman @ North Texas | 66.0-62.0 | -11.5 | 142.5 | L | L |
-| 2026-12-20 | Northern Kentucky @ Harvard | 66.0-58.0 | -6.5 | 138.5 | W | W |
-| 2026-12-20 | Fairleigh Dickinson @ Nebraska | 57.0-99.0 | -33.5 | 150.5 | L | W |
-| 2026-12-20 | Marist @ Tennessee | 33.0-62.0 | -29.5 | 131.5 | W | L |
 
 ## Interpretation
 
