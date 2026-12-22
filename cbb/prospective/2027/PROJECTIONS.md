@@ -1,10 +1,10 @@
 # Tedgy Trends CBB — Upcoming Projections
 
-**Updated: December 21, 2026, 03:39 PM CT**
+**Updated: December 21, 2026, 09:17 PM CT**
 
 **Latest projections** update with new results, roster inputs and observed sportsbook lines. The originally frozen pretip forecasts used for the official research scorecard never change.
 
-**Next eight days:** 193 upcoming games · **With market lines:** 34 · **Without market lines:** 159
+**Next eight days:** 215 upcoming games · **With market lines:** 49 · **Without market lines:** 166
 
 [Results and ROI](README.md) · [Frozen pretip picks](frozen/) · [All upcoming forecasts as JSON](latest.json)
 
@@ -12,180 +12,255 @@
 
 All times Central. ATS leans show **which team and spread** the model favors; parentheses show model-vs-market edge in points, not probability.
 
-### Monday, December 21, 2026
+### Tuesday, December 22, 2026
 
 | Tip / matchup | Market at capture | Model | Projected score (away / home) | Projected total | ATS lean | Total lean |
 |---|---|---|---|---:|---|---|
-| 04:00 PM · **Milwaukee @ Vanderbilt** | Vanderbilt -31.5 / Total 153.5 (DraftKings) | Team baseline | Milwaukee 61.7 / Vanderbilt 92.8 | 154.5 | Milwaukee +31.5 (0.4 pt) | Over 153.5 (1.0 pt) |
-|  |  | Player v2 | Milwaukee 61.2 / Vanderbilt 93.2 | 154.5 | Vanderbilt -31.5 (0.5 pt) | Over 153.5 (1.0 pt) |
-|  |  | Player + opponent v3 | Milwaukee 61.5 / Vanderbilt 92.0 | 153.5 | Milwaukee +31.5 (1.1 pt) | Over 153.5 (0.0 pt) |
-|  |  | Player + rotation v4 | Milwaukee 62.2 / Vanderbilt 93.5 | 155.7 | Milwaukee +31.5 (0.2 pt) | Over 153.5 (2.2 pt) |
-|  |  | Player + opponent + rotation v4 | Milwaukee 62.7 / Vanderbilt 92.5 | 155.2 | Milwaukee +31.5 (1.6 pt) | Over 153.5 (1.7 pt) |
-| 04:30 PM · **Santa Clara @ Boise State** | Boise State -3.5 / Total 167.5 (DraftKings) | Team baseline | Santa Clara 78.4 / Boise State 87.7 | 166.1 | Boise State -3.5 (5.8 pt) | Under 167.5 (1.4 pt) |
-|  |  | Player v2 | Santa Clara 77.7 / Boise State 85.7 | 163.4 | Boise State -3.5 (4.5 pt) | Under 167.5 (4.1 pt) |
-|  |  | Player + opponent v3 | Santa Clara 78.9 / Boise State 83.6 | 162.6 | Boise State -3.5 (1.2 pt) | Under 167.5 (4.9 pt) |
-|  |  | Player + rotation v4 | Santa Clara 78.2 / Boise State 86.8 | 164.9 | Boise State -3.5 (5.1 pt) | Under 167.5 (2.6 pt) |
-|  |  | Player + opponent + rotation v4 | Santa Clara 79.5 / Boise State 84.8 | 164.2 | Boise State -3.5 (1.8 pt) | Under 167.5 (3.3 pt) |
-| 05:00 PM · **California Baptist @ Purdue** | Purdue -22.5 / Total 137.5 (DraftKings) | Team baseline | California Baptist 60.7 / Purdue 82.4 | 143.1 | California Baptist +22.5 (0.8 pt) | Over 137.5 (5.6 pt) |
-|  |  | Player v2 | California Baptist 61.7 / Purdue 81.8 | 143.5 | California Baptist +22.5 (2.4 pt) | Over 137.5 (6.0 pt) |
-|  |  | Player + opponent v3 | California Baptist 57.9 / Purdue 85.3 | 143.1 | Purdue -22.5 (4.9 pt) | Over 137.5 (5.6 pt) |
-|  |  | Player + rotation v4 | California Baptist 62.1 / Purdue 79.5 | 141.6 | California Baptist +22.5 (5.1 pt) | Over 137.5 (4.1 pt) |
-|  |  | Player + opponent + rotation v4 | California Baptist 58.4 / Purdue 83.5 | 141.9 | Purdue -22.5 (2.5 pt) | Over 137.5 (4.4 pt) |
-| 05:00 PM · **Northern Arizona @ Iowa State** | Iowa State -27.5 / Total 137.5 (DraftKings) | Team baseline | Northern Arizona 61.7 / Iowa State 81.1 | 142.8 | Northern Arizona +27.5 (8.0 pt) | Over 137.5 (5.3 pt) |
-|  |  | Player v2 | Northern Arizona 58.8 / Iowa State 82.3 | 141.1 | Northern Arizona +27.5 (3.9 pt) | Over 137.5 (3.6 pt) |
-|  |  | Player + opponent v3 | Northern Arizona 57.8 / Iowa State 82.0 | 139.8 | Northern Arizona +27.5 (3.3 pt) | Over 137.5 (2.3 pt) |
-|  |  | Player + rotation v4 | Northern Arizona 59.7 / Iowa State 82.7 | 142.4 | Northern Arizona +27.5 (4.5 pt) | Over 137.5 (4.9 pt) |
-|  |  | Player + opponent + rotation v4 | Northern Arizona 59.0 / Iowa State 82.3 | 141.3 | Northern Arizona +27.5 (4.1 pt) | Over 137.5 (3.8 pt) |
-| 05:00 PM · **VMI @ Virginia Tech** | Virginia Tech -27.5 / Total 148.5 (DraftKings) | Team baseline | VMI 68.2 / Virginia Tech 82.4 | 150.6 | VMI +27.5 (13.3 pt) | Over 148.5 (2.1 pt) |
-|  |  | Player v2 | VMI 68.2 / Virginia Tech 82.3 | 150.5 | VMI +27.5 (13.3 pt) | Over 148.5 (2.0 pt) |
-|  |  | Player + opponent v3 | VMI 64.6 / Virginia Tech 87.0 | 151.7 | VMI +27.5 (5.1 pt) | Over 148.5 (3.2 pt) |
-|  |  | Player + rotation v4 | VMI 66.9 / Virginia Tech 81.2 | 148.1 | VMI +27.5 (13.2 pt) | Under 148.5 (0.4 pt) |
-|  |  | Player + opponent + rotation v4 | VMI 63.5 / Virginia Tech 86.0 | 149.4 | VMI +27.5 (5.0 pt) | Over 148.5 (0.9 pt) |
-| 05:30 PM · **Utah State @ George Washington** | George Washington +9.5 / Total 154.5 (DraftKings) | Team baseline | Utah State 79.3 / George Washington 75.7 | 155.0 | George Washington +9.5 (6.0 pt) | Over 154.5 (0.5 pt) |
-|  |  | Player v2 | Utah State 78.4 / George Washington 75.2 | 153.6 | George Washington +9.5 (6.3 pt) | Under 154.5 (0.9 pt) |
-|  |  | Player + opponent v3 | Utah State 80.4 / George Washington 72.0 | 152.5 | George Washington +9.5 (1.1 pt) | Under 154.5 (2.0 pt) |
-|  |  | Player + rotation v4 | Utah State 79.0 / George Washington 77.8 | 156.8 | George Washington +9.5 (8.3 pt) | Over 154.5 (2.3 pt) |
-|  |  | Player + opponent + rotation v4 | Utah State 80.8 / George Washington 74.6 | 155.3 | George Washington +9.5 (3.3 pt) | Over 154.5 (0.8 pt) |
-| 06:00 PM · **Florida A&M @ Florida** | Florida -47.5 / Total 147.5 (DraftKings) | Team baseline | Florida A&M 57.1 / Florida 93.7 | 150.7 | Florida A&M +47.5 (10.9 pt) | Over 147.5 (3.2 pt) |
-|  |  | Player v2 | Florida A&M 58.7 / Florida 91.7 | 150.4 | Florida A&M +47.5 (14.4 pt) | Over 147.5 (2.9 pt) |
-|  |  | Player + opponent v3 | Florida A&M 55.5 / Florida 95.1 | 150.6 | Florida A&M +47.5 (7.8 pt) | Over 147.5 (3.1 pt) |
-|  |  | Player + rotation v4 | Florida A&M 59.0 / Florida 89.5 | 148.6 | Florida A&M +47.5 (17.0 pt) | Over 147.5 (1.1 pt) |
-|  |  | Player + opponent + rotation v4 | Florida A&M 56.3 / Florida 93.5 | 149.8 | Florida A&M +47.5 (10.3 pt) | Over 147.5 (2.3 pt) |
-| 06:00 PM · **West Florida @ North Alabama** | North Alabama -3.5 / Total 144.5 (DraftKings) | Team baseline | West Florida 75.9 / North Alabama 76.1 | 152.0 | West Florida +3.5 (3.3 pt) | Over 144.5 (7.5 pt) |
-|  |  | Player v2 | West Florida 72.2 / North Alabama 76.9 | 149.1 | North Alabama -3.5 (1.3 pt) | Over 144.5 (4.6 pt) |
-|  |  | Player + opponent v3 | West Florida 71.5 / North Alabama 77.5 | 148.9 | North Alabama -3.5 (2.5 pt) | Over 144.5 (4.5 pt) |
-|  |  | Player + rotation v4 | West Florida 72.6 / North Alabama 77.2 | 149.8 | North Alabama -3.5 (1.1 pt) | Over 144.5 (5.3 pt) |
-|  |  | Player + opponent + rotation v4 | West Florida 71.8 / North Alabama 78.0 | 149.8 | North Alabama -3.5 (2.7 pt) | Over 144.5 (5.3 pt) |
-| 06:00 PM · **Cornell @ Monmouth** | Monmouth -1.5 / Total 156.5 (DraftKings) | Team baseline | Cornell 76.6 / Monmouth 75.0 | 151.6 | Cornell +1.5 (3.2 pt) | Under 156.5 (4.9 pt) |
-|  |  | Player v2 | Cornell 75.4 / Monmouth 74.1 | 149.5 | Cornell +1.5 (2.8 pt) | Under 156.5 (7.0 pt) |
-|  |  | Player + opponent v3 | Cornell 74.0 / Monmouth 76.1 | 150.0 | Monmouth -1.5 (0.6 pt) | Under 156.5 (6.5 pt) |
-|  |  | Player + rotation v4 | Cornell 75.1 / Monmouth 72.3 | 147.4 | Cornell +1.5 (4.3 pt) | Under 156.5 (9.1 pt) |
-|  |  | Player + opponent + rotation v4 | Cornell 73.9 / Monmouth 74.6 | 148.5 | Cornell +1.5 (0.8 pt) | Under 156.5 (8.0 pt) |
-| 06:00 PM · **Tarleton State @ Stetson** | Stetson +1.5 / Total 147.5 (DraftKings) | Team baseline | Tarleton State 75.7 / Stetson 76.6 | 152.3 | Stetson +1.5 (2.4 pt) | Over 147.5 (4.8 pt) |
-|  |  | Player v2 | Tarleton State 76.9 / Stetson 73.9 | 150.7 | Tarleton State -1.5 (1.5 pt) | Over 147.5 (3.2 pt) |
-|  |  | Player + opponent v3 | Tarleton State 74.9 / Stetson 76.6 | 151.5 | Stetson +1.5 (3.2 pt) | Over 147.5 (4.0 pt) |
-|  |  | Player + rotation v4 | Tarleton State 76.4 / Stetson 74.0 | 150.3 | Tarleton State -1.5 (0.9 pt) | Over 147.5 (2.8 pt) |
-|  |  | Player + opponent + rotation v4 | Tarleton State 74.4 / Stetson 77.1 | 151.4 | Stetson +1.5 (4.2 pt) | Over 147.5 (3.9 pt) |
-| 06:00 PM · **Loyola Maryland @ High Point** | High Point -30.5 / Total 148.5 (DraftKings) | Team baseline | Loyola Maryland 58.9 / High Point 85.0 | 143.9 | Loyola Maryland +30.5 (4.4 pt) | Under 148.5 (4.6 pt) |
-|  |  | Player v2 | Loyola Maryland 58.7 / High Point 83.5 | 142.2 | Loyola Maryland +30.5 (5.7 pt) | Under 148.5 (6.3 pt) |
-|  |  | Player + opponent v3 | Loyola Maryland 56.9 / High Point 86.1 | 143.0 | Loyola Maryland +30.5 (1.3 pt) | Under 148.5 (5.5 pt) |
-|  |  | Player + rotation v4 | Loyola Maryland 59.0 / High Point 82.5 | 141.5 | Loyola Maryland +30.5 (7.0 pt) | Under 148.5 (7.0 pt) |
-|  |  | Player + opponent + rotation v4 | Loyola Maryland 57.2 / High Point 85.5 | 142.7 | Loyola Maryland +30.5 (2.2 pt) | Under 148.5 (5.8 pt) |
-| 06:00 PM · **Queens University @ West Georgia** | West Georgia +6.5 / Total 163.5 (DraftKings) | Team baseline | Queens University 79.7 / West Georgia 82.5 | 162.2 | West Georgia +6.5 (9.3 pt) | Under 163.5 (1.3 pt) |
-|  |  | Player v2 | Queens University 80.5 / West Georgia 80.6 | 161.1 | West Georgia +6.5 (6.6 pt) | Under 163.5 (2.4 pt) |
-|  |  | Player + opponent v3 | Queens University 80.3 / West Georgia 80.2 | 160.5 | West Georgia +6.5 (6.4 pt) | Under 163.5 (3.0 pt) |
-|  |  | Player + rotation v4 | Queens University 81.2 / West Georgia 81.2 | 162.4 | West Georgia +6.5 (6.6 pt) | Under 163.5 (1.1 pt) |
-|  |  | Player + opponent + rotation v4 | Queens University 81.0 / West Georgia 81.3 | 162.3 | West Georgia +6.5 (6.8 pt) | Under 163.5 (1.2 pt) |
-| 06:00 PM · **Alabama @ Iowa** | Iowa +1.5 / Total 154.5 (DraftKings) | Team baseline | Alabama 73.2 / Iowa 82.7 | 155.9 | Iowa +1.5 (11.1 pt) | Over 154.5 (1.4 pt) |
-|  |  | Player v2 | Alabama 75.1 / Iowa 78.2 | 153.3 | Iowa +1.5 (4.6 pt) | Under 154.5 (1.2 pt) |
-|  |  | Player + opponent v3 | Alabama 75.8 / Iowa 76.2 | 151.9 | Iowa +1.5 (2.0 pt) | Under 154.5 (2.6 pt) |
-|  |  | Player + rotation v4 | Alabama 74.9 / Iowa 79.1 | 154.1 | Iowa +1.5 (5.7 pt) | Under 154.5 (0.4 pt) |
-|  |  | Player + opponent + rotation v4 | Alabama 75.5 / Iowa 77.2 | 152.7 | Iowa +1.5 (3.1 pt) | Under 154.5 (1.8 pt) |
-| 06:00 PM · **Texas Tech @ Duke** | Duke -3.5 / Total 140.5 (DraftKings) | Team baseline | Texas Tech 67.0 / Duke 72.4 | 139.4 | Duke -3.5 (1.9 pt) | Under 140.5 (1.1 pt) |
-|  |  | Player v2 | Texas Tech 68.2 / Duke 72.0 | 140.2 | Duke -3.5 (0.3 pt) | Under 140.5 (0.3 pt) |
-|  |  | Player + opponent v3 | Texas Tech 67.2 / Duke 70.9 | 138.2 | Duke -3.5 (0.2 pt) | Under 140.5 (2.3 pt) |
-|  |  | Player + rotation v4 | Texas Tech 66.2 / Duke 71.0 | 137.2 | Duke -3.5 (1.3 pt) | Under 140.5 (3.3 pt) |
-|  |  | Player + opponent + rotation v4 | Texas Tech 65.1 / Duke 70.5 | 135.6 | Duke -3.5 (1.9 pt) | Under 140.5 (4.9 pt) |
-| 06:00 PM · **Cleveland State @ Pittsburgh** | Pittsburgh -25.5 / Total 149.5 (DraftKings) | Team baseline | Cleveland State 65.4 / Pittsburgh 85.0 | 150.4 | Cleveland State +25.5 (5.9 pt) | Over 149.5 (0.9 pt) |
-|  |  | Player v2 | Cleveland State 65.7 / Pittsburgh 85.2 | 150.9 | Cleveland State +25.5 (6.0 pt) | Over 149.5 (1.4 pt) |
-|  |  | Player + opponent v3 | Cleveland State 64.5 / Pittsburgh 86.8 | 151.3 | Cleveland State +25.5 (3.2 pt) | Over 149.5 (1.8 pt) |
-|  |  | Player + rotation v4 | Cleveland State 66.1 / Pittsburgh 84.8 | 150.9 | Cleveland State +25.5 (6.8 pt) | Over 149.5 (1.4 pt) |
-|  |  | Player + opponent + rotation v4 | Cleveland State 65.2 / Pittsburgh 86.4 | 151.6 | Cleveland State +25.5 (4.3 pt) | Over 149.5 (2.1 pt) |
-| 06:00 PM · **Lafayette @ Richmond** | Richmond -13.5 / Total 146.5 (DraftKings) | Team baseline | Lafayette 71.2 / Richmond 82.2 | 153.4 | Lafayette +13.5 (2.5 pt) | Over 146.5 (6.9 pt) |
-|  |  | Player v2 | Lafayette 68.8 / Richmond 84.1 | 152.9 | Richmond -13.5 (1.8 pt) | Over 146.5 (6.4 pt) |
-|  |  | Player + opponent v3 | Lafayette 68.4 / Richmond 84.6 | 153.0 | Richmond -13.5 (2.8 pt) | Over 146.5 (6.5 pt) |
-|  |  | Player + rotation v4 | Lafayette 69.5 / Richmond 83.0 | 152.5 | Richmond -13.5 (0.0 pt) | Over 146.5 (6.0 pt) |
-|  |  | Player + opponent + rotation v4 | Lafayette 69.0 / Richmond 83.5 | 152.6 | Richmond -13.5 (1.0 pt) | Over 146.5 (6.1 pt) |
-| 06:00 PM · **Abilene Christian @ Florida Gulf Coast** | Florida Gulf Coast -4.5 / Total 149.5 (DraftKings) | Team baseline | Abilene Christian 75.2 / Florida Gulf Coast 81.6 | 156.8 | Florida Gulf Coast -4.5 (1.9 pt) | Over 149.5 (7.3 pt) |
-|  |  | Player v2 | Abilene Christian 75.0 / Florida Gulf Coast 79.4 | 154.3 | Abilene Christian +4.5 (0.1 pt) | Over 149.5 (4.8 pt) |
-|  |  | Player + opponent v3 | Abilene Christian 75.3 / Florida Gulf Coast 78.7 | 154.0 | Abilene Christian +4.5 (1.2 pt) | Over 149.5 (4.5 pt) |
-|  |  | Player + rotation v4 | Abilene Christian 75.2 / Florida Gulf Coast 80.3 | 155.4 | Florida Gulf Coast -4.5 (0.6 pt) | Over 149.5 (5.9 pt) |
-|  |  | Player + opponent + rotation v4 | Abilene Christian 75.4 / Florida Gulf Coast 79.3 | 154.7 | Abilene Christian +4.5 (0.7 pt) | Over 149.5 (5.2 pt) |
-| 06:00 PM · **Jacksonville State @ Wichita State** | Wichita State -15.5 / Total 144.5 (DraftKings) | Team baseline | Jacksonville State 67.3 / Wichita State 84.8 | 152.1 | Wichita State -15.5 (2.1 pt) | Over 144.5 (7.6 pt) |
-|  |  | Player v2 | Jacksonville State 66.4 / Wichita State 85.8 | 152.2 | Wichita State -15.5 (3.9 pt) | Over 144.5 (7.7 pt) |
-|  |  | Player + opponent v3 | Jacksonville State 65.1 / Wichita State 87.0 | 152.2 | Wichita State -15.5 (6.4 pt) | Over 144.5 (7.7 pt) |
-|  |  | Player + rotation v4 | Jacksonville State 65.9 / Wichita State 83.9 | 149.8 | Wichita State -15.5 (2.5 pt) | Over 144.5 (5.3 pt) |
-|  |  | Player + opponent + rotation v4 | Jacksonville State 64.7 / Wichita State 85.3 | 149.9 | Wichita State -15.5 (5.1 pt) | Over 144.5 (5.4 pt) |
-| 06:00 PM · **South Carolina State @ West Virginia** | West Virginia -34.5 / Total 137.5 (DraftKings) | Team baseline | South Carolina State 59.8 / West Virginia 86.2 | 146.0 | South Carolina State +34.5 (8.0 pt) | Over 137.5 (8.5 pt) |
-|  |  | Player v2 | South Carolina State 57.8 / West Virginia 88.2 | 146.0 | South Carolina State +34.5 (4.1 pt) | Over 137.5 (8.5 pt) |
-|  |  | Player + opponent v3 | South Carolina State 55.2 / West Virginia 89.7 | 144.8 | South Carolina State +34.5 (0.0 pt) | Over 137.5 (7.3 pt) |
-|  |  | Player + rotation v4 | South Carolina State 57.0 / West Virginia 88.0 | 145.0 | South Carolina State +34.5 (3.5 pt) | Over 137.5 (7.5 pt) |
-|  |  | Player + opponent + rotation v4 | South Carolina State 54.6 / West Virginia 90.0 | 144.6 | West Virginia -34.5 (0.8 pt) | Over 137.5 (7.1 pt) |
-| 06:00 PM · **Bradley @ Northern Iowa** | Northern Iowa -4.5 / Total 138.5 (DraftKings) | Team baseline | Bradley 65.9 / Northern Iowa 72.7 | 138.6 | Northern Iowa -4.5 (2.3 pt) | Over 138.5 (0.1 pt) |
-|  |  | Player v2 | Bradley 66.0 / Northern Iowa 72.2 | 138.1 | Northern Iowa -4.5 (1.7 pt) | Under 138.5 (0.4 pt) |
-|  |  | Player + opponent v3 | Bradley 66.0 / Northern Iowa 73.5 | 139.5 | Northern Iowa -4.5 (3.0 pt) | Over 138.5 (1.0 pt) |
-|  |  | Player + rotation v4 | Bradley 65.4 / Northern Iowa 71.1 | 136.6 | Northern Iowa -4.5 (1.2 pt) | Under 138.5 (1.9 pt) |
-|  |  | Player + opponent + rotation v4 | Bradley 65.5 / Northern Iowa 72.5 | 138.0 | Northern Iowa -4.5 (2.4 pt) | Under 138.5 (0.5 pt) |
-| 06:00 PM · **Quinnipiac @ Pepperdine** | Pepperdine -14.5 / Total 146.5 (DraftKings) | Team baseline | Quinnipiac 63.6 / Pepperdine 89.1 | 152.7 | Pepperdine -14.5 (11.1 pt) | Over 146.5 (6.2 pt) |
-|  |  | Player v2 | Quinnipiac 64.8 / Pepperdine 86.7 | 151.5 | Pepperdine -14.5 (7.3 pt) | Over 146.5 (5.0 pt) |
-|  |  | Player + opponent v3 | Quinnipiac 65.3 / Pepperdine 85.3 | 150.6 | Pepperdine -14.5 (5.6 pt) | Over 146.5 (4.1 pt) |
-|  |  | Player + rotation v4 | Quinnipiac 64.6 / Pepperdine 84.8 | 149.4 | Pepperdine -14.5 (5.7 pt) | Over 146.5 (2.9 pt) |
-|  |  | Player + opponent + rotation v4 | Quinnipiac 65.0 / Pepperdine 82.9 | 148.0 | Pepperdine -14.5 (3.4 pt) | Over 146.5 (1.5 pt) |
-| 06:00 PM · **Bucknell @ Hofstra** | Hofstra -6.5 / Total 130.5 (DraftKings) | Team baseline | Bucknell 64.7 / Hofstra 73.6 | 138.3 | Hofstra -6.5 (2.4 pt) | Over 130.5 (7.8 pt) |
-|  |  | Player v2 | Bucknell 63.7 / Hofstra 71.7 | 135.4 | Hofstra -6.5 (1.5 pt) | Over 130.5 (4.9 pt) |
-|  |  | Player + opponent v3 | Bucknell 63.5 / Hofstra 70.8 | 134.2 | Hofstra -6.5 (0.8 pt) | Over 130.5 (3.7 pt) |
-|  |  | Player + rotation v4 | Bucknell 64.2 / Hofstra 71.5 | 135.6 | Hofstra -6.5 (0.8 pt) | Over 130.5 (5.1 pt) |
-|  |  | Player + opponent + rotation v4 | Bucknell 64.0 / Hofstra 71.0 | 135.0 | Hofstra -6.5 (0.4 pt) | Over 130.5 (4.5 pt) |
-| 06:30 PM · **Lamar @ UT Rio Grande Valley** | UT Rio Grande Valley -1.5 / Total 154.5 (DraftKings) | Team baseline | Lamar 76.9 / UT Rio Grande Valley 79.8 | 156.7 | UT Rio Grande Valley -1.5 (1.4 pt) | Over 154.5 (2.2 pt) |
-|  |  | Player v2 | Lamar 75.5 / UT Rio Grande Valley 76.2 | 151.7 | Lamar +1.5 (0.9 pt) | Under 154.5 (2.8 pt) |
-|  |  | Player + opponent v3 | Lamar 75.6 / UT Rio Grande Valley 75.1 | 150.7 | Lamar +1.5 (2.0 pt) | Under 154.5 (3.8 pt) |
-|  |  | Player + rotation v4 | Lamar 74.2 / UT Rio Grande Valley 75.2 | 149.4 | Lamar +1.5 (0.4 pt) | Under 154.5 (5.1 pt) |
-|  |  | Player + opponent + rotation v4 | Lamar 74.0 / UT Rio Grande Valley 73.9 | 147.9 | Lamar +1.5 (1.6 pt) | Under 154.5 (6.6 pt) |
-| 06:30 PM · **SE Louisiana @ Northwestern State** | Northwestern State -3.5 / Total 133.5 (DraftKings) | Team baseline | SE Louisiana 66.5 / Northwestern State 78.4 | 144.9 | Northwestern State -3.5 (8.4 pt) | Over 133.5 (11.4 pt) |
-|  |  | Player v2 | SE Louisiana 69.4 / Northwestern State 71.7 | 141.2 | SE Louisiana +3.5 (1.2 pt) | Over 133.5 (7.7 pt) |
-|  |  | Player + opponent v3 | SE Louisiana 68.3 / Northwestern State 70.0 | 138.3 | SE Louisiana +3.5 (1.8 pt) | Over 133.5 (4.8 pt) |
-|  |  | Player + rotation v4 | SE Louisiana 70.3 / Northwestern State 72.0 | 142.3 | SE Louisiana +3.5 (1.9 pt) | Over 133.5 (8.8 pt) |
-|  |  | Player + opponent + rotation v4 | SE Louisiana 69.2 / Northwestern State 71.0 | 140.2 | SE Louisiana +3.5 (1.7 pt) | Over 133.5 (6.7 pt) |
-| 06:30 PM · **McNeese @ East Texas A&M** | East Texas A&M +10.5 / Total 149.5 (DraftKings) | Team baseline | McNeese 80.4 / East Texas A&M 73.6 | 154.0 | East Texas A&M +10.5 (3.7 pt) | Over 149.5 (4.5 pt) |
-|  |  | Player v2 | McNeese 79.7 / East Texas A&M 69.9 | 149.6 | East Texas A&M +10.5 (0.8 pt) | Over 149.5 (0.1 pt) |
-|  |  | Player + opponent v3 | McNeese 77.4 / East Texas A&M 71.6 | 149.0 | East Texas A&M +10.5 (4.6 pt) | Under 149.5 (0.5 pt) |
-|  |  | Player + rotation v4 | McNeese 80.0 / East Texas A&M 68.8 | 148.8 | McNeese -10.5 (0.7 pt) | Under 149.5 (0.7 pt) |
-|  |  | Player + opponent + rotation v4 | McNeese 77.6 / East Texas A&M 70.9 | 148.5 | East Texas A&M +10.5 (3.8 pt) | Under 149.5 (1.0 pt) |
-| 07:00 PM · **The Citadel @ North Carolina** | North Carolina -26.5 / Total 151.5 (DraftKings) | Team baseline | The Citadel 72.4 / North Carolina 80.0 | 152.4 | The Citadel +26.5 (18.9 pt) | Over 151.5 (0.9 pt) |
-|  |  | Player v2 | The Citadel 68.7 / North Carolina 83.9 | 152.5 | The Citadel +26.5 (11.3 pt) | Over 151.5 (1.0 pt) |
-|  |  | Player + opponent v3 | The Citadel 64.4 / North Carolina 88.0 | 152.4 | The Citadel +26.5 (2.9 pt) | Over 151.5 (0.9 pt) |
-|  |  | Player + rotation v4 | The Citadel 69.0 / North Carolina 83.7 | 152.7 | The Citadel +26.5 (11.8 pt) | Over 151.5 (1.2 pt) |
-|  |  | Player + opponent + rotation v4 | The Citadel 64.9 / North Carolina 88.3 | 153.2 | The Citadel +26.5 (3.1 pt) | Over 151.5 (1.7 pt) |
-| 07:00 PM · **Prairie View A&M @ Texas** | Texas -38.5 / Total 149.5 (DraftKings) | Team baseline | Prairie View A&M 62.8 / Texas 90.4 | 153.2 | Prairie View A&M +38.5 (10.9 pt) | Over 149.5 (3.7 pt) |
-|  |  | Player v2 | Prairie View A&M 60.7 / Texas 92.8 | 153.5 | Prairie View A&M +38.5 (6.4 pt) | Over 149.5 (4.0 pt) |
-|  |  | Player + opponent v3 | Prairie View A&M 60.2 / Texas 92.3 | 152.6 | Prairie View A&M +38.5 (6.4 pt) | Over 149.5 (3.1 pt) |
-|  |  | Player + rotation v4 | Prairie View A&M 61.0 / Texas 91.7 | 152.6 | Prairie View A&M +38.5 (7.8 pt) | Over 149.5 (3.1 pt) |
-|  |  | Player + opponent + rotation v4 | Prairie View A&M 60.8 / Texas 91.0 | 151.9 | Prairie View A&M +38.5 (8.3 pt) | Over 149.5 (2.4 pt) |
-| 07:00 PM · **Lindenwood @ Kansas State** | Kansas State -18.5 / Total 152.5 (DraftKings) | Team baseline | Lindenwood 77.4 / Kansas State 74.8 | 152.2 | Lindenwood +18.5 (21.0 pt) | Under 152.5 (0.3 pt) |
-|  |  | Player v2 | Lindenwood 74.0 / Kansas State 78.8 | 152.8 | Lindenwood +18.5 (13.6 pt) | Over 152.5 (0.3 pt) |
-|  |  | Player + opponent v3 | Lindenwood 72.5 / Kansas State 80.5 | 153.0 | Lindenwood +18.5 (10.5 pt) | Over 152.5 (0.5 pt) |
-|  |  | Player + rotation v4 | Lindenwood 74.2 / Kansas State 80.0 | 154.2 | Lindenwood +18.5 (12.7 pt) | Over 152.5 (1.7 pt) |
-|  |  | Player + opponent + rotation v4 | Lindenwood 73.0 / Kansas State 81.8 | 154.8 | Lindenwood +18.5 (9.7 pt) | Over 152.5 (2.3 pt) |
-| 07:00 PM · **Lipscomb @ Austin Peay** | Austin Peay -5.5 / Total 160.5 (DraftKings) | Team baseline | Lipscomb 75.9 / Austin Peay 79.8 | 155.7 | Lipscomb +5.5 (1.6 pt) | Under 160.5 (4.8 pt) |
-|  |  | Player v2 | Lipscomb 73.6 / Austin Peay 81.5 | 155.1 | Austin Peay -5.5 (2.3 pt) | Under 160.5 (5.4 pt) |
-|  |  | Player + opponent v3 | Lipscomb 73.8 / Austin Peay 81.8 | 155.7 | Austin Peay -5.5 (2.5 pt) | Under 160.5 (4.8 pt) |
-|  |  | Player + rotation v4 | Lipscomb 73.7 / Austin Peay 80.5 | 154.2 | Austin Peay -5.5 (1.3 pt) | Under 160.5 (6.3 pt) |
-|  |  | Player + opponent + rotation v4 | Lipscomb 74.0 / Austin Peay 80.9 | 154.8 | Austin Peay -5.5 (1.4 pt) | Under 160.5 (5.7 pt) |
-| 07:00 PM · **Stephen F. Austin @ Texas A&M-Corpus Christi** | Texas A&M-Corpus Christi -1.5 / Total 142.5 (DraftKings) | Team baseline | Stephen F. Austin 74.2 / Texas A&M-Corpus Christi 75.5 | 149.7 | Stephen F. Austin +1.5 (0.2 pt) | Over 142.5 (7.2 pt) |
-|  |  | Player v2 | Stephen F. Austin 73.0 / Texas A&M-Corpus Christi 73.8 | 146.8 | Stephen F. Austin +1.5 (0.8 pt) | Over 142.5 (4.3 pt) |
-|  |  | Player + opponent v3 | Stephen F. Austin 72.4 / Texas A&M-Corpus Christi 72.8 | 145.2 | Stephen F. Austin +1.5 (1.1 pt) | Over 142.5 (2.7 pt) |
-|  |  | Player + rotation v4 | Stephen F. Austin 72.4 / Texas A&M-Corpus Christi 74.4 | 146.8 | Texas A&M-Corpus Christi -1.5 (0.6 pt) | Over 142.5 (4.3 pt) |
-|  |  | Player + opponent + rotation v4 | Stephen F. Austin 71.7 / Texas A&M-Corpus Christi 74.0 | 145.7 | Texas A&M-Corpus Christi -1.5 (0.7 pt) | Over 142.5 (3.2 pt) |
-| 07:00 PM · **Green Bay @ South Dakota State** | South Dakota State -4.5 / Total 144.5 (DraftKings) | Team baseline | Green Bay 66.2 / South Dakota State 82.4 | 148.6 | South Dakota State -4.5 (11.7 pt) | Over 144.5 (4.1 pt) |
-|  |  | Player v2 | Green Bay 68.0 / South Dakota State 78.2 | 146.3 | South Dakota State -4.5 (5.7 pt) | Over 144.5 (1.8 pt) |
-|  |  | Player + opponent v3 | Green Bay 68.7 / South Dakota State 76.1 | 144.7 | South Dakota State -4.5 (3.0 pt) | Over 144.5 (0.2 pt) |
-|  |  | Player + rotation v4 | Green Bay 66.7 / South Dakota State 77.7 | 144.4 | South Dakota State -4.5 (6.6 pt) | Under 144.5 (0.1 pt) |
-|  |  | Player + opponent + rotation v4 | Green Bay 67.2 / South Dakota State 75.5 | 142.8 | South Dakota State -4.5 (3.8 pt) | Under 144.5 (1.7 pt) |
-| 07:00 PM · **New Mexico @ Oregon State** | Oregon State +1.5 / Total 165.5 (DraftKings) | Team baseline | New Mexico 77.8 / Oregon State 88.5 | 166.3 | Oregon State +1.5 (12.1 pt) | Over 165.5 (0.8 pt) |
-|  |  | Player v2 | New Mexico 78.3 / Oregon State 86.1 | 164.4 | Oregon State +1.5 (9.3 pt) | Under 165.5 (1.1 pt) |
-|  |  | Player + opponent v3 | New Mexico 79.7 / Oregon State 83.0 | 162.7 | Oregon State +1.5 (4.8 pt) | Under 165.5 (2.9 pt) |
-|  |  | Player + rotation v4 | New Mexico 78.3 / Oregon State 87.2 | 165.5 | Oregon State +1.5 (10.3 pt) | Under 165.5 (0.0 pt) |
-|  |  | Player + opponent + rotation v4 | New Mexico 79.5 / Oregon State 84.2 | 163.7 | Oregon State +1.5 (6.2 pt) | Under 165.5 (1.8 pt) |
-| 08:00 PM · **Northern Illinois @ Arizona** | Arizona -25.5 / Total 152.5 (DraftKings) | Team baseline | Northern Illinois 72.7 / Arizona 80.6 | 153.3 | Northern Illinois +25.5 (17.6 pt) | Over 152.5 (0.8 pt) |
-|  |  | Player v2 | Northern Illinois 70.0 / Arizona 83.0 | 153.0 | Northern Illinois +25.5 (12.6 pt) | Over 152.5 (0.5 pt) |
-|  |  | Player + opponent v3 | Northern Illinois 67.4 / Arizona 87.1 | 154.5 | Northern Illinois +25.5 (5.8 pt) | Over 152.5 (2.0 pt) |
-|  |  | Player + rotation v4 | Northern Illinois 70.6 / Arizona 82.7 | 153.3 | Northern Illinois +25.5 (13.4 pt) | Over 152.5 (0.8 pt) |
-|  |  | Player + opponent + rotation v4 | Northern Illinois 68.1 / Arizona 87.3 | 155.4 | Northern Illinois +25.5 (6.3 pt) | Over 152.5 (2.9 pt) |
-| 08:00 PM · **Belmont @ Illinois State** | Illinois State -7.5 / Total 140.5 (DraftKings) | Team baseline | Belmont 67.7 / Illinois State 76.8 | 144.5 | Illinois State -7.5 (1.6 pt) | Over 140.5 (4.0 pt) |
-|  |  | Player v2 | Belmont 67.5 / Illinois State 75.2 | 142.6 | Illinois State -7.5 (0.2 pt) | Over 140.5 (2.1 pt) |
-|  |  | Player + opponent v3 | Belmont 67.9 / Illinois State 73.8 | 141.7 | Belmont +7.5 (1.5 pt) | Over 140.5 (1.2 pt) |
-|  |  | Player + rotation v4 | Belmont 67.2 / Illinois State 76.0 | 143.2 | Illinois State -7.5 (1.2 pt) | Over 140.5 (2.7 pt) |
-|  |  | Player + opponent + rotation v4 | Belmont 67.7 / Illinois State 74.5 | 142.2 | Belmont +7.5 (0.7 pt) | Over 140.5 (1.7 pt) |
+| 11:00 AM · **Coastal Carolina @ William & Mary** | William & Mary -7.5 / Total 158.5 (Draft Kings) | Team baseline | Coastal Carolina 74.8 / William & Mary 81.3 | 156.1 | Coastal Carolina +7.5 (1.0 pt) | Under 158.5 (2.4 pt) |
+|  |  | Player v2 | Coastal Carolina 74.8 / William & Mary 79.0 | 153.8 | Coastal Carolina +7.5 (3.3 pt) | Under 158.5 (4.7 pt) |
+|  |  | Player + opponent v3 | Coastal Carolina 72.7 / William & Mary 80.9 | 153.7 | William & Mary -7.5 (0.7 pt) | Under 158.5 (4.8 pt) |
+|  |  | Player + rotation v4 | Coastal Carolina 75.3 / William & Mary 80.8 | 156.1 | Coastal Carolina +7.5 (2.0 pt) | Under 158.5 (2.4 pt) |
+|  |  | Player + opponent + rotation v4 | Coastal Carolina 73.3 / William & Mary 83.1 | 156.4 | William & Mary -7.5 (2.3 pt) | Under 158.5 (2.1 pt) |
+| 11:00 AM · **Western Kentucky @ Tulane** | Tulane +9.5 / Total 151.5 (Draft Kings) | Team baseline | Western Kentucky 74.6 / Tulane 76.5 | 151.0 | Tulane +9.5 (11.4 pt) | Under 151.5 (0.5 pt) |
+|  |  | Player v2 | Western Kentucky 75.9 / Tulane 75.9 | 151.8 | Tulane +9.5 (9.4 pt) | Over 151.5 (0.3 pt) |
+|  |  | Player + opponent v3 | Western Kentucky 78.5 / Tulane 71.2 | 149.7 | Tulane +9.5 (2.2 pt) | Under 151.5 (1.8 pt) |
+|  |  | Player + rotation v4 | Western Kentucky 77.1 / Tulane 76.4 | 153.5 | Tulane +9.5 (8.8 pt) | Over 151.5 (2.0 pt) |
+|  |  | Player + opponent + rotation v4 | Western Kentucky 79.5 / Tulane 72.0 | 151.5 | Tulane +9.5 (2.0 pt) | Under 151.5 (0.0 pt) |
+| 12:00 PM · **Sacred Heart @ Kentucky** | Kentucky -29.5 / Total 155.5 (Draft Kings) | Team baseline | Sacred Heart 69.5 / Kentucky 84.0 | 153.5 | Sacred Heart +29.5 (15.1 pt) | Under 155.5 (2.0 pt) |
+|  |  | Player v2 | Sacred Heart 65.8 / Kentucky 88.9 | 154.7 | Sacred Heart +29.5 (6.4 pt) | Under 155.5 (0.8 pt) |
+|  |  | Player + opponent v3 | Sacred Heart 63.1 / Kentucky 94.6 | 157.7 | Kentucky -29.5 (2.0 pt) | Over 155.5 (2.2 pt) |
+|  |  | Player + rotation v4 | Sacred Heart 66.3 / Kentucky 88.7 | 155.0 | Sacred Heart +29.5 (7.1 pt) | Under 155.5 (0.5 pt) |
+|  |  | Player + opponent + rotation v4 | Sacred Heart 63.7 / Kentucky 94.5 | 158.1 | Kentucky -29.5 (1.3 pt) | Over 155.5 (2.6 pt) |
+| 12:00 PM · **Towson @ UCF** | UCF -10.5 / Total 143.5 (Draft Kings) | Team baseline | Towson 69.6 / UCF 78.2 | 147.8 | Towson +10.5 (1.9 pt) | Over 143.5 (4.3 pt) |
+|  |  | Player v2 | Towson 69.0 / UCF 79.7 | 148.7 | UCF -10.5 (0.2 pt) | Over 143.5 (5.2 pt) |
+|  |  | Player + opponent v3 | Towson 66.6 / UCF 82.9 | 149.5 | UCF -10.5 (5.7 pt) | Over 143.5 (6.0 pt) |
+|  |  | Player + rotation v4 | Towson 69.5 / UCF 79.3 | 148.8 | Towson +10.5 (0.7 pt) | Over 143.5 (5.3 pt) |
+|  |  | Player + opponent + rotation v4 | Towson 67.5 / UCF 82.8 | 150.3 | UCF -10.5 (4.8 pt) | Over 143.5 (6.8 pt) |
+| 01:00 PM · **Colgate @ Clemson** | Clemson -13.5 / Total 136.5 (Draft Kings) | Team baseline | Colgate 67.3 / Clemson 70.1 | 137.3 | Colgate +13.5 (10.7 pt) | Over 136.5 (0.8 pt) |
+|  |  | Player v2 | Colgate 65.0 / Clemson 72.6 | 137.6 | Colgate +13.5 (5.9 pt) | Over 136.5 (1.1 pt) |
+|  |  | Player + opponent v3 | Colgate 63.3 / Clemson 74.1 | 137.4 | Colgate +13.5 (2.7 pt) | Over 136.5 (0.9 pt) |
+|  |  | Player + rotation v4 | Colgate 64.5 / Clemson 71.5 | 136.0 | Colgate +13.5 (6.5 pt) | Under 136.5 (0.5 pt) |
+|  |  | Player + opponent + rotation v4 | Colgate 63.0 / Clemson 73.2 | 136.1 | Colgate +13.5 (3.3 pt) | Under 136.5 (0.4 pt) |
+| 01:00 PM · **UT Martin @ Davidson** | Davidson -8.5 / Total 137.5 (Draft Kings) | Team baseline | UT Martin 70.5 / Davidson 72.0 | 142.5 | UT Martin +8.5 (7.0 pt) | Over 137.5 (5.0 pt) |
+|  |  | Player v2 | UT Martin 65.5 / Davidson 75.2 | 140.7 | Davidson -8.5 (1.2 pt) | Over 137.5 (3.2 pt) |
+|  |  | Player + opponent v3 | UT Martin 62.7 / Davidson 75.3 | 138.1 | Davidson -8.5 (4.1 pt) | Over 137.5 (0.6 pt) |
+|  |  | Player + rotation v4 | UT Martin 65.8 / Davidson 77.2 | 143.0 | Davidson -8.5 (3.0 pt) | Over 137.5 (5.5 pt) |
+|  |  | Player + opponent + rotation v4 | UT Martin 63.0 / Davidson 77.7 | 140.7 | Davidson -8.5 (6.3 pt) | Over 137.5 (3.2 pt) |
+| 02:00 PM · **North Dakota @ Colorado** | Colorado -20.5 / Total 149.5 (Draft Kings) | Team baseline | North Dakota 72.1 / Colorado 78.0 | 150.1 | North Dakota +20.5 (14.6 pt) | Over 149.5 (0.6 pt) |
+|  |  | Player v2 | North Dakota 69.8 / Colorado 82.4 | 152.2 | North Dakota +20.5 (7.9 pt) | Over 149.5 (2.7 pt) |
+|  |  | Player + opponent v3 | North Dakota 67.0 / Colorado 86.2 | 153.2 | North Dakota +20.5 (1.2 pt) | Over 149.5 (3.7 pt) |
+|  |  | Player + rotation v4 | North Dakota 69.5 / Colorado 83.0 | 152.5 | North Dakota +20.5 (7.0 pt) | Over 149.5 (3.0 pt) |
+|  |  | Player + opponent + rotation v4 | North Dakota 67.0 / Colorado 87.2 | 154.2 | North Dakota +20.5 (0.3 pt) | Over 149.5 (4.7 pt) |
+| 03:00 PM · **Stony Brook @ Brown** | Brown +5.5 / Total 137.5 (Draft Kings) | Team baseline | Stony Brook 70.2 / Brown 65.7 | 135.9 | Brown +5.5 (1.0 pt) | Under 137.5 (1.6 pt) |
+|  |  | Player v2 | Stony Brook 68.0 / Brown 64.3 | 132.3 | Brown +5.5 (1.7 pt) | Under 137.5 (5.2 pt) |
+|  |  | Player + opponent v3 | Stony Brook 68.6 / Brown 62.6 | 131.2 | Stony Brook -5.5 (0.5 pt) | Under 137.5 (6.3 pt) |
+|  |  | Player + rotation v4 | Stony Brook 68.5 / Brown 65.3 | 133.8 | Brown +5.5 (2.3 pt) | Under 137.5 (3.7 pt) |
+|  |  | Player + opponent + rotation v4 | Stony Brook 69.0 / Brown 63.2 | 132.2 | Stony Brook -5.5 (0.3 pt) | Under 137.5 (5.3 pt) |
+| 03:00 PM · **UC Riverside @ UCLA** | UCLA -29.5 / Total 154.5 (Draft Kings) | Team baseline | UC Riverside 67.4 / UCLA 90.6 | 157.9 | UC Riverside +29.5 (6.3 pt) | Over 154.5 (3.4 pt) |
+|  |  | Player v2 | UC Riverside 66.0 / UCLA 91.2 | 157.2 | UC Riverside +29.5 (4.3 pt) | Over 154.5 (2.7 pt) |
+|  |  | Player + opponent v3 | UC Riverside 64.2 / UCLA 92.2 | 156.3 | UC Riverside +29.5 (1.5 pt) | Over 154.5 (1.8 pt) |
+|  |  | Player + rotation v4 | UC Riverside 66.5 / UCLA 90.6 | 157.0 | UC Riverside +29.5 (5.4 pt) | Over 154.5 (2.5 pt) |
+|  |  | Player + opponent + rotation v4 | UC Riverside 64.7 / UCLA 91.7 | 156.4 | UC Riverside +29.5 (2.5 pt) | Over 154.5 (1.9 pt) |
+| 03:00 PM · **Cal State Bakersfield @ San Diego** | San Diego -8.5 / Total 146.5 (Draft Kings) | Team baseline | Cal State Bakersfield 70.7 / San Diego 79.8 | 150.4 | San Diego -8.5 (0.6 pt) | Over 146.5 (3.9 pt) |
+|  |  | Player v2 | Cal State Bakersfield 69.7 / San Diego 80.9 | 150.6 | San Diego -8.5 (2.7 pt) | Over 146.5 (4.1 pt) |
+|  |  | Player + opponent v3 | Cal State Bakersfield 68.7 / San Diego 81.5 | 150.2 | San Diego -8.5 (4.3 pt) | Over 146.5 (3.7 pt) |
+|  |  | Player + rotation v4 | Cal State Bakersfield 69.9 / San Diego 80.8 | 150.7 | San Diego -8.5 (2.4 pt) | Over 146.5 (4.2 pt) |
+|  |  | Player + opponent + rotation v4 | Cal State Bakersfield 69.0 / San Diego 81.8 | 150.7 | San Diego -8.5 (4.3 pt) | Over 146.5 (4.2 pt) |
+| 03:00 PM · **Southern Miss @ Ole Miss** | Ole Miss -27.5 / Total 149.5 (Draft Kings) | Team baseline | Southern Miss 68.0 / Ole Miss 83.3 | 151.4 | Southern Miss +27.5 (12.2 pt) | Over 149.5 (1.9 pt) |
+|  |  | Player v2 | Southern Miss 65.1 / Ole Miss 88.2 | 153.2 | Southern Miss +27.5 (4.4 pt) | Over 149.5 (3.7 pt) |
+|  |  | Player + opponent v3 | Southern Miss 63.7 / Ole Miss 88.5 | 152.2 | Southern Miss +27.5 (2.8 pt) | Over 149.5 (2.7 pt) |
+|  |  | Player + rotation v4 | Southern Miss 64.6 / Ole Miss 89.0 | 153.6 | Southern Miss +27.5 (3.1 pt) | Over 149.5 (4.1 pt) |
+|  |  | Player + opponent + rotation v4 | Southern Miss 63.4 / Ole Miss 89.4 | 152.8 | Southern Miss +27.5 (1.5 pt) | Over 149.5 (3.3 pt) |
+| 04:00 PM · **Portland @ Long Beach State** | Long Beach State -1.5 / Total 146.5 (Draft Kings) | Team baseline | Portland 77.9 / Long Beach State 75.0 | 152.9 | Portland +1.5 (4.4 pt) | Over 146.5 (6.4 pt) |
+|  |  | Player v2 | Portland 76.0 / Long Beach State 75.9 | 151.9 | Portland +1.5 (1.7 pt) | Over 146.5 (5.4 pt) |
+|  |  | Player + opponent v3 | Portland 74.4 / Long Beach State 76.7 | 151.1 | Long Beach State -1.5 (0.8 pt) | Over 146.5 (4.6 pt) |
+|  |  | Player + rotation v4 | Portland 75.9 / Long Beach State 77.1 | 153.0 | Portland +1.5 (0.3 pt) | Over 146.5 (6.5 pt) |
+|  |  | Player + opponent + rotation v4 | Portland 74.3 / Long Beach State 78.3 | 152.6 | Long Beach State -1.5 (2.5 pt) | Over 146.5 (6.1 pt) |
+| 05:00 PM · **Buffalo @ Rhode Island** | Rhode Island -6.5 / Total 144.5 (Draft Kings) | Team baseline | Buffalo 66.9 / Rhode Island 79.4 | 146.3 | Rhode Island -6.5 (6.0 pt) | Over 144.5 (1.8 pt) |
+|  |  | Player v2 | Buffalo 67.0 / Rhode Island 77.5 | 144.4 | Rhode Island -6.5 (4.0 pt) | Under 144.5 (0.1 pt) |
+|  |  | Player + opponent v3 | Buffalo 68.9 / Rhode Island 74.7 | 143.6 | Buffalo +6.5 (0.7 pt) | Under 144.5 (0.9 pt) |
+|  |  | Player + rotation v4 | Buffalo 67.5 / Rhode Island 76.2 | 143.8 | Rhode Island -6.5 (2.2 pt) | Under 144.5 (0.7 pt) |
+|  |  | Player + opponent + rotation v4 | Buffalo 69.2 / Rhode Island 73.4 | 142.6 | Buffalo +6.5 (2.4 pt) | Under 144.5 (1.9 pt) |
+| 05:00 PM · **Indiana State @ Kansas** | Kansas -31.5 / Total 154.5 (Draft Kings) | Team baseline | Indiana State 68.0 / Kansas 82.2 | 150.2 | Indiana State +31.5 (17.4 pt) | Under 154.5 (4.3 pt) |
+|  |  | Player v2 | Indiana State 64.5 / Kansas 89.7 | 154.2 | Indiana State +31.5 (6.2 pt) | Under 154.5 (0.3 pt) |
+|  |  | Player + opponent v3 | Indiana State 62.4 / Kansas 93.3 | 155.6 | Indiana State +31.5 (0.6 pt) | Over 154.5 (1.1 pt) |
+|  |  | Player + rotation v4 | Indiana State 63.7 / Kansas 88.1 | 151.8 | Indiana State +31.5 (7.0 pt) | Under 154.5 (2.7 pt) |
+|  |  | Player + opponent + rotation v4 | Indiana State 61.8 / Kansas 91.9 | 153.7 | Indiana State +31.5 (1.5 pt) | Under 154.5 (0.8 pt) |
+| 05:00 PM · **Oakland @ Michigan State** | Michigan State -27.5 / Total 148.5 (Draft Kings) | Team baseline | Oakland 61.1 / Michigan State 90.5 | 151.6 | Michigan State -27.5 (1.8 pt) | Over 148.5 (3.1 pt) |
+|  |  | Player v2 | Oakland 59.8 / Michigan State 92.0 | 151.8 | Michigan State -27.5 (4.7 pt) | Over 148.5 (3.3 pt) |
+|  |  | Player + opponent v3 | Oakland 59.9 / Michigan State 91.5 | 151.4 | Michigan State -27.5 (4.0 pt) | Over 148.5 (2.9 pt) |
+|  |  | Player + rotation v4 | Oakland 60.2 / Michigan State 91.3 | 151.5 | Michigan State -27.5 (3.7 pt) | Over 148.5 (3.0 pt) |
+|  |  | Player + opponent + rotation v4 | Oakland 60.7 / Michigan State 91.1 | 151.8 | Michigan State -27.5 (2.9 pt) | Over 148.5 (3.3 pt) |
+| 05:00 PM · **Louisiana @ LSU** | LSU -27.5 / Total 139.5 (Draft Kings) | Team baseline | Louisiana 62.7 / LSU 82.8 | 145.5 | Louisiana +27.5 (7.4 pt) | Over 139.5 (6.0 pt) |
+|  |  | Player v2 | Louisiana 63.0 / LSU 79.8 | 142.9 | Louisiana +27.5 (10.7 pt) | Over 139.5 (3.4 pt) |
+|  |  | Player + opponent v3 | Louisiana 61.7 / LSU 80.7 | 142.4 | Louisiana +27.5 (8.5 pt) | Over 139.5 (2.9 pt) |
+|  |  | Player + rotation v4 | Louisiana 63.5 / LSU 81.3 | 144.8 | Louisiana +27.5 (9.8 pt) | Over 139.5 (5.3 pt) |
+|  |  | Player + opponent + rotation v4 | Louisiana 62.3 / LSU 82.3 | 144.6 | Louisiana +27.5 (7.5 pt) | Over 139.5 (5.1 pt) |
+| 05:00 PM · **Northeastern @ California** | California -16.5 / Total 153.5 (Draft Kings) | Team baseline | Northeastern 67.7 / California 86.0 | 153.7 | California -16.5 (1.7 pt) | Over 153.5 (0.2 pt) |
+|  |  | Player v2 | Northeastern 68.3 / California 84.5 | 152.8 | Northeastern +16.5 (0.4 pt) | Under 153.5 (0.7 pt) |
+|  |  | Player + opponent v3 | Northeastern 68.6 / California 85.7 | 154.3 | California -16.5 (0.5 pt) | Over 153.5 (0.8 pt) |
+|  |  | Player + rotation v4 | Northeastern 69.1 / California 84.9 | 154.0 | Northeastern +16.5 (0.8 pt) | Over 153.5 (0.5 pt) |
+|  |  | Player + opponent + rotation v4 | Northeastern 69.6 / California 86.0 | 155.6 | Northeastern +16.5 (0.1 pt) | Over 153.5 (2.1 pt) |
+| 05:00 PM · **Wyoming @ Loyola Marymount** | Loyola Marymount +6.5 / Total 140.5 (Draft Kings) | Team baseline | Wyoming 74.3 / Loyola Marymount 71.7 | 146.0 | Loyola Marymount +6.5 (3.8 pt) | Over 140.5 (5.5 pt) |
+|  |  | Player v2 | Wyoming 74.7 / Loyola Marymount 71.6 | 146.3 | Loyola Marymount +6.5 (3.5 pt) | Over 140.5 (5.8 pt) |
+|  |  | Player + opponent v3 | Wyoming 74.7 / Loyola Marymount 69.0 | 143.7 | Loyola Marymount +6.5 (0.7 pt) | Over 140.5 (3.2 pt) |
+|  |  | Player + rotation v4 | Wyoming 73.9 / Loyola Marymount 70.3 | 144.2 | Loyola Marymount +6.5 (2.9 pt) | Over 140.5 (3.7 pt) |
+|  |  | Player + opponent + rotation v4 | Wyoming 73.9 / Loyola Marymount 67.4 | 141.3 | Loyola Marymount +6.5 (0.0 pt) | Over 140.5 (0.8 pt) |
+| 05:00 PM · **Western Carolina @ Wofford** | Wofford -1.5 / Total 149.5 (Draft Kings) | Team baseline | Western Carolina 76.2 / Wofford 82.2 | 158.4 | Wofford -1.5 (4.5 pt) | Over 149.5 (8.9 pt) |
+|  |  | Player v2 | Western Carolina 77.2 / Wofford 80.6 | 157.7 | Wofford -1.5 (1.9 pt) | Over 149.5 (8.2 pt) |
+|  |  | Player + opponent v3 | Western Carolina 77.0 / Wofford 77.3 | 154.4 | Western Carolina +1.5 (1.2 pt) | Over 149.5 (4.9 pt) |
+|  |  | Player + rotation v4 | Western Carolina 77.4 / Wofford 79.6 | 157.0 | Wofford -1.5 (0.7 pt) | Over 149.5 (7.5 pt) |
+|  |  | Player + opponent + rotation v4 | Western Carolina 76.9 / Wofford 76.5 | 153.4 | Western Carolina +1.5 (2.0 pt) | Over 149.5 (3.9 pt) |
+| 05:00 PM · **North Carolina A&T @ Charlotte** | Charlotte -15.5 / Total 142.5 (Draft Kings) | Team baseline | North Carolina A&T 65.8 / Charlotte 79.1 | 144.9 | North Carolina A&T +15.5 (2.1 pt) | Over 142.5 (2.4 pt) |
+|  |  | Player v2 | North Carolina A&T 64.8 / Charlotte 79.6 | 144.4 | North Carolina A&T +15.5 (0.7 pt) | Over 142.5 (1.9 pt) |
+|  |  | Player + opponent v3 | North Carolina A&T 62.5 / Charlotte 82.2 | 144.7 | Charlotte -15.5 (4.2 pt) | Over 142.5 (2.2 pt) |
+|  |  | Player + rotation v4 | North Carolina A&T 65.7 / Charlotte 79.3 | 145.0 | North Carolina A&T +15.5 (1.9 pt) | Over 142.5 (2.5 pt) |
+|  |  | Player + opponent + rotation v4 | North Carolina A&T 63.3 / Charlotte 82.2 | 145.5 | Charlotte -15.5 (3.3 pt) | Over 142.5 (3.0 pt) |
+| 05:30 PM · **Providence @ Villanova** | Villanova -1.5 / Total 146.5 (Draft Kings) | Team baseline | Providence 68.5 / Villanova 73.3 | 141.8 | Villanova -1.5 (3.3 pt) | Under 146.5 (4.7 pt) |
+|  |  | Player v2 | Providence 71.1 / Villanova 74.2 | 145.3 | Villanova -1.5 (1.6 pt) | Under 146.5 (1.2 pt) |
+|  |  | Player + opponent v3 | Providence 71.7 / Villanova 71.8 | 143.5 | Providence +1.5 (1.5 pt) | Under 146.5 (3.0 pt) |
+|  |  | Player + rotation v4 | Providence 71.0 / Villanova 75.5 | 146.5 | Villanova -1.5 (3.0 pt) | Over 146.5 (0.0 pt) |
+|  |  | Player + opponent + rotation v4 | Providence 71.9 / Villanova 73.1 | 145.0 | Providence +1.5 (0.2 pt) | Under 146.5 (1.5 pt) |
+| 06:00 PM · **Samford @ Chattanooga** | Chattanooga -3.5 / Total 150.5 (Draft Kings) | Team baseline | Samford 72.3 / Chattanooga 84.7 | 157.0 | Chattanooga -3.5 (8.9 pt) | Over 150.5 (6.5 pt) |
+|  |  | Player v2 | Samford 74.9 / Chattanooga 80.1 | 155.0 | Chattanooga -3.5 (1.7 pt) | Over 150.5 (4.5 pt) |
+|  |  | Player + opponent v3 | Samford 74.5 / Chattanooga 78.6 | 153.1 | Chattanooga -3.5 (0.5 pt) | Over 150.5 (2.6 pt) |
+|  |  | Player + rotation v4 | Samford 75.2 / Chattanooga 80.4 | 155.6 | Chattanooga -3.5 (1.6 pt) | Over 150.5 (5.1 pt) |
+|  |  | Player + opponent + rotation v4 | Samford 74.8 / Chattanooga 79.0 | 153.8 | Chattanooga -3.5 (0.7 pt) | Over 150.5 (3.3 pt) |
+| 06:00 PM · **Central Michigan @ Arkansas** | Arkansas -28.5 / Total 155.5 (Draft Kings) | Team baseline | Central Michigan 65.0 / Arkansas 90.0 | 155.0 | Central Michigan +28.5 (3.4 pt) | Under 155.5 (0.5 pt) |
+|  |  | Player v2 | Central Michigan 63.8 / Arkansas 94.9 | 158.8 | Arkansas -28.5 (2.6 pt) | Over 155.5 (3.3 pt) |
+|  |  | Player + opponent v3 | Central Michigan 63.5 / Arkansas 94.1 | 157.6 | Arkansas -28.5 (2.1 pt) | Over 155.5 (2.1 pt) |
+|  |  | Player + rotation v4 | Central Michigan 64.6 / Arkansas 92.0 | 156.6 | Central Michigan +28.5 (1.1 pt) | Over 155.5 (1.1 pt) |
+|  |  | Player + opponent + rotation v4 | Central Michigan 64.5 / Arkansas 91.3 | 155.8 | Central Michigan +28.5 (1.7 pt) | Over 155.5 (0.3 pt) |
+| 06:00 PM · **Saint Joseph's @ Penn State** | Penn State +1.5 / Total 148.5 (Draft Kings) | Team baseline | Saint Joseph's 73.6 / Penn State 74.8 | 148.4 | Penn State +1.5 (2.6 pt) | Under 148.5 (0.1 pt) |
+|  |  | Player v2 | Saint Joseph's 72.2 / Penn State 75.1 | 147.3 | Penn State +1.5 (4.5 pt) | Under 148.5 (1.2 pt) |
+|  |  | Player + opponent v3 | Saint Joseph's 70.2 / Penn State 77.2 | 147.4 | Penn State +1.5 (8.5 pt) | Under 148.5 (1.1 pt) |
+|  |  | Player + rotation v4 | Saint Joseph's 72.2 / Penn State 75.1 | 147.3 | Penn State +1.5 (4.4 pt) | Under 148.5 (1.2 pt) |
+|  |  | Player + opponent + rotation v4 | Saint Joseph's 70.2 / Penn State 77.4 | 147.7 | Penn State +1.5 (8.7 pt) | Under 148.5 (0.8 pt) |
+| 06:00 PM · **Temple @ Princeton** | Princeton -1.5 / Total 145.5 (Draft Kings) | Team baseline | Temple 71.5 / Princeton 77.3 | 148.8 | Princeton -1.5 (4.3 pt) | Over 145.5 (3.3 pt) |
+|  |  | Player v2 | Temple 71.7 / Princeton 74.9 | 146.6 | Princeton -1.5 (1.7 pt) | Over 145.5 (1.1 pt) |
+|  |  | Player + opponent v3 | Temple 72.0 / Princeton 72.6 | 144.6 | Temple +1.5 (0.9 pt) | Under 145.5 (0.9 pt) |
+|  |  | Player + rotation v4 | Temple 72.6 / Princeton 76.2 | 148.8 | Princeton -1.5 (2.1 pt) | Over 145.5 (3.3 pt) |
+|  |  | Player + opponent + rotation v4 | Temple 73.1 / Princeton 74.0 | 147.1 | Temple +1.5 (0.6 pt) | Over 145.5 (1.6 pt) |
+| 06:00 PM · **Wright State @ Miami (OH)** | Miami (OH) -4.5 / Total 157.5 (Draft Kings) | Team baseline | Wright State 76.5 / Miami (OH) 77.1 | 153.6 | Wright State +4.5 (3.9 pt) | Under 157.5 (3.9 pt) |
+|  |  | Player v2 | Wright State 75.0 / Miami (OH) 80.7 | 155.6 | Miami (OH) -4.5 (1.2 pt) | Under 157.5 (1.9 pt) |
+|  |  | Player + opponent v3 | Wright State 75.2 / Miami (OH) 80.0 | 155.2 | Miami (OH) -4.5 (0.3 pt) | Under 157.5 (2.2 pt) |
+|  |  | Player + rotation v4 | Wright State 75.4 / Miami (OH) 82.1 | 157.5 | Miami (OH) -4.5 (2.2 pt) | Under 157.5 (0.0 pt) |
+|  |  | Player + opponent + rotation v4 | Wright State 75.8 / Miami (OH) 81.3 | 157.1 | Miami (OH) -4.5 (1.0 pt) | Under 157.5 (0.4 pt) |
+| 06:00 PM · **Furman @ East Tennessee State** | East Tennessee State -1.5 / Total 147.5 (Draft Kings) | Team baseline | Furman 76.1 / East Tennessee State 75.7 | 151.8 | Furman +1.5 (1.9 pt) | Over 147.5 (4.3 pt) |
+|  |  | Player v2 | Furman 75.5 / East Tennessee State 73.2 | 148.8 | Furman +1.5 (3.8 pt) | Over 147.5 (1.3 pt) |
+|  |  | Player + opponent v3 | Furman 75.1 / East Tennessee State 72.5 | 147.5 | Furman +1.5 (4.1 pt) | Over 147.5 (0.0 pt) |
+|  |  | Player + rotation v4 | Furman 76.3 / East Tennessee State 75.0 | 151.3 | Furman +1.5 (2.8 pt) | Over 147.5 (3.8 pt) |
+|  |  | Player + opponent + rotation v4 | Furman 75.6 / East Tennessee State 73.9 | 149.6 | Furman +1.5 (3.2 pt) | Over 147.5 (2.1 pt) |
+| 06:00 PM · **South Florida @ Charleston** | Charleston +1.5 / Total 172.5 (Draft Kings) | Team baseline | South Florida 78.9 / Charleston 87.3 | 166.2 | Charleston +1.5 (9.9 pt) | Under 172.5 (6.3 pt) |
+|  |  | Player v2 | South Florida 81.5 / Charleston 84.5 | 166.0 | Charleston +1.5 (4.4 pt) | Under 172.5 (6.5 pt) |
+|  |  | Player + opponent v3 | South Florida 83.2 / Charleston 83.2 | 166.4 | Charleston +1.5 (1.5 pt) | Under 172.5 (6.1 pt) |
+|  |  | Player + rotation v4 | South Florida 82.3 / Charleston 85.5 | 167.8 | Charleston +1.5 (4.8 pt) | Under 172.5 (4.7 pt) |
+|  |  | Player + opponent + rotation v4 | South Florida 83.8 / Charleston 84.0 | 167.9 | Charleston +1.5 (1.7 pt) | Under 172.5 (4.6 pt) |
+| 06:00 PM · **Marist @ Cincinnati** | Cincinnati -30.5 / Total 131.5 (Draft Kings) | Team baseline | Marist 55.3 / Cincinnati 78.5 | 133.9 | Marist +30.5 (7.3 pt) | Over 131.5 (2.4 pt) |
+|  |  | Player v2 | Marist 55.7 / Cincinnati 82.6 | 138.3 | Marist +30.5 (3.6 pt) | Over 131.5 (6.8 pt) |
+|  |  | Player + opponent v3 | Marist 54.0 / Cincinnati 84.5 | 138.5 | Marist +30.5 (0.0 pt) | Over 131.5 (7.0 pt) |
+|  |  | Player + rotation v4 | Marist 55.9 / Cincinnati 79.9 | 135.8 | Marist +30.5 (6.5 pt) | Over 131.5 (4.3 pt) |
+|  |  | Player + opponent + rotation v4 | Marist 54.5 / Cincinnati 82.2 | 136.7 | Marist +30.5 (2.7 pt) | Over 131.5 (5.2 pt) |
+| 06:00 PM · **Southern Illinois @ Drake** | Drake -3.5 / Total 145.5 (Draft Kings) | Team baseline | Southern Illinois 70.7 / Drake 77.4 | 148.1 | Drake -3.5 (3.2 pt) | Over 145.5 (2.5 pt) |
+|  |  | Player v2 | Southern Illinois 69.1 / Drake 77.7 | 146.8 | Drake -3.5 (5.1 pt) | Over 145.5 (1.3 pt) |
+|  |  | Player + opponent v3 | Southern Illinois 69.1 / Drake 75.6 | 144.8 | Drake -3.5 (3.0 pt) | Under 145.5 (0.7 pt) |
+|  |  | Player + rotation v4 | Southern Illinois 69.4 / Drake 76.6 | 146.0 | Drake -3.5 (3.8 pt) | Over 145.5 (0.5 pt) |
+|  |  | Player + opponent + rotation v4 | Southern Illinois 69.4 / Drake 74.6 | 144.1 | Drake -3.5 (1.7 pt) | Under 145.5 (1.4 pt) |
+| 06:00 PM · **UC Santa Barbara @ Fresno State** | Fresno State +7.5 / Total 144.5 (Draft Kings) | Team baseline | UC Santa Barbara 76.3 / Fresno State 75.1 | 151.4 | Fresno State +7.5 (6.2 pt) | Over 144.5 (6.9 pt) |
+|  |  | Player v2 | UC Santa Barbara 79.2 / Fresno State 69.9 | 149.1 | UC Santa Barbara -7.5 (1.8 pt) | Over 144.5 (4.6 pt) |
+|  |  | Player + opponent v3 | UC Santa Barbara 79.5 / Fresno State 67.4 | 146.9 | UC Santa Barbara -7.5 (4.6 pt) | Over 144.5 (2.4 pt) |
+|  |  | Player + rotation v4 | UC Santa Barbara 79.3 / Fresno State 70.0 | 149.4 | UC Santa Barbara -7.5 (1.8 pt) | Over 144.5 (4.9 pt) |
+|  |  | Player + opponent + rotation v4 | UC Santa Barbara 79.5 / Fresno State 67.4 | 146.9 | UC Santa Barbara -7.5 (4.6 pt) | Over 144.5 (2.4 pt) |
+| 06:30 PM · **Mercer @ Tennessee Tech** | Tennessee Tech -12.5 / Total 179.5 (Draft Kings) | Team baseline | Mercer 78.0 / Tennessee Tech 96.9 | 174.9 | Tennessee Tech -12.5 (6.3 pt) | Under 179.5 (4.6 pt) |
+|  |  | Player v2 | Mercer 77.7 / Tennessee Tech 93.4 | 171.1 | Tennessee Tech -12.5 (3.2 pt) | Under 179.5 (8.4 pt) |
+|  |  | Player + opponent v3 | Mercer 78.2 / Tennessee Tech 94.1 | 172.3 | Tennessee Tech -12.5 (3.5 pt) | Under 179.5 (7.2 pt) |
+|  |  | Player + rotation v4 | Mercer 78.6 / Tennessee Tech 94.1 | 172.7 | Tennessee Tech -12.5 (3.1 pt) | Under 179.5 (6.8 pt) |
+|  |  | Player + opponent + rotation v4 | Mercer 79.0 / Tennessee Tech 95.1 | 174.1 | Tennessee Tech -12.5 (3.6 pt) | Under 179.5 (5.4 pt) |
+| 06:30 PM · **UC San Diego @ San José State** | San José State -8.5 / Total 150.5 (Draft Kings) | Team baseline | UC San Diego 70.2 / San José State 86.6 | 156.8 | San José State -8.5 (7.9 pt) | Over 150.5 (6.3 pt) |
+|  |  | Player v2 | UC San Diego 75.0 / San José State 79.8 | 154.7 | UC San Diego +8.5 (3.7 pt) | Over 150.5 (4.2 pt) |
+|  |  | Player + opponent v3 | UC San Diego 74.6 / San José State 79.8 | 154.4 | UC San Diego +8.5 (3.2 pt) | Over 150.5 (3.9 pt) |
+|  |  | Player + rotation v4 | UC San Diego 72.5 / San José State 77.7 | 150.2 | UC San Diego +8.5 (3.2 pt) | Under 150.5 (0.3 pt) |
+|  |  | Player + opponent + rotation v4 | UC San Diego 72.1 / San José State 77.7 | 149.9 | UC San Diego +8.5 (2.9 pt) | Under 150.5 (0.6 pt) |
+| 07:00 PM · **Canisius @ DePaul** | DePaul -36.5 / Total 140.5 (Draft Kings) | Team baseline | Canisius 57.8 / DePaul 82.2 | 140.0 | Canisius +36.5 (12.2 pt) | Under 140.5 (0.5 pt) |
+|  |  | Player v2 | Canisius 57.6 / DePaul 82.9 | 140.5 | Canisius +36.5 (11.2 pt) | Under 140.5 (0.0 pt) |
+|  |  | Player + opponent v3 | Canisius 54.8 / DePaul 86.4 | 141.2 | Canisius +36.5 (4.8 pt) | Over 140.5 (0.7 pt) |
+|  |  | Player + rotation v4 | Canisius 57.9 / DePaul 81.0 | 138.9 | Canisius +36.5 (13.3 pt) | Under 140.5 (1.6 pt) |
+|  |  | Player + opponent + rotation v4 | Canisius 55.3 / DePaul 84.8 | 140.0 | Canisius +36.5 (7.0 pt) | Under 140.5 (0.5 pt) |
+| 07:00 PM · **Purdue Fort Wayne @ Wisconsin** | Wisconsin -24.5 / Total 141.5 (Draft Kings) | Team baseline | Purdue Fort Wayne 67.3 / Wisconsin 73.3 | 140.7 | Purdue Fort Wayne +24.5 (18.5 pt) | Under 141.5 (0.8 pt) |
+|  |  | Player v2 | Purdue Fort Wayne 66.4 / Wisconsin 77.7 | 144.1 | Purdue Fort Wayne +24.5 (13.2 pt) | Over 141.5 (2.6 pt) |
+|  |  | Player + opponent v3 | Purdue Fort Wayne 63.0 / Wisconsin 82.5 | 145.5 | Purdue Fort Wayne +24.5 (5.0 pt) | Over 141.5 (4.0 pt) |
+|  |  | Player + rotation v4 | Purdue Fort Wayne 65.1 / Wisconsin 76.2 | 141.3 | Purdue Fort Wayne +24.5 (13.4 pt) | Under 141.5 (0.2 pt) |
+|  |  | Player + opponent + rotation v4 | Purdue Fort Wayne 62.0 / Wisconsin 81.2 | 143.2 | Purdue Fort Wayne +24.5 (5.4 pt) | Over 141.5 (1.7 pt) |
+| 07:00 PM · **Little Rock @ Memphis** | Memphis -16.5 / Total 160.5 (Draft Kings) | Team baseline | Little Rock 76.5 / Memphis 84.1 | 160.6 | Little Rock +16.5 (8.9 pt) | Over 160.5 (0.1 pt) |
+|  |  | Player v2 | Little Rock 75.8 / Memphis 86.1 | 161.9 | Little Rock +16.5 (6.2 pt) | Over 160.5 (1.4 pt) |
+|  |  | Player + opponent v3 | Little Rock 72.9 / Memphis 90.1 | 163.0 | Memphis -16.5 (0.7 pt) | Over 160.5 (2.5 pt) |
+|  |  | Player + rotation v4 | Little Rock 75.5 / Memphis 85.7 | 161.2 | Little Rock +16.5 (6.4 pt) | Over 160.5 (0.7 pt) |
+|  |  | Player + opponent + rotation v4 | Little Rock 72.9 / Memphis 90.3 | 163.2 | Memphis -16.5 (0.8 pt) | Over 160.5 (2.7 pt) |
+| 07:00 PM · **St. Thomas @ Stanford** | Stanford -10.5 / Total 143.5 (Draft Kings) | Team baseline | St. Thomas 71.4 / Stanford 73.3 | 144.7 | St. Thomas +10.5 (8.5 pt) | Over 143.5 (1.2 pt) |
+|  |  | Player v2 | St. Thomas 66.7 / Stanford 76.4 | 143.0 | St. Thomas +10.5 (0.8 pt) | Under 143.5 (0.5 pt) |
+|  |  | Player + opponent v3 | St. Thomas 65.1 / Stanford 75.2 | 140.3 | St. Thomas +10.5 (0.4 pt) | Under 143.5 (3.2 pt) |
+|  |  | Player + rotation v4 | St. Thomas 66.7 / Stanford 76.7 | 143.4 | St. Thomas +10.5 (0.5 pt) | Under 143.5 (0.1 pt) |
+|  |  | Player + opponent + rotation v4 | St. Thomas 65.2 / Stanford 75.8 | 141.0 | Stanford -10.5 (0.0 pt) | Under 143.5 (2.5 pt) |
+| 07:30 PM · **Oklahoma @ SMU** | SMU -2.5 / Total 147.5 (Draft Kings) | Team baseline | Oklahoma 69.4 / SMU 80.1 | 149.6 | SMU -2.5 (8.2 pt) | Over 147.5 (2.1 pt) |
+|  |  | Player v2 | Oklahoma 74.1 / SMU 74.1 | 148.2 | Oklahoma +2.5 (2.5 pt) | Over 147.5 (0.7 pt) |
+|  |  | Player + opponent v3 | Oklahoma 73.0 / SMU 75.2 | 148.2 | Oklahoma +2.5 (0.3 pt) | Over 147.5 (0.7 pt) |
+|  |  | Player + rotation v4 | Oklahoma 73.3 / SMU 74.8 | 148.1 | Oklahoma +2.5 (1.1 pt) | Over 147.5 (0.6 pt) |
+|  |  | Player + opponent + rotation v4 | Oklahoma 72.3 / SMU 76.1 | 148.4 | SMU -2.5 (1.3 pt) | Over 147.5 (0.9 pt) |
+| 07:30 PM · **Creighton @ Xavier** | Xavier -3.5 / Total 159.5 (Draft Kings) | Team baseline | Creighton 75.6 / Xavier 81.6 | 157.1 | Xavier -3.5 (2.5 pt) | Under 159.5 (2.4 pt) |
+|  |  | Player v2 | Creighton 78.8 / Xavier 81.2 | 160.0 | Creighton +3.5 (1.1 pt) | Over 159.5 (0.5 pt) |
+|  |  | Player + opponent v3 | Creighton 79.0 / Xavier 81.0 | 160.0 | Creighton +3.5 (1.4 pt) | Over 159.5 (0.5 pt) |
+|  |  | Player + rotation v4 | Creighton 77.5 / Xavier 82.4 | 159.9 | Xavier -3.5 (1.4 pt) | Over 159.5 (0.4 pt) |
+|  |  | Player + opponent + rotation v4 | Creighton 77.8 / Xavier 82.5 | 160.3 | Xavier -3.5 (1.3 pt) | Over 159.5 (0.8 pt) |
+| 08:00 PM · **Harvard @ Saint Mary's** | Saint Mary's -18.5 / Total 141.5 (Draft Kings) | Team baseline | Harvard 64.1 / Saint Mary's 84.1 | 148.2 | Saint Mary's -18.5 (1.5 pt) | Over 141.5 (6.7 pt) |
+|  |  | Player v2 | Harvard 65.3 / Saint Mary's 76.3 | 141.6 | Harvard +18.5 (7.4 pt) | Over 141.5 (0.1 pt) |
+|  |  | Player + opponent v3 | Harvard 63.5 / Saint Mary's 79.0 | 142.5 | Harvard +18.5 (2.9 pt) | Over 141.5 (1.0 pt) |
+|  |  | Player + rotation v4 | Harvard 65.5 / Saint Mary's 75.1 | 140.6 | Harvard +18.5 (9.0 pt) | Under 141.5 (0.9 pt) |
+|  |  | Player + opponent + rotation v4 | Harvard 63.9 / Saint Mary's 78.0 | 141.9 | Harvard +18.5 (4.4 pt) | Over 141.5 (0.4 pt) |
+| 08:00 PM · **La Salle @ BYU** | BYU -27.5 / Total 160.5 (Draft Kings) | Team baseline | La Salle 70.8 / BYU 87.1 | 158.0 | La Salle +27.5 (11.2 pt) | Under 160.5 (2.5 pt) |
+|  |  | Player v2 | La Salle 70.7 / BYU 86.4 | 157.1 | La Salle +27.5 (11.8 pt) | Under 160.5 (3.4 pt) |
+|  |  | Player + opponent v3 | La Salle 68.4 / BYU 90.3 | 158.7 | La Salle +27.5 (5.5 pt) | Under 160.5 (1.8 pt) |
+|  |  | Player + rotation v4 | La Salle 71.5 / BYU 87.3 | 158.8 | La Salle +27.5 (11.7 pt) | Under 160.5 (1.7 pt) |
+|  |  | Player + opponent + rotation v4 | La Salle 69.3 / BYU 91.3 | 160.7 | La Salle +27.5 (5.5 pt) | Over 160.5 (0.2 pt) |
+| 08:00 PM · **Southern Utah @ Utah** | Utah -16.5 / Total 148.5 (Draft Kings) | Team baseline | Southern Utah 70.5 / Utah 80.7 | 151.2 | Southern Utah +16.5 (6.3 pt) | Over 148.5 (2.7 pt) |
+|  |  | Player v2 | Southern Utah 69.5 / Utah 80.7 | 150.2 | Southern Utah +16.5 (5.4 pt) | Over 148.5 (1.7 pt) |
+|  |  | Player + opponent v3 | Southern Utah 67.4 / Utah 80.3 | 147.7 | Southern Utah +16.5 (3.5 pt) | Under 148.5 (0.8 pt) |
+|  |  | Player + rotation v4 | Southern Utah 68.6 / Utah 79.3 | 147.9 | Southern Utah +16.5 (5.8 pt) | Under 148.5 (0.6 pt) |
+|  |  | Player + opponent + rotation v4 | Southern Utah 66.4 / Utah 79.4 | 145.8 | Southern Utah +16.5 (3.6 pt) | Under 148.5 (2.7 pt) |
+| 08:00 PM · **Evansville @ Valparaiso** | Valparaiso -9.5 / Total 148.5 (Draft Kings) | Team baseline | Evansville 69.0 / Valparaiso 83.5 | 152.5 | Valparaiso -9.5 (5.0 pt) | Over 148.5 (4.0 pt) |
+|  |  | Player v2 | Evansville 68.8 / Valparaiso 80.8 | 149.7 | Valparaiso -9.5 (2.5 pt) | Over 148.5 (1.2 pt) |
+|  |  | Player + opponent v3 | Evansville 69.2 / Valparaiso 80.5 | 149.7 | Valparaiso -9.5 (1.7 pt) | Over 148.5 (1.2 pt) |
+|  |  | Player + rotation v4 | Evansville 68.9 / Valparaiso 80.2 | 149.1 | Valparaiso -9.5 (1.9 pt) | Over 148.5 (0.6 pt) |
+|  |  | Player + opponent + rotation v4 | Evansville 69.2 / Valparaiso 79.7 | 148.9 | Valparaiso -9.5 (1.0 pt) | Over 148.5 (0.4 pt) |
+| 09:00 PM · **Cal Poly @ UNLV** | UNLV -10.5 / Total 163.5 (Draft Kings) | Team baseline | Cal Poly 69.4 / UNLV 88.9 | 158.3 | UNLV -10.5 (9.0 pt) | Under 163.5 (5.2 pt) |
+|  |  | Player v2 | Cal Poly 73.5 / UNLV 83.4 | 156.9 | Cal Poly +10.5 (0.7 pt) | Under 163.5 (6.6 pt) |
+|  |  | Player + opponent v3 | Cal Poly 72.8 / UNLV 84.8 | 157.6 | UNLV -10.5 (1.5 pt) | Under 163.5 (5.9 pt) |
+|  |  | Player + rotation v4 | Cal Poly 72.9 / UNLV 80.3 | 153.2 | Cal Poly +10.5 (3.1 pt) | Under 163.5 (10.3 pt) |
+|  |  | Player + opponent + rotation v4 | Cal Poly 72.5 / UNLV 82.5 | 155.0 | Cal Poly +10.5 (0.4 pt) | Under 163.5 (8.5 pt) |
+| 09:00 PM · **North Dakota State @ Cal State Northridge** | Cal State Northridge -5.5 / Total 166.5 (Draft Kings) | Team baseline | North Dakota State 79.9 / Cal State Northridge 83.9 | 163.8 | North Dakota State +5.5 (1.4 pt) | Under 166.5 (2.7 pt) |
+|  |  | Player v2 | North Dakota State 77.4 / Cal State Northridge 84.6 | 162.0 | Cal State Northridge -5.5 (1.8 pt) | Under 166.5 (4.5 pt) |
+|  |  | Player + opponent v3 | North Dakota State 78.9 / Cal State Northridge 82.6 | 161.5 | North Dakota State +5.5 (1.8 pt) | Under 166.5 (5.0 pt) |
+|  |  | Player + rotation v4 | North Dakota State 78.3 / Cal State Northridge 87.6 | 165.9 | Cal State Northridge -5.5 (3.8 pt) | Under 166.5 (0.6 pt) |
+|  |  | Player + opponent + rotation v4 | North Dakota State 79.8 / Cal State Northridge 85.2 | 165.0 | North Dakota State +5.5 (0.2 pt) | Under 166.5 (1.5 pt) |
+| 09:00 PM · **Pacific @ Sacramento State** | Sacramento State +2.5 / Total 144.5 (Draft Kings) | Team baseline | Pacific 75.4 / Sacramento State 67.5 | 142.8 | Pacific -2.5 (5.4 pt) | Under 144.5 (1.7 pt) |
+|  |  | Player v2 | Pacific 74.0 / Sacramento State 70.8 | 144.8 | Pacific -2.5 (0.7 pt) | Over 144.5 (0.3 pt) |
+|  |  | Player + opponent v3 | Pacific 72.9 / Sacramento State 70.0 | 143.0 | Pacific -2.5 (0.4 pt) | Under 144.5 (1.5 pt) |
+|  |  | Player + rotation v4 | Pacific 74.0 / Sacramento State 72.0 | 146.0 | Sacramento State +2.5 (0.4 pt) | Over 144.5 (1.5 pt) |
+|  |  | Player + opponent + rotation v4 | Pacific 72.9 / Sacramento State 71.0 | 143.9 | Sacramento State +2.5 (0.6 pt) | Under 144.5 (0.6 pt) |
+| 09:00 PM · **Western Michigan @ USC** | USC -22.5 / Total 148.5 (Draft Kings) | Team baseline | Western Michigan 68.0 / USC 79.2 | 147.3 | Western Michigan +22.5 (11.3 pt) | Under 148.5 (1.2 pt) |
+|  |  | Player v2 | Western Michigan 68.0 / USC 80.1 | 148.1 | Western Michigan +22.5 (10.4 pt) | Under 148.5 (0.4 pt) |
+|  |  | Player + opponent v3 | Western Michigan 65.9 / USC 83.4 | 149.3 | Western Michigan +22.5 (4.9 pt) | Over 148.5 (0.8 pt) |
+|  |  | Player + rotation v4 | Western Michigan 68.1 / USC 79.1 | 147.2 | Western Michigan +22.5 (11.4 pt) | Under 148.5 (1.3 pt) |
+|  |  | Player + opponent + rotation v4 | Western Michigan 65.8 / USC 82.5 | 148.3 | Western Michigan +22.5 (5.9 pt) | Under 148.5 (0.2 pt) |
+| 09:00 PM · **UC Davis @ Seattle U** | Seattle U -15.5 / Total 142.5 (Draft Kings) | Team baseline | UC Davis 63.4 / Seattle U 80.3 | 143.6 | Seattle U -15.5 (1.4 pt) | Over 142.5 (1.1 pt) |
+|  |  | Player v2 | UC Davis 63.9 / Seattle U 75.3 | 139.2 | UC Davis +15.5 (4.1 pt) | Under 142.5 (3.3 pt) |
+|  |  | Player + opponent v3 | UC Davis 62.0 / Seattle U 76.4 | 138.4 | UC Davis +15.5 (1.1 pt) | Under 142.5 (4.1 pt) |
+|  |  | Player + rotation v4 | UC Davis 65.0 / Seattle U 75.8 | 140.8 | UC Davis +15.5 (4.7 pt) | Under 142.5 (1.7 pt) |
+|  |  | Player + opponent + rotation v4 | UC Davis 63.1 / Seattle U 77.2 | 140.3 | UC Davis +15.5 (1.3 pt) | Under 142.5 (2.2 pt) |
+| 09:00 PM · **Washington State @ Eastern Washington** | Eastern Washington +4.5 / Total 151.5 (Draft Kings) | Team baseline | Washington State 77.1 / Eastern Washington 76.3 | 153.4 | Eastern Washington +4.5 (3.7 pt) | Over 151.5 (1.9 pt) |
+|  |  | Player v2 | Washington State 76.8 / Eastern Washington 77.6 | 154.4 | Eastern Washington +4.5 (5.3 pt) | Over 151.5 (2.9 pt) |
+|  |  | Player + opponent v3 | Washington State 77.7 / Eastern Washington 74.8 | 152.5 | Eastern Washington +4.5 (1.6 pt) | Over 151.5 (1.0 pt) |
+|  |  | Player + rotation v4 | Washington State 76.5 / Eastern Washington 78.3 | 154.8 | Eastern Washington +4.5 (6.3 pt) | Over 151.5 (3.3 pt) |
+|  |  | Player + opponent + rotation v4 | Washington State 77.4 / Eastern Washington 76.0 | 153.5 | Eastern Washington +4.5 (3.1 pt) | Over 151.5 (2.0 pt) |
 
 ## How to read this board
 
