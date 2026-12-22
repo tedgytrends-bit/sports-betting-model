@@ -3080,6 +3080,62 @@
         }
       },
       "source": "Frozen Draft Kings odds; hypothetical -110 stakes"
+    },
+    "376123": {
+      "id": "376123",
+      "date": "2026-12-22",
+      "away": "Sacred Heart",
+      "home": "Kentucky",
+      "tip_utc": "2026-12-22T18:00:00Z",
+      "captured_utc": "2026-12-22T03:17:56.088345Z",
+      "home_points": 91.0,
+      "away_points": 66.0,
+      "home_spread": -29.5,
+      "market_total": 155.5,
+      "market_provider": "Draft Kings",
+      "models": {
+        "baseline": {
+          "ats_edge": -15.076,
+          "total_edge": -1.997,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 10.576,
+          "total_mae": 3.497
+        },
+        "player_v2": {
+          "ats_edge": -6.415,
+          "total_edge": -0.755,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 1.915,
+          "total_mae": 2.255
+        },
+        "player_opp_v3": {
+          "ats_edge": 2.035,
+          "total_edge": 2.198,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 6.535,
+          "total_mae": 0.698
+        },
+        "player_rot_v4": {
+          "ats_edge": -7.089,
+          "total_edge": -0.528,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 2.589,
+          "total_mae": 2.028
+        },
+        "player_all_v4": {
+          "ats_edge": 1.26,
+          "total_edge": 2.643,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 5.76,
+          "total_mae": 1.143
+        }
+      },
+      "source": "Frozen Draft Kings odds; hypothetical -110 stakes"
     }
   },
   "untracked": {
@@ -3107,7 +3163,8 @@
     "espn-401929451": "No pre-tip frozen observation",
     "espn-401923314": "No pre-tip frozen observation",
     "espn-401926156": "No pre-tip frozen observation",
-    "espn-401911387": "No pre-tip frozen observation"
+    "espn-401911387": "No pre-tip frozen observation",
+    "espn-401918965": "No pre-tip frozen observation"
   },
   "invalid": {}
 }

@@ -1,43 +1,43 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 22, 2026, 01:56 PM Central Time**
+**As of December 22, 2026, 02:50 PM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
-**Tracked completed games:** 1792 · **Completed without valid frozen record:** 634 · **Invalid frozen records:** 0
+**Tracked completed games:** 1793 · **Completed without valid frozen record:** 635 · **Invalid frozen records:** 0
 
 ## Season-to-date — all directional leans (no edge threshold)
 
 | Model | ATS W–L–P | ATS ROI | ATS point error | Totals W–L–P | Totals ROI | Total point error |
 |---|---:|---:|---:|---:|---:|---:|
-| Team baseline | 877-899-8 | -5.70% | 12.01 | 924-861-6 | -1.17% | 14.01 |
-| Player v2 | 932-844-8 | +0.18% | 10.64 | 904-881-6 | -3.30% | 13.87 |
-| Player + opponent v3 | 907-827-7 | -0.14% | 10.40 | 882-860-6 | -3.33% | 13.76 |
-| Player + rotation v4 | 907-827-7 | -0.14% | 10.58 | 915-827-6 | +0.28% | 14.05 |
-| Player + opponent + rotation v4 | 908-826-7 | -0.03% | 10.29 | 925-817-6 | +1.37% | 14.01 |
+| Team baseline | 878-899-8 | -5.65% | 12.01 | 924-862-6 | -1.23% | 14.01 |
+| Player v2 | 933-844-8 | +0.23% | 10.64 | 904-882-6 | -3.36% | 13.86 |
+| Player + opponent v3 | 907-828-7 | -0.20% | 10.40 | 883-860-6 | -3.27% | 13.75 |
+| Player + rotation v4 | 908-827-7 | -0.09% | 10.57 | 915-828-6 | +0.22% | 14.05 |
+| Player + opponent + rotation v4 | 908-827-7 | -0.09% | 10.29 | 926-817-6 | +1.42% | 14.01 |
 
 ## ATS results when projected edge is at least 3.5 points
 
 | Model | ATS record | Hypothetical ROI | Number of selected games |
 |---|---:|---:|---:|
-| Team baseline | 627-622-5 | -4.15% | 1254 |
-| Player v2 | 525-490-3 | -1.25% | 1018 |
+| Team baseline | 628-622-5 | -4.07% | 1255 |
+| Player v2 | 526-490-3 | -1.16% | 1019 |
 | Player + opponent v3 | 458-438-3 | -2.41% | 899 |
-| Player + rotation v4 | 513-453-3 | +1.38% | 969 |
+| Player + rotation v4 | 514-453-3 | +1.47% | 970 |
 | Player + opponent + rotation v4 | 450-417-1 | -0.91% | 868 |
 
 ## Recent tracking windows
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 66 | 39-27 | +12.81% | 36-30 | +4.13% |
-| Past 7 days | 289 | 160-129 | +5.69% | 145-144 | -4.22% |
+| Past 48 hours | 64 | 38-26 | +13.35% | 34-30 | +1.42% |
+| Past 7 days | 290 | 161-129 | +5.99% | 145-145 | -4.55% |
 
 ## By game date (Central Time)
 
 | Date | Tracked games | Player v2 ATS | Player v2 totals |
 |---|---:|---:|---:|
-| 2026-12-22 | 3 | 2-1 | 1-2 |
+| 2026-12-22 | 4 | 3-1 | 1-3 |
 | 2026-12-21 | 46 | 28-18 | 28-18 |
 | 2026-12-20 | 33 | 16-17 | 17-16 |
 | 2026-12-19 | 82 | 47-35 | 43-39 |
@@ -58,16 +58,17 @@ Positive = the additional model reduced average point error **on identical froze
 
 | Model | Matched games | ATS error reduction | Totals error reduction |
 |---|---:|---:|---:|
-| Player v2 | 1792 | +1.368 | +0.143 |
-| Player + opponent v3 | 1749 | +1.594 | +0.226 |
-| Player + rotation v4 | 1749 | +1.414 | -0.071 |
-| Player + opponent + rotation v4 | 1749 | +1.704 | -0.030 |
+| Player v2 | 1793 | +1.372 | +0.144 |
+| Player + opponent v3 | 1750 | +1.595 | +0.228 |
+| Player + rotation v4 | 1750 | +1.418 | -0.070 |
+| Player + opponent + rotation v4 | 1750 | +1.706 | -0.029 |
 
 ## Most recently completed tracked games
 
 | Date (Central) | Matchup | Final (away–home) | Frozen home spread | Frozen total | Player v2 ATS | Player v2 total |
 |---|---|---:|---:|---:|---:|---:|
 | 2026-12-22 | Towson @ UCF | 48.0-83.0 | -10.5 | 143.5 | W | L |
+| 2026-12-22 | Sacred Heart @ Kentucky | 66.0-91.0 | -29.5 | 155.5 | W | L |
 | 2026-12-22 | Western Kentucky @ Tulane | 93.0-88.0 | 9.5 | 151.5 | W | W |
 | 2026-12-22 | Coastal Carolina @ William & Mary | 80.0-88.0 | -7.5 | 158.5 | L | L |
 | 2026-12-21 | Belmont @ Illinois State | 67.0-75.0 | -7.5 | 140.5 | W | W |
@@ -86,7 +87,6 @@ Positive = the additional model reduced average point error **on identical froze
 | 2026-12-21 | Quinnipiac @ Pepperdine | 63.0-88.0 | -14.5 | 145.5 | W | W |
 | 2026-12-21 | Bradley @ Northern Iowa | 66.0-69.0 | -4.5 | 135.5 | L | L |
 | 2026-12-21 | South Carolina State @ West Virginia | 64.0-89.0 | -34.5 | 136.5 | W | W |
-| 2026-12-21 | Jacksonville State @ Wichita State | 80.0-79.0 | -17.5 | 144.5 | L | W |
 
 ## Interpretation
 
