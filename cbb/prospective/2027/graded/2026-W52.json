@@ -6944,6 +6944,62 @@
         }
       },
       "source": "Frozen DraftKings odds; hypothetical -110 stakes"
+    },
+    "378287": {
+      "id": "378287",
+      "date": "2026-12-23",
+      "away": "Ohio",
+      "home": "Robert Morris",
+      "tip_utc": "2026-12-23T19:00:00Z",
+      "captured_utc": "2026-12-23T02:11:51.322793Z",
+      "home_points": 74.0,
+      "away_points": 92.0,
+      "home_spread": 6.5,
+      "market_total": 147.5,
+      "market_provider": "DraftKings",
+      "models": {
+        "baseline": {
+          "ats_edge": 5.031,
+          "total_edge": -1.62,
+          "ats": "L",
+          "total": "L",
+          "margin_mae": 16.531,
+          "total_mae": 20.12
+        },
+        "player_v2": {
+          "ats_edge": 1.126,
+          "total_edge": -0.892,
+          "ats": "L",
+          "total": "L",
+          "margin_mae": 12.626,
+          "total_mae": 19.392
+        },
+        "player_opp_v3": {
+          "ats_edge": 1.35,
+          "total_edge": -1.134,
+          "ats": "L",
+          "total": "L",
+          "margin_mae": 12.85,
+          "total_mae": 19.634
+        },
+        "player_rot_v4": {
+          "ats_edge": 0.173,
+          "total_edge": -1.275,
+          "ats": "L",
+          "total": "L",
+          "margin_mae": 11.673,
+          "total_mae": 19.775
+        },
+        "player_all_v4": {
+          "ats_edge": 0.413,
+          "total_edge": -1.38,
+          "ats": "L",
+          "total": "L",
+          "margin_mae": 11.913,
+          "total_mae": 19.88
+        }
+      },
+      "source": "Frozen DraftKings odds; hypothetical -110 stakes"
     }
   },
   "untracked": {

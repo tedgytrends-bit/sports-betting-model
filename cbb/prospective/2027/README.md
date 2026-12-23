@@ -1,26 +1,26 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 23, 2026, 02:38 PM Central Time**
+**As of December 23, 2026, 03:30 PM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
-**Tracked completed games:** 1861 · **Completed without valid frozen record:** 643 · **Invalid frozen records:** 0
+**Tracked completed games:** 1862 · **Completed without valid frozen record:** 643 · **Invalid frozen records:** 0
 
 ## Season-to-date — all directional leans (no edge threshold)
 
 | Model | ATS W–L–P | ATS ROI | ATS point error | Totals W–L–P | Totals ROI | Total point error |
 |---|---:|---:|---:|---:|---:|---:|
-| Team baseline | 913-932-8 | -5.50% | 11.95 | 966-888-6 | -0.53% | 13.97 |
-| Player v2 | 972-873-8 | +0.57% | 10.57 | 946-908-6 | -2.58% | 13.85 |
-| Player + opponent v3 | 941-862-7 | -0.36% | 10.30 | 919-892-6 | -3.11% | 13.74 |
-| Player + rotation v4 | 947-856-7 | +0.27% | 10.51 | 957-854-6 | +0.88% | 14.01 |
-| Player + opponent + rotation v4 | 945-858-7 | +0.06% | 10.19 | 965-846-6 | +1.72% | 13.97 |
+| Team baseline | 913-933-8 | -5.56% | 11.96 | 966-889-6 | -0.58% | 13.97 |
+| Player v2 | 972-874-8 | +0.52% | 10.58 | 946-909-6 | -2.63% | 13.85 |
+| Player + opponent v3 | 941-863-7 | -0.42% | 10.30 | 919-893-6 | -3.17% | 13.74 |
+| Player + rotation v4 | 947-857-7 | +0.22% | 10.51 | 957-855-6 | +0.83% | 14.01 |
+| Player + opponent + rotation v4 | 945-859-7 | +0.01% | 10.19 | 965-847-6 | +1.67% | 13.97 |
 
 ## ATS results when projected edge is at least 3.5 points
 
 | Model | ATS record | Hypothetical ROI | Number of selected games |
 |---|---:|---:|---:|
-| Team baseline | 653-645-5 | -3.94% | 1303 |
+| Team baseline | 653-646-5 | -4.02% | 1304 |
 | Player v2 | 545-505-3 | -0.91% | 1053 |
 | Player + opponent v3 | 472-447-3 | -1.94% | 922 |
 | Player + rotation v4 | 533-465-3 | +1.95% | 1001 |
@@ -30,14 +30,14 @@ Research-only performance from projections **actually frozen before tipoff**. No
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 108 | 63-45 | +11.36% | 67-41 | +18.43% |
-| Past 7 days | 323 | 183-140 | +8.16% | 169-154 | -0.11% |
+| Past 48 hours | 107 | 61-46 | +8.84% | 67-40 | +19.54% |
+| Past 7 days | 324 | 183-141 | +7.83% | 169-155 | -0.42% |
 
 ## By game date (Central Time)
 
 | Date | Tracked games | Player v2 ATS | Player v2 totals |
 |---|---:|---:|---:|
-| 2026-12-23 | 1 | 0-1 | 0-1 |
+| 2026-12-23 | 2 | 0-2 | 0-2 |
 | 2026-12-22 | 71 | 42-29 | 43-28 |
 | 2026-12-21 | 46 | 28-18 | 28-18 |
 | 2026-12-20 | 33 | 16-17 | 17-16 |
@@ -58,15 +58,16 @@ Positive = the additional model reduced average point error **on identical froze
 
 | Model | Matched games | ATS error reduction | Totals error reduction |
 |---|---:|---:|---:|
-| Player v2 | 1861 | +1.379 | +0.120 |
-| Player + opponent v3 | 1818 | +1.637 | +0.202 |
-| Player + rotation v4 | 1818 | +1.428 | -0.067 |
-| Player + opponent + rotation v4 | 1818 | +1.746 | -0.028 |
+| Player v2 | 1862 | +1.380 | +0.120 |
+| Player + opponent v3 | 1819 | +1.638 | +0.202 |
+| Player + rotation v4 | 1819 | +1.430 | -0.067 |
+| Player + opponent + rotation v4 | 1819 | +1.748 | -0.028 |
 
 ## Most recently completed tracked games
 
 | Date (Central) | Matchup | Final (away–home) | Frozen home spread | Frozen total | Player v2 ATS | Player v2 total |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-23 | Ohio @ Robert Morris | 92.0-74.0 | 6.5 | 147.5 | L | L |
 | 2026-12-23 | NJIT @ Wagner | 69.0-71.0 | -2.5 | 131.5 | L | L |
 | 2026-12-22 | Alabama State @ Hawai'i | 67.0-79.0 | -22.5 | 136.5 | W | W |
 | 2026-12-22 | Washington State @ Eastern Washington | 65.0-59.0 | 4.5 | 151.5 | L | L |
@@ -86,7 +87,6 @@ Positive = the additional model reduced average point error **on identical froze
 | 2026-12-22 | Houston Christian @ TCU | 79.0-99.0 | -23.5 | 148.5 | W | W |
 | 2026-12-22 | Little Rock @ Memphis | 67.0-102.0 | -16.5 | 160.5 | L | W |
 | 2026-12-22 | Chicago State @ Missouri | 48.0-71.0 | -28.5 | 142.5 | W | L |
-| 2026-12-22 | Purdue Fort Wayne @ Wisconsin | 40.0-71.0 | -24.5 | 141.5 | L | L |
 
 ## Interpretation
 
