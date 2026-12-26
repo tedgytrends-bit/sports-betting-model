@@ -1,10 +1,10 @@
 # Tedgy Trends CBB — Upcoming Projections
 
-**Updated: December 25, 2026, 08:16 PM CT**
+**Updated: December 26, 2026, 12:01 PM CT**
 
 **Latest projections** update with new results, roster inputs and observed sportsbook lines. The originally frozen pretip forecasts used for the official research scorecard never change.
 
-**Next eight days:** 368 upcoming games · **With market lines:** 4 · **Without market lines:** 364
+**Next eight days:** 377 upcoming games · **With market lines:** 4 · **Without market lines:** 373
 
 [Results and ROI](README.md) · [Frozen pretip picks](frozen/) · [All upcoming forecasts as JSON](latest.json)
 
