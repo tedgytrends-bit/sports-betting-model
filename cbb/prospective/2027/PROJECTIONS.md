@@ -1,16 +1,66 @@
 # Tedgy Trends CBB — Upcoming Projections
 
-**Updated: December 26, 2026, 03:43 PM CT**
+**Updated: December 26, 2026, 07:25 PM CT**
 
 **Latest projections** update with new results, roster inputs and observed sportsbook lines. The originally frozen pretip forecasts used for the official research scorecard never change.
 
-**Next eight days:** 394 upcoming games · **With market lines:** 4 · **Without market lines:** 390
+**Next eight days:** 397 upcoming games · **With market lines:** 13 · **Without market lines:** 384
 
 [Results and ROI](README.md) · [Frozen pretip picks](frozen/) · [All upcoming forecasts as JSON](latest.json)
 
 ## Upcoming games with market lines
 
 All times Central. ATS leans show **which team and spread** the model favors; parentheses show model-vs-market edge in points, not probability.
+
+### Monday, December 28, 2026
+
+| Tip / matchup | Market at capture | Model | Projected score (away / home) | Projected total | ATS lean | Total lean |
+|---|---|---|---|---:|---|---|
+| 04:00 PM · **Charleston Southern @ Old Dominion** | Old Dominion -16.5 / Total 144.5 (DraftKings) | Team baseline | Charleston Southern 66.8 / Old Dominion 78.2 | 145.0 | Charleston Southern +16.5 (5.2 pt) | Over 144.5 (0.5 pt) |
+|  |  | Player v2 | Charleston Southern 66.1 / Old Dominion 77.6 | 143.7 | Charleston Southern +16.5 (5.0 pt) | Under 144.5 (0.8 pt) |
+|  |  | Player + opponent v3 | Charleston Southern 64.9 / Old Dominion 77.1 | 142.0 | Charleston Southern +16.5 (4.4 pt) | Under 144.5 (2.5 pt) |
+|  |  | Player + rotation v4 | Charleston Southern 66.8 / Old Dominion 77.1 | 143.9 | Charleston Southern +16.5 (6.2 pt) | Under 144.5 (0.6 pt) |
+|  |  | Player + opponent + rotation v4 | Charleston Southern 65.6 / Old Dominion 76.8 | 142.3 | Charleston Southern +16.5 (5.3 pt) | Under 144.5 (2.2 pt) |
+| 06:00 PM · **Gardner-Webb @ Kentucky** | Kentucky -32.5 / Total 148.5 (DraftKings) | Team baseline | Gardner-Webb 63.2 / Kentucky 85.8 | 148.9 | Gardner-Webb +32.5 (9.9 pt) | Over 148.5 (0.4 pt) |
+|  |  | Player v2 | Gardner-Webb 61.8 / Kentucky 86.7 | 148.4 | Gardner-Webb +32.5 (7.6 pt) | Under 148.5 (0.1 pt) |
+|  |  | Player + opponent v3 | Gardner-Webb 58.6 / Kentucky 90.0 | 148.7 | Gardner-Webb +32.5 (1.1 pt) | Over 148.5 (0.2 pt) |
+|  |  | Player + rotation v4 | Gardner-Webb 62.3 / Kentucky 86.0 | 148.3 | Gardner-Webb +32.5 (8.8 pt) | Under 148.5 (0.2 pt) |
+|  |  | Player + opponent + rotation v4 | Gardner-Webb 59.5 / Kentucky 89.9 | 149.3 | Gardner-Webb +32.5 (2.1 pt) | Over 148.5 (0.8 pt) |
+| 06:00 PM · **Jackson State @ Ole Miss** | Ole Miss -33.5 / Total 142.5 (DraftKings) | Team baseline | Jackson State 54.0 / Ole Miss 94.7 | 148.8 | Ole Miss -33.5 (7.2 pt) | Over 142.5 (6.3 pt) |
+|  |  | Player v2 | Jackson State 56.7 / Ole Miss 89.9 | 146.6 | Jackson State +33.5 (0.3 pt) | Over 142.5 (4.1 pt) |
+|  |  | Player + opponent v3 | Jackson State 56.2 / Ole Miss 88.4 | 144.6 | Jackson State +33.5 (1.3 pt) | Over 142.5 (2.1 pt) |
+|  |  | Player + rotation v4 | Jackson State 57.3 / Ole Miss 88.8 | 146.1 | Jackson State +33.5 (1.9 pt) | Over 142.5 (3.6 pt) |
+|  |  | Player + opponent + rotation v4 | Jackson State 57.1 / Ole Miss 87.8 | 144.9 | Jackson State +33.5 (2.9 pt) | Over 142.5 (2.4 pt) |
+| 06:30 PM · **Campbell @ Mississippi State** | Mississippi State -16.5 / Total 153.5 (DraftKings) | Team baseline | Campbell 65.7 / Mississippi State 84.2 | 149.9 | Mississippi State -16.5 (2.1 pt) | Under 153.5 (3.6 pt) |
+|  |  | Player v2 | Campbell 65.6 / Mississippi State 86.7 | 152.2 | Mississippi State -16.5 (4.6 pt) | Under 153.5 (1.3 pt) |
+|  |  | Player + opponent v3 | Campbell 64.1 / Mississippi State 88.3 | 152.4 | Mississippi State -16.5 (7.7 pt) | Under 153.5 (1.1 pt) |
+|  |  | Player + rotation v4 | Campbell 66.5 / Mississippi State 85.9 | 152.4 | Mississippi State -16.5 (2.9 pt) | Under 153.5 (1.1 pt) |
+|  |  | Player + opponent + rotation v4 | Campbell 65.2 / Mississippi State 87.7 | 152.9 | Mississippi State -16.5 (5.9 pt) | Under 153.5 (0.6 pt) |
+| 07:00 PM · **West Florida @ Tarleton State** | Tarleton State -8.5 / Total 143.5 (DraftKings) | Team baseline | West Florida 70.7 / Tarleton State 78.0 | 148.8 | West Florida +8.5 (1.2 pt) | Over 143.5 (5.3 pt) |
+|  |  | Player v2 | West Florida 67.5 / Tarleton State 80.8 | 148.3 | Tarleton State -8.5 (4.9 pt) | Over 143.5 (4.8 pt) |
+|  |  | Player + opponent v3 | West Florida 68.1 / Tarleton State 78.5 | 146.6 | Tarleton State -8.5 (2.0 pt) | Over 143.5 (3.1 pt) |
+|  |  | Player + rotation v4 | West Florida 67.2 / Tarleton State 77.7 | 145.0 | Tarleton State -8.5 (2.0 pt) | Over 143.5 (1.5 pt) |
+|  |  | Player + opponent + rotation v4 | West Florida 67.7 / Tarleton State 75.2 | 142.9 | West Florida +8.5 (1.0 pt) | Under 143.5 (0.6 pt) |
+| 07:00 PM · **UL Monroe @ Oklahoma** | Oklahoma -25.5 / Total 144.5 (DraftKings) | Team baseline | UL Monroe 62.5 / Oklahoma 85.0 | 147.5 | UL Monroe +25.5 (2.9 pt) | Over 144.5 (3.0 pt) |
+|  |  | Player v2 | UL Monroe 61.1 / Oklahoma 89.9 | 151.1 | Oklahoma -25.5 (3.3 pt) | Over 144.5 (6.6 pt) |
+|  |  | Player + opponent v3 | UL Monroe 60.5 / Oklahoma 88.4 | 149.0 | Oklahoma -25.5 (2.4 pt) | Over 144.5 (4.5 pt) |
+|  |  | Player + rotation v4 | UL Monroe 61.1 / Oklahoma 87.7 | 148.9 | Oklahoma -25.5 (1.1 pt) | Over 144.5 (4.4 pt) |
+|  |  | Player + opponent + rotation v4 | UL Monroe 60.8 / Oklahoma 86.5 | 147.3 | Oklahoma -25.5 (0.2 pt) | Over 144.5 (2.8 pt) |
+| 07:00 PM · **Washington State @ LSU** | LSU -20.5 / Total 152.5 (DraftKings) | Team baseline | Washington State 67.7 / LSU 87.5 | 155.1 | Washington State +20.5 (0.7 pt) | Over 152.5 (2.6 pt) |
+|  |  | Player v2 | Washington State 68.0 / LSU 85.9 | 153.9 | Washington State +20.5 (2.6 pt) | Over 152.5 (1.4 pt) |
+|  |  | Player + opponent v3 | Washington State 67.3 / LSU 86.3 | 153.7 | Washington State +20.5 (1.5 pt) | Over 152.5 (1.2 pt) |
+|  |  | Player + rotation v4 | Washington State 67.7 / LSU 87.6 | 155.2 | Washington State +20.5 (0.6 pt) | Over 152.5 (2.7 pt) |
+|  |  | Player + opponent + rotation v4 | Washington State 67.2 / LSU 88.0 | 155.2 | LSU -20.5 (0.4 pt) | Over 152.5 (2.7 pt) |
+| 08:00 PM · **Incarnate Word @ Arizona** | Arizona -38.5 / Total 148.5 (DraftKings) | Team baseline | Incarnate Word 62.3 / Arizona 91.5 | 153.7 | Incarnate Word +38.5 (9.3 pt) | Over 148.5 (5.2 pt) |
+|  |  | Player v2 | Incarnate Word 61.1 / Arizona 89.9 | 151.0 | Incarnate Word +38.5 (9.7 pt) | Over 148.5 (2.5 pt) |
+|  |  | Player + opponent v3 | Incarnate Word 58.3 / Arizona 93.8 | 152.1 | Incarnate Word +38.5 (2.9 pt) | Over 148.5 (3.6 pt) |
+|  |  | Player + rotation v4 | Incarnate Word 61.8 / Arizona 88.3 | 150.2 | Incarnate Word +38.5 (12.0 pt) | Over 148.5 (1.7 pt) |
+|  |  | Player + opponent + rotation v4 | Incarnate Word 59.2 / Arizona 92.8 | 152.0 | Incarnate Word +38.5 (5.0 pt) | Over 148.5 (3.5 pt) |
+| 09:00 PM · **Cornell @ Washington** | Washington -13.5 / Total 159.5 (DraftKings) | Team baseline | Cornell 72.5 / Washington 80.8 | 153.2 | Cornell +13.5 (5.2 pt) | Under 159.5 (6.2 pt) |
+|  |  | Player v2 | Cornell 71.1 / Washington 79.8 | 150.9 | Cornell +13.5 (4.8 pt) | Under 159.5 (8.6 pt) |
+|  |  | Player + opponent v3 | Cornell 69.5 / Washington 82.9 | 152.4 | Cornell +13.5 (0.1 pt) | Under 159.5 (7.1 pt) |
+|  |  | Player + rotation v4 | Cornell 70.4 / Washington 79.6 | 150.1 | Cornell +13.5 (4.3 pt) | Under 159.5 (9.4 pt) |
+|  |  | Player + opponent + rotation v4 | Cornell 69.0 / Washington 82.7 | 151.7 | Washington -13.5 (0.1 pt) | Under 159.5 (7.8 pt) |
 
 ### Tuesday, December 29, 2026
 
@@ -21,11 +71,11 @@ All times Central. ATS leans show **which team and spread** the model favors; pa
 |  |  | Player + opponent v3 | Virginia 72.3 / Clemson 68.8 | 141.1 | Clemson +10.5 (7.0 pt) | Over 140.5 (0.6 pt) |
 |  |  | Player + rotation v4 | Virginia 71.0 / Clemson 68.2 | 139.2 | Clemson +10.5 (7.7 pt) | Under 140.5 (1.3 pt) |
 |  |  | Player + opponent + rotation v4 | Virginia 71.8 / Clemson 67.1 | 138.9 | Clemson +10.5 (5.8 pt) | Under 140.5 (1.6 pt) |
-| 05:00 PM · **Syracuse @ Florida State** | Florida State -1.5 / Total 160.5 (DraftKings) | Team baseline | Syracuse 74.9 / Florida State 79.0 | 153.9 | Florida State -1.5 (2.6 pt) | Under 160.5 (6.6 pt) |
-|  |  | Player v2 | Syracuse 75.9 / Florida State 77.3 | 153.2 | Syracuse +1.5 (0.0 pt) | Under 160.5 (7.3 pt) |
-|  |  | Player + opponent v3 | Syracuse 76.7 / Florida State 77.6 | 154.3 | Syracuse +1.5 (0.5 pt) | Under 160.5 (6.2 pt) |
-|  |  | Player + rotation v4 | Syracuse 75.6 / Florida State 77.5 | 153.1 | Florida State -1.5 (0.4 pt) | Under 160.5 (7.4 pt) |
-|  |  | Player + opponent + rotation v4 | Syracuse 76.3 / Florida State 77.5 | 153.8 | Syracuse +1.5 (0.3 pt) | Under 160.5 (6.7 pt) |
+| 05:00 PM · **Syracuse @ Florida State** | Florida State +1.5 / Total 160.5 (DraftKings) | Team baseline | Syracuse 74.9 / Florida State 79.0 | 153.9 | Florida State +1.5 (5.6 pt) | Under 160.5 (6.6 pt) |
+|  |  | Player v2 | Syracuse 75.9 / Florida State 77.3 | 153.2 | Florida State +1.5 (3.0 pt) | Under 160.5 (7.3 pt) |
+|  |  | Player + opponent v3 | Syracuse 76.7 / Florida State 77.6 | 154.3 | Florida State +1.5 (2.5 pt) | Under 160.5 (6.2 pt) |
+|  |  | Player + rotation v4 | Syracuse 75.6 / Florida State 77.5 | 153.1 | Florida State +1.5 (3.4 pt) | Under 160.5 (7.4 pt) |
+|  |  | Player + opponent + rotation v4 | Syracuse 76.3 / Florida State 77.5 | 153.8 | Florida State +1.5 (2.7 pt) | Under 160.5 (6.7 pt) |
 | 07:00 PM · **NC State @ Miami** | Miami -10.5 / Total 156.5 (DraftKings) | Team baseline | NC State 70.2 / Miami 83.7 | 153.9 | Miami -10.5 (3.1 pt) | Under 156.5 (2.6 pt) |
 |  |  | Player v2 | NC State 72.0 / Miami 82.2 | 154.2 | NC State +10.5 (0.3 pt) | Under 156.5 (2.3 pt) |
 |  |  | Player + opponent v3 | NC State 72.5 / Miami 80.3 | 152.8 | NC State +10.5 (2.6 pt) | Under 156.5 (3.7 pt) |
