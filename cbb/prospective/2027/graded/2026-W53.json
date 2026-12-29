@@ -616,6 +616,118 @@
         }
       },
       "source": "Frozen DraftKings odds; hypothetical -110 stakes"
+    },
+    "376216": {
+      "id": "376216",
+      "date": "2026-12-29",
+      "away": "Harvard",
+      "home": "Bryant",
+      "tip_utc": "2026-12-29T19:00:00Z",
+      "captured_utc": "2026-12-28T23:20:27.081156Z",
+      "home_points": 51.0,
+      "away_points": 75.0,
+      "home_spread": 1.5,
+      "market_total": 131.5,
+      "market_provider": "DraftKings",
+      "models": {
+        "baseline": {
+          "ats_edge": 14.075,
+          "total_edge": 2.465,
+          "ats": "L",
+          "total": "L",
+          "margin_mae": 36.575,
+          "total_mae": 7.965
+        },
+        "player_v2": {
+          "ats_edge": 2.479,
+          "total_edge": -3.748,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 24.979,
+          "total_mae": 1.752
+        },
+        "player_opp_v3": {
+          "ats_edge": 1.095,
+          "total_edge": -4.527,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 23.595,
+          "total_mae": 0.973
+        },
+        "player_rot_v4": {
+          "ats_edge": 0.331,
+          "total_edge": -6.268,
+          "ats": "L",
+          "total": "W",
+          "margin_mae": 22.831,
+          "total_mae": 0.768
+        },
+        "player_all_v4": {
+          "ats_edge": -0.787,
+          "total_edge": -6.791,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 21.713,
+          "total_mae": 1.291
+        }
+      },
+      "source": "Frozen DraftKings odds; hypothetical -110 stakes"
+    },
+    "376222": {
+      "id": "376222",
+      "date": "2026-12-29",
+      "away": "Virginia",
+      "home": "Clemson",
+      "tip_utc": "2026-12-29T17:00:00Z",
+      "captured_utc": "2026-12-28T23:20:27.081156Z",
+      "home_points": 65.0,
+      "away_points": 74.0,
+      "home_spread": 9.5,
+      "market_total": 138.5,
+      "market_provider": "DraftKings",
+      "models": {
+        "baseline": {
+          "ats_edge": 8.9,
+          "total_edge": 2.47,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 8.4,
+          "total_mae": 1.97
+        },
+        "player_v2": {
+          "ats_edge": 7.552,
+          "total_edge": 2.915,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 7.052,
+          "total_mae": 2.415
+        },
+        "player_opp_v3": {
+          "ats_edge": 5.733,
+          "total_edge": 2.535,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 5.233,
+          "total_mae": 2.035
+        },
+        "player_rot_v4": {
+          "ats_edge": 6.653,
+          "total_edge": 0.708,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 6.153,
+          "total_mae": 0.208
+        },
+        "player_all_v4": {
+          "ats_edge": 4.585,
+          "total_edge": 0.386,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 4.085,
+          "total_mae": 0.114
+        }
+      },
+      "source": "Frozen DraftKings odds; hypothetical -110 stakes"
     }
   },
   "untracked": {
@@ -642,7 +754,8 @@
     "espn-401923398": "No pre-tip frozen observation",
     "espn-401917959": "No pre-tip frozen observation",
     "espn-401922027": "No pre-tip frozen observation",
-    "espn-401911530": "No pre-tip frozen observation"
+    "espn-401911530": "No pre-tip frozen observation",
+    "espn-401923451": "No pre-tip frozen observation"
   },
   "invalid": {}
 }
