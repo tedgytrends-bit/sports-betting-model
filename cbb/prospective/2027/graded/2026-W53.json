@@ -1,6 +1,63 @@
 {
   "week": "2026-W53",
-  "results": {},
+  "results": {
+    "373275": {
+      "id": "373275",
+      "date": "2026-12-28",
+      "away": "Charleston Southern",
+      "home": "Old Dominion",
+      "tip_utc": "2026-12-28T22:00:00Z",
+      "captured_utc": "2026-12-27T22:51:52.758614Z",
+      "home_points": 84.0,
+      "away_points": 83.0,
+      "home_spread": -12.5,
+      "market_total": 144.5,
+      "market_provider": "DraftKings",
+      "models": {
+        "baseline": {
+          "ats_edge": -1.169,
+          "total_edge": 0.465,
+          "ats": "W",
+          "total": "W",
+          "margin_mae": 10.331,
+          "total_mae": 22.035
+        },
+        "player_v2": {
+          "ats_edge": -1.007,
+          "total_edge": -0.843,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 10.493,
+          "total_mae": 23.343
+        },
+        "player_opp_v3": {
+          "ats_edge": -0.198,
+          "total_edge": -2.432,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 11.302,
+          "total_mae": 24.932
+        },
+        "player_rot_v4": {
+          "ats_edge": -2.189,
+          "total_edge": -0.649,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 9.311,
+          "total_mae": 23.149
+        },
+        "player_all_v4": {
+          "ats_edge": -1.174,
+          "total_edge": -2.099,
+          "ats": "W",
+          "total": "L",
+          "margin_mae": 10.326,
+          "total_mae": 24.599
+        }
+      },
+      "source": "Frozen DraftKings odds; hypothetical -110 stakes"
+    }
+  },
   "untracked": {
     "espn-401926823": "No pre-tip frozen observation",
     "espn-401919767": "No pre-tip frozen observation",
@@ -11,7 +68,10 @@
     "espn-401911269": "No pre-tip frozen observation",
     "espn-401928393": "No pre-tip frozen observation",
     "espn-401928363": "No pre-tip frozen observation",
-    "espn-401925716": "No pre-tip frozen observation"
+    "espn-401925716": "No pre-tip frozen observation",
+    "espn-401926866": "No pre-tip frozen observation",
+    "espn-401922053": "No pre-tip frozen observation",
+    "espn-401917590": "No pre-tip frozen observation"
   },
   "invalid": {}
 }

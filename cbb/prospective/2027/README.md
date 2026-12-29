@@ -1,20 +1,20 @@
 # Tedgy Trends CBB — Prospective Research Results
 
-**As of December 28, 2026, 05:21 PM Central Time**
+**As of December 28, 2026, 06:10 PM Central Time**
 
 Research-only performance from projections **actually frozen before tipoff**. No historical picks are retroactively inserted.
 
-**Tracked completed games:** 1869 · **Completed without valid frozen record:** 728 · **Invalid frozen records:** 0
+**Tracked completed games:** 1870 · **Completed without valid frozen record:** 731 · **Invalid frozen records:** 0
 
 ## Season-to-date — all directional leans (no edge threshold)
 
 | Model | ATS W–L–P | ATS ROI | ATS point error | Totals W–L–P | Totals ROI | Total point error |
 |---|---:|---:|---:|---:|---:|---:|
-| Team baseline | 917-936-8 | -5.50% | 11.95 | 968-894-6 | -0.75% | 13.98 |
-| Player v2 | 976-877-8 | +0.55% | 10.57 | 948-914-6 | -2.79% | 13.86 |
-| Player + opponent v3 | 946-865-7 | -0.28% | 10.29 | 922-897-6 | -3.22% | 13.75 |
-| Player + rotation v4 | 951-860-7 | +0.25% | 10.51 | 960-859-6 | +0.75% | 14.02 |
-| Player + opponent + rotation v4 | 950-861-7 | +0.15% | 10.18 | 967-852-6 | +1.48% | 13.98 |
+| Team baseline | 918-936-8 | -5.45% | 11.95 | 969-894-6 | -0.70% | 13.98 |
+| Player v2 | 977-877-8 | +0.60% | 10.57 | 948-915-6 | -2.85% | 13.87 |
+| Player + opponent v3 | 947-865-7 | -0.22% | 10.29 | 922-898-6 | -3.28% | 13.75 |
+| Player + rotation v4 | 952-860-7 | +0.30% | 10.51 | 960-860-6 | +0.70% | 14.02 |
+| Player + opponent + rotation v4 | 951-861-7 | +0.19% | 10.18 | 967-853-6 | +1.43% | 13.98 |
 
 ## ATS results when projected edge is at least 3.5 points
 
@@ -30,13 +30,14 @@ Research-only performance from projections **actually frozen before tipoff**. No
 
 | Window | Tracked completed games | Player v2 ATS | Player v2 ATS ROI | Player v2 totals | Player v2 totals ROI |
 |---|---:|---:|---:|---:|---:|
-| Past 48 hours | 0 | — | — | — | — |
-| Past 7 days | 109 | 62-47 | +8.59% | 66-43 | +15.60% |
+| Past 48 hours | 1 | 1-0 | +90.91% | 0-1 | -100.00% |
+| Past 7 days | 93 | 51-42 | +4.69% | 54-39 | +10.85% |
 
 ## By game date (Central Time)
 
 | Date | Tracked games | Player v2 ATS | Player v2 totals |
 |---|---:|---:|---:|
+| 2026-12-28 | 1 | 1-0 | 0-1 |
 | 2026-12-23 | 9 | 4-5 | 2-7 |
 | 2026-12-22 | 71 | 42-29 | 43-28 |
 | 2026-12-21 | 46 | 28-18 | 28-18 |
@@ -50,7 +51,6 @@ Research-only performance from projections **actually frozen before tipoff**. No
 | 2026-12-13 | 28 | 12-16 | 13-15 |
 | 2026-12-12 | 91 | 51-40 | 44-47 |
 | 2026-12-11 | 14 | 5-9 | 10-4 |
-| 2026-12-10 | 15 | 11-4 | 9-6 |
 
 ## Matched-game spread error relative to team baseline
 
@@ -58,15 +58,16 @@ Positive = the additional model reduced average point error **on identical froze
 
 | Model | Matched games | ATS error reduction | Totals error reduction |
 |---|---:|---:|---:|
-| Player v2 | 1869 | +1.376 | +0.120 |
-| Player + opponent v3 | 1826 | +1.639 | +0.201 |
-| Player + rotation v4 | 1826 | +1.425 | -0.068 |
-| Player + opponent + rotation v4 | 1826 | +1.748 | -0.028 |
+| Player v2 | 1870 | +1.375 | +0.119 |
+| Player + opponent v3 | 1827 | +1.638 | +0.200 |
+| Player + rotation v4 | 1827 | +1.425 | -0.068 |
+| Player + opponent + rotation v4 | 1827 | +1.747 | -0.030 |
 
 ## Most recently completed tracked games
 
 | Date (Central) | Matchup | Final (away–home) | Frozen home spread | Frozen total | Player v2 ATS | Player v2 total |
 |---|---|---:|---:|---:|---:|---:|
+| 2026-12-28 | Charleston Southern @ Old Dominion | 83.0-84.0 | -12.5 | 144.5 | W | L |
 | 2026-12-23 | Idaho @ Arizona State | 60.0-72.0 | -21.5 | 145.5 | W | L |
 | 2026-12-23 | St. John's @ Seton Hall | 75.0-68.0 | 8.5 | 142.5 | W | W |
 | 2026-12-23 | SE Louisiana @ Dayton | 54.0-71.0 | -17.5 | 142.5 | W | L |
@@ -86,7 +87,6 @@ Positive = the additional model reduced average point error **on identical froze
 | 2026-12-22 | Evansville @ Valparaiso | 75.0-82.0 | -9.5 | 148.5 | L | W |
 | 2026-12-22 | Southern Utah @ Utah | 58.0-68.0 | -16.5 | 148.5 | W | L |
 | 2026-12-22 | La Salle @ BYU | 49.0-78.0 | -27.5 | 160.5 | L | W |
-| 2026-12-22 | Harvard @ Saint Mary's | 72.0-87.0 | -18.5 | 141.5 | W | W |
 
 ## Interpretation
 
