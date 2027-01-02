@@ -4,714 +4,714 @@
   "version": 1,
   "first_frozen_capture_utc": "2026-11-05T21:29:14.641689Z",
   "first_graded_tip_utc": "2026-11-05T22:00:00Z",
-  "latest_graded_tip_utc": "2027-01-01T19:00:00Z",
-  "as_of_utc": "2027-01-01T21:41:17.800998Z",
+  "latest_graded_tip_utc": "2027-01-02T00:00:00Z",
+  "as_of_utc": "2027-01-02T02:41:18.518155Z",
   "local_reporting_timezone": "America/Chicago",
-  "tracked_games": 2023,
-  "completed_untracked_since_first_capture": 816,
+  "tracked_games": 2029,
+  "completed_untracked_since_first_capture": 817,
   "invalid_frozen_records": 0,
   "frozen_market_provider_counts": {
     "Bovada": 697,
     "Draft Kings": 532,
-    "DraftKings": 794
+    "DraftKings": 800
   },
   "all_tracked": {
     "baseline": {
       "ats": {
         "0": {
-          "games_with_model": 2023,
-          "selections": 2015,
-          "wins": 987,
-          "losses": 1020,
+          "games_with_model": 2029,
+          "selections": 2021,
+          "wins": 990,
+          "losses": 1023,
           "pushes": 8,
           "decided_win_rate_pct": 49.18,
           "roi_minus_110_pct": -6.09,
-          "model_mae_points": 11.958
+          "model_mae_points": 11.947
         },
         "3.5": {
-          "games_with_model": 2023,
-          "selections": 1421,
-          "wins": 703,
-          "losses": 713,
+          "games_with_model": 2029,
+          "selections": 1424,
+          "wins": 704,
+          "losses": 715,
           "pushes": 5,
-          "decided_win_rate_pct": 49.65,
-          "roi_minus_110_pct": -5.2,
-          "model_mae_points": 11.958
+          "decided_win_rate_pct": 49.61,
+          "roi_minus_110_pct": -5.27,
+          "model_mae_points": 11.947
         }
       },
       "total": {
         "0": {
-          "games_with_model": 2023,
-          "selections": 2022,
-          "wins": 1040,
-          "losses": 976,
+          "games_with_model": 2029,
+          "selections": 2028,
+          "wins": 1044,
+          "losses": 978,
           "pushes": 6,
-          "decided_win_rate_pct": 51.59,
-          "roi_minus_110_pct": -1.51,
-          "model_mae_points": 13.926
+          "decided_win_rate_pct": 51.63,
+          "roi_minus_110_pct": -1.43,
+          "model_mae_points": 13.906
         },
         "3.5": {
-          "games_with_model": 2023,
-          "selections": 1075,
-          "wins": 555,
+          "games_with_model": 2029,
+          "selections": 1077,
+          "wins": 557,
           "losses": 515,
           "pushes": 5,
-          "decided_win_rate_pct": 51.87,
-          "roi_minus_110_pct": -0.97,
-          "model_mae_points": 13.926
+          "decided_win_rate_pct": 51.96,
+          "roi_minus_110_pct": -0.8,
+          "model_mae_points": 13.906
         }
       }
     },
     "player_v2": {
       "ats": {
         "0": {
-          "games_with_model": 2023,
-          "selections": 2015,
-          "wins": 1044,
-          "losses": 963,
+          "games_with_model": 2029,
+          "selections": 2021,
+          "wins": 1045,
+          "losses": 968,
           "pushes": 8,
-          "decided_win_rate_pct": 52.02,
-          "roi_minus_110_pct": -0.69,
-          "model_mae_points": 10.596
+          "decided_win_rate_pct": 51.91,
+          "roi_minus_110_pct": -0.89,
+          "model_mae_points": 10.595
         },
         "3.5": {
-          "games_with_model": 2023,
-          "selections": 1146,
+          "games_with_model": 2029,
+          "selections": 1148,
           "wins": 579,
-          "losses": 564,
+          "losses": 566,
           "pushes": 3,
-          "decided_win_rate_pct": 50.66,
-          "roi_minus_110_pct": -3.28,
-          "model_mae_points": 10.596
+          "decided_win_rate_pct": 50.57,
+          "roi_minus_110_pct": -3.45,
+          "model_mae_points": 10.595
         }
       },
       "total": {
         "0": {
-          "games_with_model": 2023,
-          "selections": 2022,
-          "wins": 1025,
-          "losses": 991,
+          "games_with_model": 2029,
+          "selections": 2028,
+          "wins": 1028,
+          "losses": 994,
           "pushes": 6,
           "decided_win_rate_pct": 50.84,
           "roi_minus_110_pct": -2.93,
-          "model_mae_points": 13.796
+          "model_mae_points": 13.779
         },
         "3.5": {
-          "games_with_model": 2023,
-          "selections": 967,
-          "wins": 491,
-          "losses": 474,
+          "games_with_model": 2029,
+          "selections": 971,
+          "wins": 494,
+          "losses": 475,
           "pushes": 2,
-          "decided_win_rate_pct": 50.88,
-          "roi_minus_110_pct": -2.86,
-          "model_mae_points": 13.796
+          "decided_win_rate_pct": 50.98,
+          "roi_minus_110_pct": -2.67,
+          "model_mae_points": 13.779
         }
       }
     },
     "player_opp_v3": {
       "ats": {
         "0": {
-          "games_with_model": 1980,
-          "selections": 1972,
-          "wins": 1010,
-          "losses": 955,
+          "games_with_model": 1986,
+          "selections": 1978,
+          "wins": 1011,
+          "losses": 960,
           "pushes": 7,
-          "decided_win_rate_pct": 51.4,
-          "roi_minus_110_pct": -1.87,
-          "model_mae_points": 10.267
+          "decided_win_rate_pct": 51.29,
+          "roi_minus_110_pct": -2.07,
+          "model_mae_points": 10.268
         },
         "3.5": {
-          "games_with_model": 1980,
-          "selections": 984,
+          "games_with_model": 1986,
+          "selections": 986,
           "wins": 495,
-          "losses": 486,
+          "losses": 488,
           "pushes": 3,
-          "decided_win_rate_pct": 50.46,
-          "roi_minus_110_pct": -3.66,
-          "model_mae_points": 10.267
+          "decided_win_rate_pct": 50.36,
+          "roi_minus_110_pct": -3.85,
+          "model_mae_points": 10.268
         }
       },
       "total": {
         "0": {
-          "games_with_model": 1980,
-          "selections": 1979,
-          "wins": 1002,
-          "losses": 971,
+          "games_with_model": 1986,
+          "selections": 1985,
+          "wins": 1005,
+          "losses": 974,
           "pushes": 6,
-          "decided_win_rate_pct": 50.79,
+          "decided_win_rate_pct": 50.78,
           "roi_minus_110_pct": -3.04,
-          "model_mae_points": 13.693
+          "model_mae_points": 13.674
         },
         "3.5": {
-          "games_with_model": 1980,
-          "selections": 882,
-          "wins": 453,
-          "losses": 427,
+          "games_with_model": 1986,
+          "selections": 886,
+          "wins": 456,
+          "losses": 428,
           "pushes": 2,
-          "decided_win_rate_pct": 51.48,
-          "roi_minus_110_pct": -1.72,
-          "model_mae_points": 13.693
+          "decided_win_rate_pct": 51.58,
+          "roi_minus_110_pct": -1.52,
+          "model_mae_points": 13.674
         }
       }
     },
     "player_rot_v4": {
       "ats": {
         "0": {
-          "games_with_model": 1980,
-          "selections": 1972,
-          "wins": 1014,
-          "losses": 951,
+          "games_with_model": 1986,
+          "selections": 1978,
+          "wins": 1015,
+          "losses": 956,
           "pushes": 7,
-          "decided_win_rate_pct": 51.6,
-          "roi_minus_110_pct": -1.48,
-          "model_mae_points": 10.524
+          "decided_win_rate_pct": 51.5,
+          "roi_minus_110_pct": -1.68,
+          "model_mae_points": 10.523
         },
         "3.5": {
-          "games_with_model": 1980,
-          "selections": 1086,
+          "games_with_model": 1986,
+          "selections": 1088,
           "wins": 567,
-          "losses": 516,
+          "losses": 518,
           "pushes": 3,
-          "decided_win_rate_pct": 52.35,
-          "roi_minus_110_pct": -0.05,
-          "model_mae_points": 10.524
+          "decided_win_rate_pct": 52.26,
+          "roi_minus_110_pct": -0.23,
+          "model_mae_points": 10.523
         }
       },
       "total": {
         "0": {
-          "games_with_model": 1980,
-          "selections": 1979,
-          "wins": 1034,
-          "losses": 939,
+          "games_with_model": 1986,
+          "selections": 1985,
+          "wins": 1038,
+          "losses": 941,
           "pushes": 6,
-          "decided_win_rate_pct": 52.41,
-          "roi_minus_110_pct": 0.05,
-          "model_mae_points": 13.96
+          "decided_win_rate_pct": 52.45,
+          "roi_minus_110_pct": 0.13,
+          "model_mae_points": 13.941
         },
         "3.5": {
-          "games_with_model": 1980,
-          "selections": 1040,
-          "wins": 553,
-          "losses": 485,
+          "games_with_model": 1986,
+          "selections": 1043,
+          "wins": 555,
+          "losses": 486,
           "pushes": 2,
-          "decided_win_rate_pct": 53.28,
-          "roi_minus_110_pct": 1.7,
-          "model_mae_points": 13.96
+          "decided_win_rate_pct": 53.31,
+          "roi_minus_110_pct": 1.78,
+          "model_mae_points": 13.941
         }
       }
     },
     "player_all_v4": {
       "ats": {
         "0": {
-          "games_with_model": 1980,
-          "selections": 1972,
-          "wins": 1018,
-          "losses": 947,
+          "games_with_model": 1986,
+          "selections": 1978,
+          "wins": 1020,
+          "losses": 951,
           "pushes": 7,
-          "decided_win_rate_pct": 51.81,
-          "roi_minus_110_pct": -1.09,
+          "decided_win_rate_pct": 51.75,
+          "roi_minus_110_pct": -1.2,
           "model_mae_points": 10.153
         },
         "3.5": {
-          "games_with_model": 1980,
-          "selections": 950,
+          "games_with_model": 1986,
+          "selections": 953,
           "wins": 488,
-          "losses": 461,
+          "losses": 464,
           "pushes": 1,
-          "decided_win_rate_pct": 51.42,
-          "roi_minus_110_pct": -1.83,
+          "decided_win_rate_pct": 51.26,
+          "roi_minus_110_pct": -2.14,
           "model_mae_points": 10.153
         }
       },
       "total": {
         "0": {
-          "games_with_model": 1980,
-          "selections": 1979,
-          "wins": 1036,
-          "losses": 937,
+          "games_with_model": 1986,
+          "selections": 1985,
+          "wins": 1040,
+          "losses": 939,
           "pushes": 6,
-          "decided_win_rate_pct": 52.51,
-          "roi_minus_110_pct": 0.24,
-          "model_mae_points": 13.926
+          "decided_win_rate_pct": 52.55,
+          "roi_minus_110_pct": 0.33,
+          "model_mae_points": 13.905
         },
         "3.5": {
-          "games_with_model": 1980,
-          "selections": 984,
-          "wins": 529,
-          "losses": 454,
+          "games_with_model": 1986,
+          "selections": 987,
+          "wins": 531,
+          "losses": 455,
           "pushes": 1,
-          "decided_win_rate_pct": 53.81,
-          "roi_minus_110_pct": 2.73,
-          "model_mae_points": 13.926
+          "decided_win_rate_pct": 53.85,
+          "roi_minus_110_pct": 2.81,
+          "model_mae_points": 13.905
         }
       }
     }
   },
   "last_48_hours": {
-    "tracked_games": 76,
+    "tracked_games": 51,
     "models": {
       "baseline": {
         "ats": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 30,
-            "losses": 46,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 18,
+            "losses": 33,
             "pushes": 0,
-            "decided_win_rate_pct": 39.47,
-            "roi_minus_110_pct": -24.64,
-            "model_mae_points": 11.944
+            "decided_win_rate_pct": 35.29,
+            "roi_minus_110_pct": -32.62,
+            "model_mae_points": 12.564
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 53,
-            "wins": 18,
-            "losses": 35,
+            "games_with_model": 51,
+            "selections": 32,
+            "wins": 9,
+            "losses": 23,
             "pushes": 0,
-            "decided_win_rate_pct": 33.96,
-            "roi_minus_110_pct": -35.16,
-            "model_mae_points": 11.944
+            "decided_win_rate_pct": 28.12,
+            "roi_minus_110_pct": -46.31,
+            "model_mae_points": 12.564
           }
         },
         "total": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 34,
-            "losses": 42,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 25,
+            "losses": 26,
             "pushes": 0,
-            "decided_win_rate_pct": 44.74,
-            "roi_minus_110_pct": -14.59,
-            "model_mae_points": 13.719
+            "decided_win_rate_pct": 49.02,
+            "roi_minus_110_pct": -6.42,
+            "model_mae_points": 13.669
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 29,
-            "wins": 15,
-            "losses": 14,
+            "games_with_model": 51,
+            "selections": 23,
+            "wins": 11,
+            "losses": 12,
             "pushes": 0,
-            "decided_win_rate_pct": 51.72,
-            "roi_minus_110_pct": -1.25,
-            "model_mae_points": 13.719
+            "decided_win_rate_pct": 47.83,
+            "roi_minus_110_pct": -8.7,
+            "model_mae_points": 13.669
           }
         }
       },
       "player_v2": {
         "ats": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 29,
-            "losses": 47,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 14,
+            "losses": 37,
             "pushes": 0,
-            "decided_win_rate_pct": 38.16,
-            "roi_minus_110_pct": -27.15,
-            "model_mae_points": 10.325
+            "decided_win_rate_pct": 27.45,
+            "roi_minus_110_pct": -47.59,
+            "model_mae_points": 11.241
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 39,
-            "wins": 11,
-            "losses": 28,
+            "games_with_model": 51,
+            "selections": 22,
+            "wins": 2,
+            "losses": 20,
             "pushes": 0,
-            "decided_win_rate_pct": 28.21,
-            "roi_minus_110_pct": -46.15,
-            "model_mae_points": 10.325
+            "decided_win_rate_pct": 9.09,
+            "roi_minus_110_pct": -82.64,
+            "model_mae_points": 11.241
           }
         },
         "total": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 36,
-            "losses": 40,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 22,
+            "losses": 29,
             "pushes": 0,
-            "decided_win_rate_pct": 47.37,
-            "roi_minus_110_pct": -9.57,
-            "model_mae_points": 13.472
+            "decided_win_rate_pct": 43.14,
+            "roi_minus_110_pct": -17.65,
+            "model_mae_points": 13.493
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 25,
+            "games_with_model": 51,
+            "selections": 23,
             "wins": 10,
-            "losses": 15,
+            "losses": 13,
             "pushes": 0,
-            "decided_win_rate_pct": 40.0,
-            "roi_minus_110_pct": -23.64,
-            "model_mae_points": 13.472
+            "decided_win_rate_pct": 43.48,
+            "roi_minus_110_pct": -17.0,
+            "model_mae_points": 13.493
           }
         }
       },
       "player_opp_v3": {
         "ats": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 29,
-            "losses": 47,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 17,
+            "losses": 34,
             "pushes": 0,
-            "decided_win_rate_pct": 38.16,
-            "roi_minus_110_pct": -27.15,
-            "model_mae_points": 9.487
+            "decided_win_rate_pct": 33.33,
+            "roi_minus_110_pct": -36.36,
+            "model_mae_points": 10.396
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 26,
-            "wins": 7,
-            "losses": 19,
+            "games_with_model": 51,
+            "selections": 19,
+            "wins": 4,
+            "losses": 15,
             "pushes": 0,
-            "decided_win_rate_pct": 26.92,
-            "roi_minus_110_pct": -48.6,
-            "model_mae_points": 9.487
+            "decided_win_rate_pct": 21.05,
+            "roi_minus_110_pct": -59.81,
+            "model_mae_points": 10.396
           }
         },
         "total": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 38,
-            "losses": 38,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 22,
+            "losses": 29,
             "pushes": 0,
-            "decided_win_rate_pct": 50.0,
-            "roi_minus_110_pct": -4.55,
-            "model_mae_points": 13.357
+            "decided_win_rate_pct": 43.14,
+            "roi_minus_110_pct": -17.65,
+            "model_mae_points": 13.135
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 31,
-            "wins": 16,
-            "losses": 15,
+            "games_with_model": 51,
+            "selections": 23,
+            "wins": 13,
+            "losses": 10,
             "pushes": 0,
-            "decided_win_rate_pct": 51.61,
-            "roi_minus_110_pct": -1.47,
-            "model_mae_points": 13.357
+            "decided_win_rate_pct": 56.52,
+            "roi_minus_110_pct": 7.91,
+            "model_mae_points": 13.135
           }
         }
       },
       "player_rot_v4": {
         "ats": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 25,
-            "losses": 51,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 12,
+            "losses": 39,
             "pushes": 0,
-            "decided_win_rate_pct": 32.89,
-            "roi_minus_110_pct": -37.2,
-            "model_mae_points": 10.238
+            "decided_win_rate_pct": 23.53,
+            "roi_minus_110_pct": -55.08,
+            "model_mae_points": 11.16
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 36,
-            "wins": 10,
-            "losses": 26,
+            "games_with_model": 51,
+            "selections": 21,
+            "wins": 2,
+            "losses": 19,
             "pushes": 0,
-            "decided_win_rate_pct": 27.78,
-            "roi_minus_110_pct": -46.97,
-            "model_mae_points": 10.238
+            "decided_win_rate_pct": 9.52,
+            "roi_minus_110_pct": -81.82,
+            "model_mae_points": 11.16
           }
         },
         "total": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 33,
-            "losses": 43,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 22,
+            "losses": 29,
             "pushes": 0,
-            "decided_win_rate_pct": 43.42,
-            "roi_minus_110_pct": -17.11,
-            "model_mae_points": 13.833
+            "decided_win_rate_pct": 43.14,
+            "roi_minus_110_pct": -17.65,
+            "model_mae_points": 14.029
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 27,
-            "wins": 11,
+            "games_with_model": 51,
+            "selections": 22,
+            "wins": 6,
             "losses": 16,
             "pushes": 0,
-            "decided_win_rate_pct": 40.74,
-            "roi_minus_110_pct": -22.22,
-            "model_mae_points": 13.833
+            "decided_win_rate_pct": 27.27,
+            "roi_minus_110_pct": -47.93,
+            "model_mae_points": 14.029
           }
         }
       },
       "player_all_v4": {
         "ats": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 31,
-            "losses": 45,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 19,
+            "losses": 32,
             "pushes": 0,
-            "decided_win_rate_pct": 40.79,
-            "roi_minus_110_pct": -22.13,
-            "model_mae_points": 9.393
+            "decided_win_rate_pct": 37.25,
+            "roi_minus_110_pct": -28.88,
+            "model_mae_points": 10.422
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 28,
-            "wins": 10,
-            "losses": 18,
+            "games_with_model": 51,
+            "selections": 23,
+            "wins": 6,
+            "losses": 17,
             "pushes": 0,
-            "decided_win_rate_pct": 35.71,
-            "roi_minus_110_pct": -31.82,
-            "model_mae_points": 9.393
+            "decided_win_rate_pct": 26.09,
+            "roi_minus_110_pct": -50.2,
+            "model_mae_points": 10.422
           }
         },
         "total": {
           "0": {
-            "games_with_model": 76,
-            "selections": 76,
-            "wins": 32,
-            "losses": 44,
+            "games_with_model": 51,
+            "selections": 51,
+            "wins": 20,
+            "losses": 31,
             "pushes": 0,
-            "decided_win_rate_pct": 42.11,
-            "roi_minus_110_pct": -19.62,
-            "model_mae_points": 13.733
+            "decided_win_rate_pct": 39.22,
+            "roi_minus_110_pct": -25.13,
+            "model_mae_points": 13.693
           },
           "3.5": {
-            "games_with_model": 76,
-            "selections": 29,
-            "wins": 13,
-            "losses": 16,
+            "games_with_model": 51,
+            "selections": 20,
+            "wins": 9,
+            "losses": 11,
             "pushes": 0,
-            "decided_win_rate_pct": 44.83,
-            "roi_minus_110_pct": -14.42,
-            "model_mae_points": 13.733
+            "decided_win_rate_pct": 45.0,
+            "roi_minus_110_pct": -14.09,
+            "model_mae_points": 13.693
           }
         }
       }
     }
   },
   "last_7_days": {
-    "tracked_games": 154,
+    "tracked_games": 160,
     "models": {
       "baseline": {
         "ats": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 70,
-            "losses": 84,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 73,
+            "losses": 87,
             "pushes": 0,
-            "decided_win_rate_pct": 45.45,
-            "roi_minus_110_pct": -13.22,
-            "model_mae_points": 12.051
+            "decided_win_rate_pct": 45.62,
+            "roi_minus_110_pct": -12.9,
+            "model_mae_points": 11.919
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 110,
-            "wins": 46,
-            "losses": 64,
+            "games_with_model": 160,
+            "selections": 113,
+            "wins": 47,
+            "losses": 66,
             "pushes": 0,
-            "decided_win_rate_pct": 41.82,
-            "roi_minus_110_pct": -20.17,
-            "model_mae_points": 12.051
+            "decided_win_rate_pct": 41.59,
+            "roi_minus_110_pct": -20.6,
+            "model_mae_points": 11.919
           }
         },
         "total": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 72,
-            "losses": 82,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 76,
+            "losses": 84,
             "pushes": 0,
-            "decided_win_rate_pct": 46.75,
-            "roi_minus_110_pct": -10.74,
-            "model_mae_points": 13.28
+            "decided_win_rate_pct": 47.5,
+            "roi_minus_110_pct": -9.32,
+            "model_mae_points": 13.046
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 57,
-            "wins": 29,
+            "games_with_model": 160,
+            "selections": 59,
+            "wins": 31,
             "losses": 28,
             "pushes": 0,
-            "decided_win_rate_pct": 50.88,
-            "roi_minus_110_pct": -2.87,
-            "model_mae_points": 13.28
+            "decided_win_rate_pct": 52.54,
+            "roi_minus_110_pct": 0.31,
+            "model_mae_points": 13.046
           }
         }
       },
       "player_v2": {
         "ats": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 68,
-            "losses": 86,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 69,
+            "losses": 91,
             "pushes": 0,
-            "decided_win_rate_pct": 44.16,
-            "roi_minus_110_pct": -15.7,
-            "model_mae_points": 10.861
+            "decided_win_rate_pct": 43.12,
+            "roi_minus_110_pct": -17.67,
+            "model_mae_points": 10.838
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 87,
+            "games_with_model": 160,
+            "selections": 89,
             "wins": 31,
-            "losses": 56,
+            "losses": 58,
             "pushes": 0,
-            "decided_win_rate_pct": 35.63,
-            "roi_minus_110_pct": -31.97,
-            "model_mae_points": 10.861
+            "decided_win_rate_pct": 34.83,
+            "roi_minus_110_pct": -33.5,
+            "model_mae_points": 10.838
           }
         },
         "total": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 77,
-            "losses": 77,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 80,
+            "losses": 80,
             "pushes": 0,
             "decided_win_rate_pct": 50.0,
             "roi_minus_110_pct": -4.55,
-            "model_mae_points": 13.029
+            "model_mae_points": 12.837
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 55,
-            "wins": 26,
-            "losses": 29,
+            "games_with_model": 160,
+            "selections": 59,
+            "wins": 29,
+            "losses": 30,
             "pushes": 0,
-            "decided_win_rate_pct": 47.27,
-            "roi_minus_110_pct": -9.75,
-            "model_mae_points": 13.029
+            "decided_win_rate_pct": 49.15,
+            "roi_minus_110_pct": -6.16,
+            "model_mae_points": 12.837
           }
         }
       },
       "player_opp_v3": {
         "ats": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 64,
-            "losses": 90,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 65,
+            "losses": 95,
             "pushes": 0,
-            "decided_win_rate_pct": 41.56,
-            "roi_minus_110_pct": -20.66,
-            "model_mae_points": 9.97
+            "decided_win_rate_pct": 40.62,
+            "roi_minus_110_pct": -22.44,
+            "model_mae_points": 9.991
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 60,
+            "games_with_model": 160,
+            "selections": 62,
             "wins": 21,
-            "losses": 39,
+            "losses": 41,
             "pushes": 0,
-            "decided_win_rate_pct": 35.0,
-            "roi_minus_110_pct": -33.18,
-            "model_mae_points": 9.97
+            "decided_win_rate_pct": 33.87,
+            "roi_minus_110_pct": -35.34,
+            "model_mae_points": 9.991
           }
         },
         "total": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 80,
-            "losses": 74,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 83,
+            "losses": 77,
             "pushes": 0,
-            "decided_win_rate_pct": 51.95,
-            "roi_minus_110_pct": -0.83,
-            "model_mae_points": 13.036
+            "decided_win_rate_pct": 51.88,
+            "roi_minus_110_pct": -0.97,
+            "model_mae_points": 12.827
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 52,
-            "wins": 27,
-            "losses": 25,
+            "games_with_model": 160,
+            "selections": 56,
+            "wins": 30,
+            "losses": 26,
             "pushes": 0,
-            "decided_win_rate_pct": 51.92,
-            "roi_minus_110_pct": -0.87,
-            "model_mae_points": 13.036
+            "decided_win_rate_pct": 53.57,
+            "roi_minus_110_pct": 2.27,
+            "model_mae_points": 12.827
           }
         }
       },
       "player_rot_v4": {
         "ats": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 63,
-            "losses": 91,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 64,
+            "losses": 96,
             "pushes": 0,
-            "decided_win_rate_pct": 40.91,
-            "roi_minus_110_pct": -21.9,
-            "model_mae_points": 10.732
+            "decided_win_rate_pct": 40.0,
+            "roi_minus_110_pct": -23.64,
+            "model_mae_points": 10.71
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 79,
+            "games_with_model": 160,
+            "selections": 81,
             "wins": 30,
-            "losses": 49,
+            "losses": 51,
             "pushes": 0,
-            "decided_win_rate_pct": 37.97,
-            "roi_minus_110_pct": -27.5,
-            "model_mae_points": 10.732
+            "decided_win_rate_pct": 37.04,
+            "roi_minus_110_pct": -29.29,
+            "model_mae_points": 10.71
           }
         },
         "total": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 74,
-            "losses": 80,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 78,
+            "losses": 82,
             "pushes": 0,
-            "decided_win_rate_pct": 48.05,
-            "roi_minus_110_pct": -8.26,
-            "model_mae_points": 13.284
+            "decided_win_rate_pct": 48.75,
+            "roi_minus_110_pct": -6.93,
+            "model_mae_points": 13.063
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 58,
-            "wins": 27,
-            "losses": 31,
+            "games_with_model": 160,
+            "selections": 61,
+            "wins": 29,
+            "losses": 32,
             "pushes": 0,
-            "decided_win_rate_pct": 46.55,
-            "roi_minus_110_pct": -11.13,
-            "model_mae_points": 13.284
+            "decided_win_rate_pct": 47.54,
+            "roi_minus_110_pct": -9.24,
+            "model_mae_points": 13.063
           }
         }
       },
       "player_all_v4": {
         "ats": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 68,
-            "losses": 86,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 70,
+            "losses": 90,
             "pushes": 0,
-            "decided_win_rate_pct": 44.16,
-            "roi_minus_110_pct": -15.7,
-            "model_mae_points": 9.788
+            "decided_win_rate_pct": 43.75,
+            "roi_minus_110_pct": -16.48,
+            "model_mae_points": 9.806
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 58,
+            "games_with_model": 160,
+            "selections": 61,
             "wins": 23,
-            "losses": 35,
+            "losses": 38,
             "pushes": 0,
-            "decided_win_rate_pct": 39.66,
-            "roi_minus_110_pct": -24.29,
-            "model_mae_points": 9.788
+            "decided_win_rate_pct": 37.7,
+            "roi_minus_110_pct": -28.02,
+            "model_mae_points": 9.806
           }
         },
         "total": {
           "0": {
-            "games_with_model": 154,
-            "selections": 154,
-            "wins": 69,
-            "losses": 85,
+            "games_with_model": 160,
+            "selections": 160,
+            "wins": 73,
+            "losses": 87,
             "pushes": 0,
-            "decided_win_rate_pct": 44.81,
-            "roi_minus_110_pct": -14.46,
-            "model_mae_points": 13.314
+            "decided_win_rate_pct": 45.62,
+            "roi_minus_110_pct": -12.9,
+            "model_mae_points": 13.071
           },
           "3.5": {
-            "games_with_model": 154,
-            "selections": 54,
-            "wins": 25,
-            "losses": 29,
+            "games_with_model": 160,
+            "selections": 57,
+            "wins": 27,
+            "losses": 30,
             "pushes": 0,
-            "decided_win_rate_pct": 46.3,
-            "roi_minus_110_pct": -11.62,
-            "model_mae_points": 13.314
+            "decided_win_rate_pct": 47.37,
+            "roi_minus_110_pct": -9.57,
+            "model_mae_points": 13.071
           }
         }
       }
@@ -12756,235 +12756,235 @@
     },
     {
       "date_central": "2027-01-01",
-      "completed_tracked_games": 4,
+      "completed_tracked_games": 10,
       "models": {
         "baseline": {
           "ats": {
             "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 2,
-              "losses": 2,
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 5,
+              "losses": 5,
               "pushes": 0,
               "decided_win_rate_pct": 50.0,
               "roi_minus_110_pct": -4.55,
-              "model_mae_points": 10.042
+              "model_mae_points": 9.132
             },
             "3.5": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 2,
-              "losses": 2,
+              "games_with_model": 10,
+              "selections": 7,
+              "wins": 3,
+              "losses": 4,
               "pushes": 0,
-              "decided_win_rate_pct": 50.0,
-              "roi_minus_110_pct": -4.55,
-              "model_mae_points": 10.042
+              "decided_win_rate_pct": 42.86,
+              "roi_minus_110_pct": -18.18,
+              "model_mae_points": 9.132
             }
           },
           "total": {
             "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 2,
-              "losses": 2,
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 6,
+              "losses": 4,
               "pushes": 0,
-              "decided_win_rate_pct": 50.0,
-              "roi_minus_110_pct": -4.55,
-              "model_mae_points": 7.112
+              "decided_win_rate_pct": 60.0,
+              "roi_minus_110_pct": 14.55,
+              "model_mae_points": 7.072
             },
             "3.5": {
-              "games_with_model": 4,
-              "selections": 1,
-              "wins": 0,
+              "games_with_model": 10,
+              "selections": 3,
+              "wins": 2,
               "losses": 1,
               "pushes": 0,
-              "decided_win_rate_pct": 0.0,
-              "roi_minus_110_pct": -100.0,
-              "model_mae_points": 7.112
+              "decided_win_rate_pct": 66.67,
+              "roi_minus_110_pct": 27.27,
+              "model_mae_points": 7.072
             }
           }
         },
         "player_v2": {
           "ats": {
             "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 2,
-              "losses": 2,
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 3,
+              "losses": 7,
               "pushes": 0,
-              "decided_win_rate_pct": 50.0,
-              "roi_minus_110_pct": -4.55,
-              "model_mae_points": 10.087
+              "decided_win_rate_pct": 30.0,
+              "roi_minus_110_pct": -42.73,
+              "model_mae_points": 10.18
             },
             "3.5": {
-              "games_with_model": 4,
-              "selections": 1,
+              "games_with_model": 10,
+              "selections": 3,
               "wins": 0,
-              "losses": 1,
+              "losses": 3,
               "pushes": 0,
               "decided_win_rate_pct": 0.0,
               "roi_minus_110_pct": -100.0,
-              "model_mae_points": 10.087
+              "model_mae_points": 10.18
             }
           },
           "total": {
             "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 0,
-              "losses": 4,
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 3,
+              "losses": 7,
               "pushes": 0,
-              "decided_win_rate_pct": 0.0,
-              "roi_minus_110_pct": -100.0,
-              "model_mae_points": 8.833
+              "decided_win_rate_pct": 30.0,
+              "roi_minus_110_pct": -42.73,
+              "model_mae_points": 8.286
             },
             "3.5": {
-              "games_with_model": 4,
-              "selections": 0,
-              "wins": 0,
-              "losses": 0,
+              "games_with_model": 10,
+              "selections": 4,
+              "wins": 3,
+              "losses": 1,
               "pushes": 0,
-              "decided_win_rate_pct": null,
-              "roi_minus_110_pct": null,
-              "model_mae_points": 8.833
+              "decided_win_rate_pct": 75.0,
+              "roi_minus_110_pct": 43.18,
+              "model_mae_points": 8.286
             }
           }
         },
         "player_opp_v3": {
           "ats": {
             "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 2,
-              "losses": 2,
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 3,
+              "losses": 7,
               "pushes": 0,
-              "decided_win_rate_pct": 50.0,
-              "roi_minus_110_pct": -4.55,
-              "model_mae_points": 7.441
+              "decided_win_rate_pct": 30.0,
+              "roi_minus_110_pct": -42.73,
+              "model_mae_points": 9.29
             },
             "3.5": {
-              "games_with_model": 4,
-              "selections": 0,
-              "wins": 0,
-              "losses": 0,
-              "pushes": 0,
-              "decided_win_rate_pct": null,
-              "roi_minus_110_pct": null,
-              "model_mae_points": 7.441
-            }
-          },
-          "total": {
-            "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 1,
-              "losses": 3,
-              "pushes": 0,
-              "decided_win_rate_pct": 25.0,
-              "roi_minus_110_pct": -52.27,
-              "model_mae_points": 8.184
-            },
-            "3.5": {
-              "games_with_model": 4,
-              "selections": 1,
-              "wins": 0,
-              "losses": 1,
-              "pushes": 0,
-              "decided_win_rate_pct": 0.0,
-              "roi_minus_110_pct": -100.0,
-              "model_mae_points": 8.184
-            }
-          }
-        },
-        "player_rot_v4": {
-          "ats": {
-            "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 0,
-              "losses": 4,
-              "pushes": 0,
-              "decided_win_rate_pct": 0.0,
-              "roi_minus_110_pct": -100.0,
-              "model_mae_points": 9.867
-            },
-            "3.5": {
-              "games_with_model": 4,
-              "selections": 1,
-              "wins": 0,
-              "losses": 1,
-              "pushes": 0,
-              "decided_win_rate_pct": 0.0,
-              "roi_minus_110_pct": -100.0,
-              "model_mae_points": 9.867
-            }
-          },
-          "total": {
-            "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 1,
-              "losses": 3,
-              "pushes": 0,
-              "decided_win_rate_pct": 25.0,
-              "roi_minus_110_pct": -52.27,
-              "model_mae_points": 9.271
-            },
-            "3.5": {
-              "games_with_model": 4,
+              "games_with_model": 10,
               "selections": 2,
               "wins": 0,
               "losses": 2,
               "pushes": 0,
               "decided_win_rate_pct": 0.0,
               "roi_minus_110_pct": -100.0,
-              "model_mae_points": 9.271
+              "model_mae_points": 9.29
+            }
+          },
+          "total": {
+            "0": {
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 4,
+              "losses": 6,
+              "pushes": 0,
+              "decided_win_rate_pct": 40.0,
+              "roi_minus_110_pct": -23.64,
+              "model_mae_points": 7.752
+            },
+            "3.5": {
+              "games_with_model": 10,
+              "selections": 5,
+              "wins": 3,
+              "losses": 2,
+              "pushes": 0,
+              "decided_win_rate_pct": 60.0,
+              "roi_minus_110_pct": 14.55,
+              "model_mae_points": 7.752
+            }
+          }
+        },
+        "player_rot_v4": {
+          "ats": {
+            "0": {
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 1,
+              "losses": 9,
+              "pushes": 0,
+              "decided_win_rate_pct": 10.0,
+              "roi_minus_110_pct": -80.91,
+              "model_mae_points": 10.023
+            },
+            "3.5": {
+              "games_with_model": 10,
+              "selections": 3,
+              "wins": 0,
+              "losses": 3,
+              "pushes": 0,
+              "decided_win_rate_pct": 0.0,
+              "roi_minus_110_pct": -100.0,
+              "model_mae_points": 10.023
+            }
+          },
+          "total": {
+            "0": {
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 5,
+              "losses": 5,
+              "pushes": 0,
+              "decided_win_rate_pct": 50.0,
+              "roi_minus_110_pct": -4.55,
+              "model_mae_points": 8.138
+            },
+            "3.5": {
+              "games_with_model": 10,
+              "selections": 5,
+              "wins": 2,
+              "losses": 3,
+              "pushes": 0,
+              "decided_win_rate_pct": 40.0,
+              "roi_minus_110_pct": -23.64,
+              "model_mae_points": 8.138
             }
           }
         },
         "player_all_v4": {
           "ats": {
             "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 4,
-              "losses": 0,
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 6,
+              "losses": 4,
               "pushes": 0,
-              "decided_win_rate_pct": 100.0,
-              "roi_minus_110_pct": 90.91,
-              "model_mae_points": 7.3
+              "decided_win_rate_pct": 60.0,
+              "roi_minus_110_pct": 14.55,
+              "model_mae_points": 9.083
             },
             "3.5": {
-              "games_with_model": 4,
-              "selections": 0,
+              "games_with_model": 10,
+              "selections": 3,
               "wins": 0,
-              "losses": 0,
+              "losses": 3,
               "pushes": 0,
-              "decided_win_rate_pct": null,
-              "roi_minus_110_pct": null,
-              "model_mae_points": 7.3
+              "decided_win_rate_pct": 0.0,
+              "roi_minus_110_pct": -100.0,
+              "model_mae_points": 9.083
             }
           },
           "total": {
             "0": {
-              "games_with_model": 4,
-              "selections": 4,
-              "wins": 1,
-              "losses": 3,
+              "games_with_model": 10,
+              "selections": 10,
+              "wins": 5,
+              "losses": 5,
               "pushes": 0,
-              "decided_win_rate_pct": 25.0,
-              "roi_minus_110_pct": -52.27,
-              "model_mae_points": 8.794
+              "decided_win_rate_pct": 50.0,
+              "roi_minus_110_pct": -4.55,
+              "model_mae_points": 7.616
             },
             "3.5": {
-              "games_with_model": 4,
-              "selections": 1,
-              "wins": 0,
-              "losses": 1,
+              "games_with_model": 10,
+              "selections": 4,
+              "wins": 2,
+              "losses": 2,
               "pushes": 0,
-              "decided_win_rate_pct": 0.0,
-              "roi_minus_110_pct": -100.0,
-              "model_mae_points": 8.794
+              "decided_win_rate_pct": 50.0,
+              "roi_minus_110_pct": -4.55,
+              "model_mae_points": 7.616
             }
           }
         }
@@ -12994,34 +12994,352 @@
   "paired_model_accuracy_vs_baseline": [
     {
       "model": "player_v2",
-      "paired_games": 2023,
-      "ats_mae_improvement_vs_baseline": 1.362,
-      "total_mae_improvement_vs_baseline": 0.13,
+      "paired_games": 2029,
+      "ats_mae_improvement_vs_baseline": 1.353,
+      "total_mae_improvement_vs_baseline": 0.127,
       "note": "Positive = lower player-model forecast error on identical frozen games."
     },
     {
       "model": "player_opp_v3",
-      "paired_games": 1980,
-      "ats_mae_improvement_vs_baseline": 1.674,
-      "total_mae_improvement_vs_baseline": 0.205,
+      "paired_games": 1986,
+      "ats_mae_improvement_vs_baseline": 1.663,
+      "total_mae_improvement_vs_baseline": 0.203,
       "note": "Positive = lower player-model forecast error on identical frozen games."
     },
     {
       "model": "player_rot_v4",
-      "paired_games": 1980,
-      "ats_mae_improvement_vs_baseline": 1.417,
-      "total_mae_improvement_vs_baseline": -0.063,
+      "paired_games": 1986,
+      "ats_mae_improvement_vs_baseline": 1.407,
+      "total_mae_improvement_vs_baseline": -0.064,
       "note": "Positive = lower player-model forecast error on identical frozen games."
     },
     {
       "model": "player_all_v4",
-      "paired_games": 1980,
-      "ats_mae_improvement_vs_baseline": 1.788,
-      "total_mae_improvement_vs_baseline": -0.029,
+      "paired_games": 1986,
+      "ats_mae_improvement_vs_baseline": 1.777,
+      "total_mae_improvement_vs_baseline": -0.028,
       "note": "Positive = lower player-model forecast error on identical frozen games."
     }
   ],
   "most_recent_60_games": [
+    {
+      "game_id": "376296",
+      "tip_utc": "2027-01-02T00:00:00Z",
+      "date_central": "2027-01-01",
+      "game": "Fairfield @ Rider",
+      "final_score": "87.0-67.0",
+      "frozen_utc": "2027-01-01T02:41:10.449198Z",
+      "book": "DraftKings",
+      "frozen_home_spread": 9.5,
+      "frozen_total": 140.5,
+      "models": {
+        "baseline": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": 5.485,
+          "total_edge": -1.061,
+          "margin_mae": 15.985,
+          "total_mae": 14.561
+        },
+        "player_v2": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": 0.978,
+          "total_edge": -4.912,
+          "margin_mae": 11.478,
+          "total_mae": 18.412
+        },
+        "player_opp_v3": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": 2.687,
+          "total_edge": -3.765,
+          "margin_mae": 13.187,
+          "total_mae": 17.265
+        },
+        "player_rot_v4": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": 0.522,
+          "total_edge": -4.669,
+          "margin_mae": 11.022,
+          "total_mae": 18.169
+        },
+        "player_all_v4": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": 2.344,
+          "total_edge": -3.523,
+          "margin_mae": 12.844,
+          "total_mae": 17.023
+        }
+      }
+    },
+    {
+      "game_id": "espn-401924031",
+      "tip_utc": "2027-01-01T22:00:00Z",
+      "date_central": "2027-01-01",
+      "game": "Charleston Southern @ Longwood",
+      "final_score": "75.0-71.0",
+      "frozen_utc": "2027-01-01T20:50:48.282941Z",
+      "book": "DraftKings",
+      "frozen_home_spread": -4.5,
+      "frozen_total": 162.5,
+      "models": {
+        "baseline": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": 4.154,
+          "total_edge": -2.217,
+          "margin_mae": 12.654,
+          "total_mae": 14.283
+        },
+        "player_v2": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": 4.696,
+          "total_edge": -4.933,
+          "margin_mae": 13.196,
+          "total_mae": 11.567
+        },
+        "player_opp_v3": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": 3.105,
+          "total_edge": -5.422,
+          "margin_mae": 11.605,
+          "total_mae": 11.078
+        },
+        "player_rot_v4": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": 5.582,
+          "total_edge": -2.365,
+          "margin_mae": 14.082,
+          "total_mae": 14.135
+        },
+        "player_all_v4": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": 4.332,
+          "total_edge": -2.991,
+          "margin_mae": 12.832,
+          "total_mae": 13.509
+        }
+      }
+    },
+    {
+      "game_id": "espn-401922527",
+      "tip_utc": "2027-01-01T22:00:00Z",
+      "date_central": "2027-01-01",
+      "game": "UIC @ Belmont",
+      "final_score": "66.0-78.0",
+      "frozen_utc": "2027-01-01T02:41:10.449198Z",
+      "book": "DraftKings",
+      "frozen_home_spread": 1.5,
+      "frozen_total": 136.5,
+      "models": {
+        "baseline": {
+          "ats": "W",
+          "total": "W",
+          "ats_edge": 2.114,
+          "total_edge": 1.378,
+          "margin_mae": 11.386,
+          "total_mae": 6.122
+        },
+        "player_v2": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": -1.189,
+          "total_edge": -0.979,
+          "margin_mae": 14.689,
+          "total_mae": 8.479
+        },
+        "player_opp_v3": {
+          "ats": "W",
+          "total": "L",
+          "ats_edge": 1.641,
+          "total_edge": -2.019,
+          "margin_mae": 11.859,
+          "total_mae": 9.519
+        },
+        "player_rot_v4": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": -1.007,
+          "total_edge": -0.51,
+          "margin_mae": 14.507,
+          "total_mae": 8.01
+        },
+        "player_all_v4": {
+          "ats": "W",
+          "total": "L",
+          "ats_edge": 2.413,
+          "total_edge": -1.24,
+          "margin_mae": 11.087,
+          "total_mae": 8.74
+        }
+      }
+    },
+    {
+      "game_id": "espn-401924033",
+      "tip_utc": "2027-01-01T21:00:00Z",
+      "date_central": "2027-01-01",
+      "game": "Presbyterian @ Radford",
+      "final_score": "69.0-77.0",
+      "frozen_utc": "2027-01-01T20:50:48.282941Z",
+      "book": "DraftKings",
+      "frozen_home_spread": -1.5,
+      "frozen_total": 139.5,
+      "models": {
+        "baseline": {
+          "ats": "W",
+          "total": "W",
+          "ats_edge": 4.645,
+          "total_edge": 10.441,
+          "margin_mae": 1.855,
+          "total_mae": 3.941
+        },
+        "player_v2": {
+          "ats": "W",
+          "total": "W",
+          "ats_edge": 0.967,
+          "total_edge": 7.506,
+          "margin_mae": 5.533,
+          "total_mae": 1.006
+        },
+        "player_opp_v3": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": -0.608,
+          "total_edge": 5.868,
+          "margin_mae": 7.108,
+          "total_mae": 0.632
+        },
+        "player_rot_v4": {
+          "ats": "W",
+          "total": "W",
+          "ats_edge": 1.452,
+          "total_edge": 7.612,
+          "margin_mae": 5.048,
+          "total_mae": 1.112
+        },
+        "player_all_v4": {
+          "ats": "W",
+          "total": "W",
+          "ats_edge": 0.116,
+          "total_edge": 6.24,
+          "margin_mae": 6.384,
+          "total_mae": 0.26
+        }
+      }
+    },
+    {
+      "game_id": "espn-401922526",
+      "tip_utc": "2027-01-01T21:00:00Z",
+      "date_central": "2027-01-01",
+      "game": "Drake @ Murray State",
+      "final_score": "67.0-88.0",
+      "frozen_utc": "2027-01-01T02:41:10.449198Z",
+      "book": "DraftKings",
+      "frozen_home_spread": -16.5,
+      "frozen_total": 153.5,
+      "models": {
+        "baseline": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": -1.282,
+          "total_edge": -1.005,
+          "margin_mae": 5.782,
+          "total_mae": 2.505
+        },
+        "player_v2": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": -5.149,
+          "total_edge": -2.27,
+          "margin_mae": 9.649,
+          "total_mae": 3.77
+        },
+        "player_opp_v3": {
+          "ats": "L",
+          "total": "L",
+          "ats_edge": -6.712,
+          "total_edge": -3.277,
+          "margin_mae": 11.212,
+          "total_mae": 4.777
+        },
+        "player_rot_v4": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": -4.2,
+          "total_edge": 1.054,
+          "margin_mae": 8.7,
+          "total_mae": 0.446
+        },
+        "player_all_v4": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": -5.305,
+          "total_edge": 0.159,
+          "margin_mae": 9.805,
+          "total_mae": 1.341
+        }
+      }
+    },
+    {
+      "game_id": "376295",
+      "tip_utc": "2027-01-01T20:00:00Z",
+      "date_central": "2027-01-01",
+      "game": "Iona @ Siena",
+      "final_score": "71.0-84.0",
+      "frozen_utc": "2026-12-31T20:31:27.147206Z",
+      "book": "DraftKings",
+      "frozen_home_spread": -8.5,
+      "frozen_total": 162.5,
+      "models": {
+        "baseline": {
+          "ats": "W",
+          "total": "W",
+          "ats_edge": 1.015,
+          "total_edge": -8.357,
+          "margin_mae": 3.485,
+          "total_mae": 0.857
+        },
+        "player_v2": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": -2.413,
+          "total_edge": -11.798,
+          "margin_mae": 6.913,
+          "total_mae": 4.298
+        },
+        "player_opp_v3": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": -3.667,
+          "total_edge": -9.013,
+          "margin_mae": 8.167,
+          "total_mae": 1.513
+        },
+        "player_rot_v4": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": -2.909,
+          "total_edge": -9.927,
+          "margin_mae": 7.409,
+          "total_mae": 2.427
+        },
+        "player_all_v4": {
+          "ats": "L",
+          "total": "W",
+          "ats_edge": -4.176,
+          "total_edge": -7.393,
+          "margin_mae": 8.676,
+          "total_mae": 0.107
+        }
+      }
+    },
     {
       "game_id": "376294",
       "tip_utc": "2027-01-01T19:00:00Z",
@@ -15881,324 +16199,6 @@
           "total_edge": -5.969,
           "margin_mae": 2.046,
           "total_mae": 13.531
-        }
-      }
-    },
-    {
-      "game_id": "376242",
-      "tip_utc": "2026-12-31T01:00:00Z",
-      "date_central": "2026-12-30",
-      "game": "Stetson @ Little Rock",
-      "final_score": "88.0-90.0",
-      "frozen_utc": "2026-12-30T02:39:51.121724Z",
-      "book": "Draft Kings",
-      "frozen_home_spread": -6.5,
-      "frozen_total": 157.5,
-      "models": {
-        "baseline": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": -0.489,
-          "total_edge": -0.714,
-          "margin_mae": 4.011,
-          "total_mae": 21.214
-        },
-        "player_v2": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": -0.876,
-          "total_edge": -2.696,
-          "margin_mae": 3.624,
-          "total_mae": 23.196
-        },
-        "player_opp_v3": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": -3.392,
-          "total_edge": -3.731,
-          "margin_mae": 1.108,
-          "total_mae": 24.231
-        },
-        "player_rot_v4": {
-          "ats": "L",
-          "total": "L",
-          "ats_edge": 0.864,
-          "total_edge": -2.852,
-          "margin_mae": 5.364,
-          "total_mae": 23.352
-        },
-        "player_all_v4": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": -1.784,
-          "total_edge": -3.855,
-          "margin_mae": 2.716,
-          "total_mae": 24.355
-        }
-      }
-    },
-    {
-      "game_id": "espn-401927748",
-      "tip_utc": "2026-12-31T00:30:00Z",
-      "date_central": "2026-12-30",
-      "game": "Tulane @ UAB",
-      "final_score": "81.0-80.0",
-      "frozen_utc": "2026-12-30T02:39:51.121724Z",
-      "book": "Draft Kings",
-      "frozen_home_spread": -4.5,
-      "frozen_total": 151.5,
-      "models": {
-        "baseline": {
-          "ats": "L",
-          "total": "L",
-          "ats_edge": 5.451,
-          "total_edge": -0.237,
-          "margin_mae": 10.951,
-          "total_mae": 9.737
-        },
-        "player_v2": {
-          "ats": "L",
-          "total": "L",
-          "ats_edge": 1.243,
-          "total_edge": -1.27,
-          "margin_mae": 6.743,
-          "total_mae": 10.77
-        },
-        "player_opp_v3": {
-          "ats": "L",
-          "total": "L",
-          "ats_edge": 1.739,
-          "total_edge": -0.892,
-          "margin_mae": 7.239,
-          "total_mae": 10.392
-        },
-        "player_rot_v4": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": -0.526,
-          "total_edge": -2.564,
-          "margin_mae": 4.974,
-          "total_mae": 12.064
-        },
-        "player_all_v4": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": -0.058,
-          "total_edge": -2.456,
-          "margin_mae": 5.442,
-          "total_mae": 11.956
-        }
-      }
-    },
-    {
-      "game_id": "376258",
-      "tip_utc": "2026-12-31T00:30:00Z",
-      "date_central": "2026-12-30",
-      "game": "Duke @ Georgia Tech",
-      "final_score": "80.0-60.0",
-      "frozen_utc": "2026-12-30T02:39:51.121724Z",
-      "book": "Draft Kings",
-      "frozen_home_spread": 19.5,
-      "frozen_total": 154.5,
-      "models": {
-        "baseline": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": 19.41,
-          "total_edge": -0.32,
-          "margin_mae": 19.91,
-          "total_mae": 14.18
-        },
-        "player_v2": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": 11.208,
-          "total_edge": -2.073,
-          "margin_mae": 11.708,
-          "total_mae": 12.427
-        },
-        "player_opp_v3": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": 5.091,
-          "total_edge": -3.57,
-          "margin_mae": 5.591,
-          "total_mae": 10.93
-        },
-        "player_rot_v4": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": 10.827,
-          "total_edge": -4.74,
-          "margin_mae": 11.327,
-          "total_mae": 9.76
-        },
-        "player_all_v4": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": 4.894,
-          "total_edge": -6.239,
-          "margin_mae": 5.394,
-          "total_mae": 8.261
-        }
-      }
-    },
-    {
-      "game_id": "espn-401927339",
-      "tip_utc": "2026-12-31T00:00:00Z",
-      "date_central": "2026-12-30",
-      "game": "Saint Louis @ Fordham",
-      "final_score": "82.0-91.0",
-      "frozen_utc": "2026-12-30T02:39:51.121724Z",
-      "book": "Draft Kings",
-      "frozen_home_spread": 5.5,
-      "frozen_total": 155.5,
-      "models": {
-        "baseline": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": 10.806,
-          "total_edge": -3.068,
-          "margin_mae": 3.694,
-          "total_mae": 20.568
-        },
-        "player_v2": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": 10.834,
-          "total_edge": -5.261,
-          "margin_mae": 3.666,
-          "total_mae": 22.761
-        },
-        "player_opp_v3": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": 7.328,
-          "total_edge": -6.348,
-          "margin_mae": 7.172,
-          "total_mae": 23.848
-        },
-        "player_rot_v4": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": 12.361,
-          "total_edge": -2.667,
-          "margin_mae": 2.139,
-          "total_mae": 20.167
-        },
-        "player_all_v4": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": 8.897,
-          "total_edge": -3.972,
-          "margin_mae": 5.603,
-          "total_mae": 21.472
-        }
-      }
-    },
-    {
-      "game_id": "espn-401927338",
-      "tip_utc": "2026-12-31T00:00:00Z",
-      "date_central": "2026-12-30",
-      "game": "Richmond @ George Mason",
-      "final_score": "74.0-87.0",
-      "frozen_utc": "2026-12-30T02:39:51.121724Z",
-      "book": "Draft Kings",
-      "frozen_home_spread": -8.5,
-      "frozen_total": 144.5,
-      "models": {
-        "baseline": {
-          "ats": "W",
-          "total": "W",
-          "ats_edge": 7.664,
-          "total_edge": 1.951,
-          "margin_mae": 3.164,
-          "total_mae": 14.549
-        },
-        "player_v2": {
-          "ats": "W",
-          "total": "W",
-          "ats_edge": 5.668,
-          "total_edge": 3.414,
-          "margin_mae": 1.168,
-          "total_mae": 13.086
-        },
-        "player_opp_v3": {
-          "ats": "W",
-          "total": "W",
-          "ats_edge": 1.97,
-          "total_edge": 2.474,
-          "margin_mae": 2.53,
-          "total_mae": 14.026
-        },
-        "player_rot_v4": {
-          "ats": "W",
-          "total": "W",
-          "ats_edge": 4.666,
-          "total_edge": 4.357,
-          "margin_mae": 0.166,
-          "total_mae": 12.143
-        },
-        "player_all_v4": {
-          "ats": "W",
-          "total": "W",
-          "ats_edge": 0.958,
-          "total_edge": 3.311,
-          "margin_mae": 3.542,
-          "total_mae": 13.189
-        }
-      }
-    },
-    {
-      "game_id": "espn-401927337",
-      "tip_utc": "2026-12-31T00:00:00Z",
-      "date_central": "2026-12-30",
-      "game": "Rhode Island @ Saint Joseph's",
-      "final_score": "62.0-75.0",
-      "frozen_utc": "2026-12-30T02:39:51.121724Z",
-      "book": "Draft Kings",
-      "frozen_home_spread": -6.5,
-      "frozen_total": 142.5,
-      "models": {
-        "baseline": {
-          "ats": "W",
-          "total": "L",
-          "ats_edge": 3.007,
-          "total_edge": 0.468,
-          "margin_mae": 3.493,
-          "total_mae": 5.968
-        },
-        "player_v2": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": -1.067,
-          "total_edge": -2.593,
-          "margin_mae": 7.567,
-          "total_mae": 2.907
-        },
-        "player_opp_v3": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": -0.638,
-          "total_edge": -2.224,
-          "margin_mae": 7.138,
-          "total_mae": 3.276
-        },
-        "player_rot_v4": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": -1.429,
-          "total_edge": -5.681,
-          "margin_mae": 7.929,
-          "total_mae": 0.181
-        },
-        "player_all_v4": {
-          "ats": "L",
-          "total": "W",
-          "ats_edge": -1.077,
-          "total_edge": -5.697,
-          "margin_mae": 7.577,
-          "total_mae": 0.197
         }
       }
     }
